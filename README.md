@@ -9,7 +9,7 @@ O PCE-PLUS é um projeto independente, feito por fã: não é um produto do fabr
 ![Demonstração do menu](docs/img/leiame/demo.gif)
 
 > [!WARNING]
-> **Confira o seu cartucho antes.** O PCE-PLUS foi testado em um cartucho com *OS Version 4, Firm. Version 1, 31.07.2012*. Veja [como conferir o seu](#o-meu-cartucho-serve). Projeto não oficial, sem garantia: faça uma cópia do microSD inteiro antes.
+> **Confira o seu cartucho antes.** O PCE-PLUS foi testado por nós em um cartucho com *OS Version 4, Firm. Version 1, 31.07.2012*, e usuários relatam que funciona em outros dois modelos. Veja [a lista e como conferir o seu](#o-meu-cartucho-serve). Projeto não oficial, sem garantia: faça uma cópia do microSD inteiro antes.
 
 **Nada é instalado no cartucho.** O PCE-PLUS fica no microSD e abre como se fosse um jogo. O menu original continua lá, intacto.
 
@@ -82,17 +82,22 @@ Testou em outra versão? [Conte para nós](https://github.com/ftbraian/PCE-Plus/
 
 Você precisa de um computador com leitor de cartão e do Chrome ou do Edge.
 
-1. **Copie o microSD inteiro para o computador.** É a sua garantia.
-2. Abra **[ftbraian.github.io/PCE-Plus](https://ftbraian.github.io/PCE-Plus/)** e clique em **Abrir o microSD**.
-3. Siga os três passos:
-   - **Menu:** copiar, atualizar quando sair uma versão nova ou trocar de versão.
+**Primeira vez?** Siga o **[passo a passo com imagens](https://ftbraian.github.io/PCE-Plus/#instalar)**: ele mostra cada tela e o que fazer se aparecer alguma mensagem.
+
+[![Tela do site com o botão Abrir o microSD em destaque](docs/img/instalar/abrir.png)](https://ftbraian.github.io/PCE-Plus/#instalar)
+
+1. **Copie o microSD inteiro para o computador.** É a sua garantia. Se o computador quiser formatar o cartão, **não aceite**: isso apaga tudo.
+2. Abra **[ftbraian.github.io/PCE-Plus](https://ftbraian.github.io/PCE-Plus/)** e clique em **Abrir o microSD**. Escolha o cartão inteiro, não uma pasta dentro dele.
+3. Quando o navegador perguntar, permita que o site edite o cartão.
+4. Siga os três passos:
+   - **Menu:** confirmar que já copiou o cartão e copiar o menu. Também serve para atualizar quando sair uma versão nova ou trocar de versão.
    - **Capas:** preparar capas, fichas, trapaças e save state dos seus jogos. Dá para trocar a capa por outra do acervo ou por uma imagem sua.
    - **Tema:** escolher as cores e ligar ou desligar os sons.
-4. Ejete o cartão com segurança.
+5. Ejete o cartão no computador antes de tirar e veja [como usar no console](#como-usar-no-console).
 
 **Já usa o PCE-PLUS?** Os seus favoritos e save states são mantidos ao atualizar.
 
-**Os seus arquivos não saem do computador.** O site lê e grava o cartão no próprio navegador, sem cadastro.
+**Os seus arquivos não saem do computador.** O site lê e grava o cartão no próprio navegador, sem cadastro. Ele só soma 1 a um contador público de instalações, que fica em um serviço gratuito de fora, o [Abacus](https://abacus.jasoncameron.dev/), sem enviar nada do seu cartão.
 
 **Usa outro navegador?** O site junta tudo em um arquivo `.zip`, para você extrair e copiar para o cartão.
 
