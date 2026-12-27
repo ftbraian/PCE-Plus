@@ -80,7 +80,7 @@ Testou em outra versão? [Conte para nós](https://github.com/ftbraian/PCE-Plus/
 
 ## Instalar pelo navegador
 
-Você precisa de um computador com leitor de cartão e do Chrome ou do Edge. Um usuário também conseguiu [pelo celular](https://ftbraian.github.io/PCE-Plus/ajuda/#celular), com um adaptador USB.
+Você precisa de um computador com leitor de cartão e do Chrome ou do Edge. Um usuário também conseguiu [pelo celular](https://ftbraian.github.io/PCE-Plus/ajuda/#celular): Android, no Chrome, com um adaptador USB.
 
 **Primeira vez?** Siga o **[passo a passo com imagens](https://ftbraian.github.io/PCE-Plus/#instalar)**: ele mostra cada tela e o que fazer se aparecer alguma mensagem.
 
@@ -205,7 +205,7 @@ Mais dúvidas? Veja as **[perguntas frequentes](https://ftbraian.github.io/PCE-P
 |---|:---:|:---:|
 | Chrome, gravando direto no cartão, no macOS | ✅ | ✅ |
 | Arquivo `.zip`, para os outros navegadores | ✅ no Chrome | ainda não |
-| Celular, com adaptador USB | ✅ tela de celular no Chrome | ✅ segundo um usuário |
+| Android, no Chrome, com adaptador USB | ✅ tela de celular no Chrome | ✅ segundo um usuário |
 | Windows, Firefox e Safari | ainda não | ainda não |
 
 Console usado: PC Engine branco, o primeiro modelo, com controle de 6 botões.
