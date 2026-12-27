@@ -2,6 +2,7 @@
 /C*.md
 /.c*/
 .DS_Store
+.idea/
 __pycache__/
 # arquivos da pessoa, jogos, saves e capas: nunca publicar
 /original/
