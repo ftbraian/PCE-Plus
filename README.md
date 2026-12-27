@@ -70,6 +70,7 @@ Pela aparência, dá para ter uma pista:
 |---|---|
 | Placa preta com "TURBO-ED", etiqueta "Turbo EverDrive" | ✅ Testado por nós |
 | Placa preta com "TURBO-ED", etiqueta "Turbo 500 in 1" | ✅ Funciona, segundo usuários |
+| Placa preta com "TURBO V1.8" ou "TURBO V1.9", capa transparente e "TURBO" dourado | ✅ Funciona, segundo usuários |
 | Placa preta com "TURBO-ED", etiqueta "GT" | ⚠️ Ainda sem relato |
 | Placa verde com "TURBO-ED v2.5" | ❌ É o V2: não deve funcionar |
 

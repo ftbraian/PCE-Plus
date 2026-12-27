@@ -8,7 +8,7 @@
   var MENU = '!MENU PCEPLUS.PCE', PASTA = 'PCEPLUS/';
 
   /* ---- funcoes: a pessoa escolhe e a tela mostra ---- */
-  var abas = $$('.escolha [role=tab]');
+  var abas = $$('.escolha [role=tab][data-clipe]');
   function funcao(b, foco) {
     abas.forEach(function (x) { var s = x === b; x.setAttribute('aria-selected', s); x.tabIndex = s ? 0 : -1; });
     $('#fn-tela').setAttribute('aria-labelledby', b.id);
@@ -95,7 +95,7 @@
     c.jogos.forEach(function (j) { var k = Nucleo.codigo(j.nome); j.capa = capas.get(k) || null; j.foto = fotos.get(k) || null; });
     await qualMenu(); var d = await Cartao.le(c, PASTA + 'DADOS.DAT'), a = Nucleo.dadosBom(d) ? Nucleo.ajustes(d) : { tema: 0, sons: true };
     $$('input[name=tema]')[a.tema].checked = true; $('#sons').checked = a.sons;
-    $('#copia').checked = false; $$('input[name=versao]').forEach(function (i) { i.checked = false; });
+    $('#copia').checked = false;
     $('#nome-cartao').textContent = c.nome; $('#total').textContent = jogosN(c.jogos.length); mostraMenu(); estado('antes'); limite = 60; grade(); vai('menu'); rota();
   }
   $$('[data-abrir]').forEach(function (b) { b.onclick = function () { abrir(); }; });
@@ -132,9 +132,9 @@
       $('#menu-titulo').textContent = em ? 'O menu está em dia' : conhece ? 'Há uma versão nova do menu' : 'Não reconheci este menu';
       $('#menu-texto').textContent = (em ? 'O cartão já tem a v' + at.v + ', a mais nova. Siga para as capas.' : conhece ? 'Você tem a v' + menu.v + '. A mais nova é a v' + at.v + '. Novidade: ' + at.novo : 'O arquivo ' + MENU + ' é diferente dos que este site conhece. Pode ser uma cópia incompleta. Dá para trocar pela v' + at.v + '.') + ' Seus favoritos e save states continuam como estão.';
     }
-    var certo = !novo || $('#copia').checked && $('input[name=versao]:checked'), g = $('#gravar-menu'), p = $('#passar-menu');
+    var certo = !novo || $('#copia').checked, g = $('#gravar-menu'), p = $('#passar-menu');
     if (!ocupado) { g.disabled = !certo; g.textContent = novo ? 'Copiar o menu para o cartão' : 'Atualizar para a v' + at.v; } g.hidden = !!em;
-    p.className = em ? 'botao' : 'liso'; p.textContent = em ? 'Continuar' : 'Continuar sem mudar'; $('#falta').hidden = !novo || !!certo; $('#aviso-outra').hidden = !$('#v-outra').checked; $('#aviso-v2').hidden = !cartao.sinais.v2 || !novo;
+    p.className = em ? 'botao' : 'liso'; p.textContent = em ? 'Continuar' : 'Continuar sem mudar'; $('#falta').hidden = !novo || !!certo; $('#aviso-v2').hidden = !cartao.sinais.v2 || !novo;
     var o = $('#outras-lista'); o.textContent = ''; $('#outras').hidden = novo;
     versoes.versoes.forEach(function (v) { if (menu && v.v === menu.v || v === at) return; var b = document.createElement('button'); b.type = 'button'; b.className = 'leve'; b.textContent = 'Trocar para a v' + v.v; b.onclick = function () { gravaMenu(v, b); }; o.appendChild(b); });
   }
@@ -168,7 +168,7 @@
   var lido = false, parar = false, mexeu = false, conta = null;
   function estado(e) { $$('[data-estado]').forEach(function (x) { x.hidden = x.dataset.estado.split(' ').indexOf(e) < 0; }); }
   function anda(fase, i, n, t0) {
-    $('#barra').max = n; $('#barra').value = i; $('#conta').textContent = fase + ': ' + mil(i) + ' de ' + mil(n);
+    $('#barra').max = n; $('#barra').value = i; $('#busca-conta').textContent = fase + ': ' + mil(i) + ' de ' + mil(n);
     var s = (performance.now() - t0) / 1000, r = i > 5 && s > 2 ? s / i * (n - i) : 0; $('#resta').textContent = !r ? '' : r < 50 ? 'Falta menos de 1 minuto' : 'Faltam cerca de ' + Math.ceil(r / 60) + ' min';
   }
   async function leJogos() {
