@@ -1,0 +1,22 @@
+# anotacoes locais
+/C*.md
+/.c*/
+.DS_Store
+__pycache__/
+# arquivos da pessoa, jogos, saves e capas: nunca publicar
+/original/
+/colecao/
+/copias/
+/anterior/
+/saida/
+/ferramentas/
+/capas/originais/
+/fichas/originais/
+/previa/*
+!/previa/previa.py
+*.pce
+*.PCE
+*.DAT
+*.zip
+*.img
+!/docs/versoes/PCEPLUS-v*.pce

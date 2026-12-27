@@ -1,0 +1,8 @@
+"""Prova do nucleo do site: os arquivos que ele monta tem de ser iguais aos de saida/. Uso: python3 web/provar.py <pasta temporaria> <DADOS.DAT usado de verdade>"""
+import sys, json, pathlib, subprocess
+sys.dont_write_bytecode = True; P = pathlib.Path(__file__).resolve().parent.parent; W = pathlib.Path(sys.argv[1]).resolve(); W.mkdir(exist_ok=True, parents=True); sys.path[:0] = [str(P / 'capas'), str(P / 'dados')]; import nomes, criar
+A = [{'arq': str(p), 'nome': p.name, 'g': g} for g, r in enumerate(['original', 'colecao/FULSET 01', 'colecao/FULSET 02', 'colecao/FULLSET 03']) for p in sorted((P / r).rglob('*')) if p.suffix.lower() == '.pce' and p.name[0] != '.']
+ac = json.load(open(P / 'docs/dados/acervo.json')); N = {k: [[n, a.acha(n)[0]] for n in sorted({x['nome'] for x in A})] for k, a in ((k, nomes.Acervo(ac[k])) for k in ('capas', 'fotos'))}
+json.dump({'jogos': A, 'nomes': N, 'dados': str(pathlib.Path(sys.argv[2]).resolve()), 'sai': str(W / 'dados.bin')}, open(W / 'l.json', 'w'))
+print(subprocess.run(['/System/Library/Frameworks/JavaScriptCore.framework/Versions/Current/Helpers/jsc', str(P / 'web/provar.js'), '--', str(P), str(W / 'l.json')], capture_output=True, text=True))if 0 else subprocess.run(['/System/Library/Frameworks/JavaScriptCore.framework/Versions/Current/Helpers/jsc', str(P / 'web/provar.js'), '--', str(P), str(W / 'l.json')])
+a = criar.le(open(sys.argv[2], 'rb').read()); b = criar.le((W / 'dados.bin').read_bytes()); print('favoritos e recentes iguais:', all(a[n] == b[n] for n in range(36)), '| ajustes:', a[36][0], a[36][1][:16].hex(), '->', b[36][0], b[36][1][:16].hex())

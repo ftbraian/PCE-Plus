@@ -1,0 +1,172 @@
+# Textos do menu. Uma linha por texto: rotulo | portugues | ingles
+# Os dois idiomas ficam em bancos separados, nos mesmos enderecos: trocar de idioma e trocar de banco.
+# "=" antes do rotulo: os dois com o mesmo tamanho (ocupam lugar fixo na tela). "=." : idem, sem o zero do fim.
+# Largura: 18 letras na area da lista (17 na tela de abrir o jogo), 30 no painel e na tela Sobre.
+# O primeiro bloco e copiado para a RAM (mensagem de falha ao gravar): mesma ordem e tamanho de s_err em menu.s.
+=tx_err |Falha ao gravar: |Writing failed:  
+=tx_des1|Desligue e ligue  |Turn the console  
+=tx_des2|o console.        |off and on again. 
+=tx_limp|O menu original deve voltar.  |The original menu will return.
+=.s_ini |Início            |Home              
+=.s_tfav|Favoritos         |Favorites         
+=.s_trec|Jogos recentes    |Recent games      
+=s_bus2 |Busca: |Found: 
+s_esg   |SEL+lado: menu|SEL+side: menu
+s_esv   |e save state|and save state
+s_esn   |Sem save state|No save state
+s_ctrp  |Com trapaças|Cheats on
+=s_fict |Ficha do jogo     |Game details      
+s_fjog  |Jogar|Play
+s_ftrp  |Trapaças: |Cheats: 
+s_fde   | de | of 
+s_ffav  |Favorito: |Favorite: 
+=s_fsim |sim|yes
+=s_fnao |não|no 
+s_tval  |Valem só para este jogo.|For this game only.
+e_tche  |Não cabem mais neste jogo.|No room for more in this game.
+e_tver  |Este jogo é de outra versão.|This is a different version.
+e_tnao  |O jogo abre sem as trapaças.|The game opens without cheats.
+e_car2  |Não consegui ler o cartão.|Could not read the card.
+s_est   | Save state: | Save state: 
+=s_est_0|não tem   |none      
+=s_est_1|sim, vazio|yes, empty
+=s_est_2|guardado  |saved     
+s_lendo |Lendo o cartão...|Reading card...
+s_vazia |Pasta vazia|Empty folder
+s_esp   |espaço|space
+=s_segu |Segure: busca     |Hold: search      
+=s_busc |Buscar no cartão  |Search the card   
+s_dic1  |Escreva parte do nome do jogo.|Type part of the game name.
+s_dic2  |Sem letras, II fecha.|With no letters, II closes.
+s_dic3  |Os jogos já vão aparecendo.|Games show up as you type.
+s_nenh  |Nenhum jogo|No games
+s_jogo  | jogo| game
+s_jogs  | jogos| games
+s_oum   | ou mais| or more
+s_proc  |Procurando...|Searching...
+s_para  |II para a busca|II stops the search
+s_em    |, em |, in 
+e_nen   |Nenhum jogo com esse nome.|No game with that name.
+e_mui   |São muitos: escreva mais.|Too many: type more.
+e_ped   |Não li uma das pastas.|One folder could not be read.
+s_pasta |Pasta|Folder
+s_kb    | KB| KB
+s_btn   |Aperte I ou II|Press I or II
+s_conf  |Conferindo...|Checking...
+s_prep  |Preparando...|Preparing...
+s_nao_d |Não desligue o console|Keep the console on
+s_nao   |Não consegui abrir|Could not open
+s_nada1 |Nada foi gravado.|Nothing was written.
+s_nada2 |Reinicie o console|Restart the console
+e_ace   |o cartucho.|the cartridge.
+e_car   |o cartão.|the card.
+e_fat   |o cartão (FAT32).|the card (FAT32).
+e_pas   |Não consegui ler esta pasta.|Could not read this folder.
+e_tam   |Tamanho de arquivo estranho.|Unexpected file size.
+e_cor   |Arquivo incompleto no cartão.|Incomplete file on the card.
+e_pro   |Cartucho fora do esperado.|Unexpected cartridge data.
+cu_1a   |Na lista de jogos|In the game list
+cu_1b   |        toque     segure|        press     hold
+cu_1c   |I       ficha     favorita|I       details   favorite
+cu_1d   |II      volta     favoritos|II      back      favorites
+cu_1e   |SELECT  menu      busca|SELECT  menu      search
+cu_1f   |RUN     último    recentes|RUN     last game recent
+cu_1g   |Cima e baixo: escolhe o jogo|Up and down: choose a game
+cu_1h   |Segurando, rola rápido|Hold to scroll fast
+cu_1i   |Lados: muda a página|Left and right: change page
+cu_2a   |Na ficha do jogo|In the game details
+cu_2b   |Cima e baixo: escolhe a linha|Up and down: choose a line
+cu_2c   |I em Jogar, ou RUN: joga|I on Play, or RUN: play
+cu_2d   |I em Trapaças: abre a lista|I on Cheats: open the list
+cu_2e   |I em Favorito: marca ou tira|I on Favorite: add or remove
+cu_2f   |II: volta para a lista|II: back to the list
+cu_2g   |Na lista de trapaças|In the cheat list
+cu_2h   |I marca ou tira, RUN joga|I turns on or off, RUN plays
+cu_2i   |Valem só para aquele jogo e|They work for that game only,
+cu_2j   |somem ao abrir outro.|until you open another one.
+cu_3a   |Save state, durante o jogo|Save state, while playing
+cu_3b   |SEL+cima   guarda o ponto|SEL+up     saves
+cu_3c   |SEL+baixo  volta ao ponto|SEL+down   loads
+cu_3d   |SEL+lado   menu do jogo|SEL+side   in-game menu
+cu_bom  |Bom saber|Good to know
+cu_3e   |A ficha diz se o jogo tem.|See the details of each game.
+cu_3f   |Cada jogo guarda um ponto só.|There is one save per game.
+cu_3g   |Guardar de novo troca o ponto.|Saving again replaces it.
+cu_3h   |Tela verde: guardou.|Green screen: it was saved.
+cu_3i   |Tela vermelha: não deu.|Red screen: it failed.
+cu_4a   |Menu dentro do jogo: SEL+lado|In-game menu: SEL+side
+cu_4b   |Continuar  segue o jogo|Continue   back to the game
+cu_4c   |Guardar    cria o save state|Save       makes a save state
+cu_4d   |Voltar     vai ao save state|Load       goes back to it
+cu_4e   |Sair       volta para a lista|Exit       back to the list
+cu_4f   |Só abre nos jogos que têm|It only opens in games with
+cu_4g   |save state. Nos outros,|save state. In other games,
+cu_4h   |desligue e ligue o console.|turn the console off and on.
+cu_5a   |Na busca|In the search
+cu_5b   |Na lista, segure SELECT.|In the list, hold SELECT.
+cu_5c   |Direcional  escolhe a letra|D-pad       choose a letter
+cu_5d   |I           escreve|I           type it
+cu_5e   |II          apaga|II          erase
+cu_5f   |RUN         mostra a lista|RUN         show the list
+cu_5g   |Com 2 letras, já procura.|It starts with 2 letters.
+cu_6a   |Cuidados|Take care
+cu_6b   |Não desligue o console com|Keep the console on while
+cu_6c   |"Preparando..." na tela.|you see "Preparing...".
+cu_6d   |Se um jogo travar, desligue|If a game freezes, turn the
+cu_6e   |e ligue o console.|console off and on.
+cu_6f   |No cartão, não apague a pasta|Keep the PCEPLUS folder on the
+cu_6g   |PCEPLUS: ela tem os favoritos|card: it has your favorites
+cu_6h   |e os save states.|and save states.
+cu_6i   |No computador, ejete o cartão.|On a computer, eject the card.
+sob2_1  |Menu para PC Engine|Menu for PC Engine
+sob2_2  |Criador do menu|Menu created by
+sob2_3  |ftbraian|ftbraian
+sob2_4  |github.com/ftbraian|github.com/ftbraian
+sob2_5  |Do mesmo criador|From the same creator
+sob2_6  |Menu do Mega X7, Mega Drive|Mega X7 menu, for Mega Drive
+sob2_7  |github.com/ftbraian/MegaX7Plus|github.com/ftbraian/MegaX7Plus
+sob2_8  |Capas e dados: libretro|Covers and data: libretro
+s_ver   |PCE-PLUS v1.00|PCE-PLUS v1.00
+o_0     |Favoritos|Favorites
+o_1     |Jogos recentes|Recent games
+o_2     |Abrir o último|Open the last one
+o_3     |Buscar no cartão|Search the card
+o_4     |Tema: |Theme: 
+o_6     |Idioma: |Language: 
+o_l     |Português|English
+o_7     |Sons: |Sounds: 
+=o_son  |ligados   |on        
+=o_soff |desligados|off       
+o_8     |Como usar|How to use
+o_5     |Sobre|About
+=o_t0   |PCE Plus|PCE Plus
+=o_t1   |Noite   |Night   
+=o_t2   |Turbo   |Turbo   
+o_0a    |Os jogos que você marcou.|The games you marked.
+o_0b    |Para marcar, segure I no jogo.|To mark one, hold I on it.
+o_0c    |Atalho: segure II|Shortcut: hold II
+o_1a    |Os 16 últimos jogos abertos.|The last 16 games you opened.
+o_1c    |Atalho: segure RUN|Shortcut: hold RUN
+o_2a    |Abre de novo o último jogo.|Opens the last game again.
+o_2c    |Atalho: aperte RUN|Shortcut: press RUN
+o_3a    |Acha um jogo pelo nome.|Finds a game by name.
+o_3c    |Atalho: segure SELECT|Shortcut: hold SELECT
+o_4a    |I muda as cores do menu.|I changes the menu colors.
+o_4c    |A escolha fica guardada.|Your choice is saved.
+o_6a    |I muda o idioma do menu.|I changes the menu language.
+o_6b    |Press I for English.|Aperte I para português.
+o_7a    |I liga ou desliga os sons.|I turns the sounds on or off.
+o_8a    |Explica os botões e telas.|Explains buttons and screens.
+o_5a    |Versão e créditos do menu.|Menu version and credits.
+=s_topc |Menu              |Menu              
+=s_mfav |Favorito marcado  |Favorite added    
+=s_tirf |Favorito tirado   |Favorite removed  
+=s_seg1 |Segure: favorito  |Hold: favorite    
+=s_seg2 |Segure: favoritos |Hold: favorites   
+=s_seg8 |Segure: recentes  |Hold: recent      
+e_dad   |Falta o arquivo DADOS.DAT.|The file DADOS.DAT is missing.
+e_sfav  |Nenhum favorito ainda.|No favorites yet.
+e_srec  |Nenhum jogo recente ainda.|No recent games yet.
+e_chei  |Já há 128 favoritos.|128 favorites is the limit.
+e_grv   |Não consegui guardar.|Could not save.
+e_sumi  |Este jogo saiu do cartão.|This game left the card.

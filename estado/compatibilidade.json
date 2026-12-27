@@ -1,0 +1,3604 @@
+{
+"93EE59DA": {
+"nome": "15-in-1 Mega Collection - Backtracking Ten Years (J) [b2]",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "o jogo não avisa a cada quadro como os outros"
+},
+"D206E241": {
+"nome": "1941 - Counter Attack (J) (SGX) [a1]",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"FDE08D6D": {
+"nome": "1943 Kai (J) [a1]",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"A0B05551": {
+"nome": "1943 Kai (J) [a2]",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"0DF17134": {
+"nome": "1943 Kai(J) (P1无限血)(Hack_dragon2snow)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"73614660": {
+"nome": "21-Emon - Mezase Hotel Ou!! (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"1F55263E": {
+"nome": "240pSuite",
+"tamanho": 237568,
+"situacao": "sim"
+},
+"637BA71D": {
+"nome": "5-in-1 Fami Collection - NES Collection Nr 1 (J)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "o jogo não avisa a cada quadro como os outros"
+},
+"8E71D4F3": {
+"nome": "Adventure Island (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"874B0E6E": {
+"nome": "Adventure Island (J) [h2] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"25BE2B81": {
+"nome": "Aero Blasters (J)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"30784913": {
+"nome": "Aero Blasters (J)[t2](Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"84B7C7C8": {
+"nome": "Aero Blasters (Japan)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"B03E0B32": {
+"nome": "Aero Blasters (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"CA72A828": {
+"nome": "After Burner II (J)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "o jogo não avisa a cada quadro como os outros"
+},
+"18D89DFB": {
+"nome": "After Burner II (J)[h1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "o jogo não avisa a cada quadro como os outros"
+},
+"CEB2E649": {
+"nome": "After Burner II (Japan)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "o jogo não avisa a cada quadro como os outros"
+},
+"933D5BCC": {
+"nome": "Air Zonk (U)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"60EDF4E1": {
+"nome": "Alien Crush (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"327C9AC4": {
+"nome": "Alien Crush (J)[h1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"4FEFAEF5": {
+"nome": "Alien Crush (Japan)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"EA488494": {
+"nome": "Alien Crush (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"5595ADA4": {
+"nome": "Ankoku Densetsu - The Legendary Axe II (J)[h2] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"CACC06FB": {
+"nome": "Ankuku Densetsu (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"25D34A20": {
+"nome": "Aoi Blink (J) [T+Eng]",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"996777C5": {
+"nome": "Aoi Blink (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"08A09B9A": {
+"nome": "Aoi Blink (Japan)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"2B54CBA2": {
+"nome": "Appare Gateball (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"20EF87FD": {
+"nome": "Armed Formation F (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"B54B101F": {
+"nome": "Armed Formation F (J)[t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"2CB83DBA": {
+"nome": "Armed Formation F (Japan)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"5E4FA713": {
+"nome": "Artist Tool (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"DD175EFD": {
+"nome": "Atomic Robo-Kid Special (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"7BE26669": {
+"nome": "Atomic Robo-Kid Special (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"7477E757": {
+"nome": "Atomic Robo-Kid Special (Japan)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"B866D282": {
+"nome": "Av Poker (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"8ACFC8AA": {
+"nome": "Ballistix (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"A4806CFA": {
+"nome": "Ballistix (J) [h1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"E81BDA7D": {
+"nome": "Ballistix (Japan)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"420FA189": {
+"nome": "Ballistix (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"9693D259": {
+"nome": "Ballistix (U) [h1]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"C267E25D": {
+"nome": "Bari Bari Densetsu (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"4A3DF3CA": {
+"nome": "Barunba (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"758A7C0D": {
+"nome": "Barunba (J)[h1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"106BB7B2": {
+"nome": "Batman (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"1E057E6A": {
+"nome": "Batman (J) [b1]",
+"tamanho": 393216,
+"situacao": "nao",
+"explicacao": "não abre no simulador, então não dá para provar"
+},
+"9428B80B": {
+"nome": "Batman (J)[h1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"3B13AF61": {
+"nome": "Battle Ace (J) (SGX)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "não abre no simulador, então não dá para provar"
+},
+"59E44F45": {
+"nome": "Battle Lode Runner (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"996FD8E1": {
+"nome": "Battle Lode Runner (J) [h1](Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"E70B01AF": {
+"nome": "Battle Royale (U)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "não abre no simulador, então não dá para provar"
+},
+"261F1013": {
+"nome": "Be Ball (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"8FBC3743": {
+"nome": "Be Ball (J) [t1](Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"E439F299": {
+"nome": "Be Ball (Japan)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"968770F6": {
+"nome": "Be Ball (Tai Sang Version) (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"E1A73797": {
+"nome": "Benkei Gaiden (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"B4170C70": {
+"nome": "Benkei Gaiden (J) [h1](Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"C9626A43": {
+"nome": "Benkei Gaiden (Japan) (Alt 1)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"5D05BAAD": {
+"nome": "Bikkuriman World (J) [h1](Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "desliga os controles do console em parte do tempo"
+},
+"E45A41B2": {
+"nome": "Bikkuriman World (J) [T-Eng][h1](Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "desliga os controles do console em parte do tempo"
+},
+"0DC174B9": {
+"nome": "Bikkuriman World (J) [T-Fre90%_Raph99_Nebola_Airbud]",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "desliga os controles do console em parte do tempo"
+},
+"2841FD1E": {
+"nome": "Bikkuriman World (Japan)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "desliga os controles do console em parte do tempo"
+},
+"34893891": {
+"nome": "Bikkuriman World (Japan) (Alt 1)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "desliga os controles do console em parte do tempo"
+},
+"0D5DD451": {
+"nome": "Bikkuriman World (Japan) (Translated En)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "desliga os controles do console em parte do tempo"
+},
+"B4A1B0F6": {
+"nome": "Blazing Lazers (U)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"958BCD09": {
+"nome": "Blodia (J)",
+"tamanho": 131072,
+"situacao": "sim"
+},
+"37BAF6BC": {
+"nome": "Bloody Wolf (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"FFD92458": {
+"nome": "Body Conquest II (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"204E319A": {
+"nome": "Bodycon Quest II (J) [t1](Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"B300C5D0": {
+"nome": "Bomberman '93 (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"2F11605F": {
+"nome": "Bomberman '93 (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"02309AA0": {
+"nome": "Bomberman '93 (Japan) (Special Version)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"56171C1C": {
+"nome": "Bomberman '93 (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"815B48F2": {
+"nome": "Bomberman '93 Special (J) [h1]",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"05362516": {
+"nome": "Bomberman '94 (J)",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"5954B2C0": {
+"nome": "Bomberman '94 (J)[h1] (Hack_qqture2005)",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"9ABB4D1F": {
+"nome": "Bomberman (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"CAB9C224": {
+"nome": "Bomberman (J)[t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"2864CFB3": {
+"nome": "Bomberman (Japan)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"5F6F3C2A": {
+"nome": "Bomberman (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"1489FA51": {
+"nome": "Bomberman - Users Battle (Japan)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"7D5E671E": {
+"nome": "Bomberman Users Battle (J) [h2]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"5A3F76D8": {
+"nome": "Bonk III - Bonk's Big Adventure (U)",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"599EAD9B": {
+"nome": "Bonk's Adventure (U)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"14250F9A": {
+"nome": "Bonk's Revenge (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"8F4D9F94": {
+"nome": "Bouken Danshaku Don - The Lost Sunheart (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"0FE32B81": {
+"nome": "Bouken Danshaku Don - The Lost Sunheart (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"605BE213": {
+"nome": "Boxy Boy (U)",
+"tamanho": 131072,
+"situacao": "sim"
+},
+"CCA08B02": {
+"nome": "Bravoman (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"C9D7426A": {
+"nome": "Break In (J)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "não volta certo"
+},
+"0D766139": {
+"nome": "Bubblegum Crash! - Knight Sabers 2034 (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"5C4D1991": {
+"nome": "Bullfight - Ring no Hasha (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"D233C05A": {
+"nome": "Burning Angels (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"029F4EFC": {
+"nome": "Burning Angels (J)[h1][t1][P1+P2](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"BC0C6751": {
+"nome": "Busou Keiji - Cyber Cross (J)[h1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"D0C250CA": {
+"nome": "Busou Keiji Cyber Cross (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"8DC0D85F": {
+"nome": "Cadash (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"CD54F31E": {
+"nome": "Cadash (J) [t1](Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"F45AFBCA": {
+"nome": "Cadash (U)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "não abre no simulador, então não dá para provar"
+},
+"BB0B3AEF": {
+"nome": "Cadash (USA)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"9EDC0AEA": {
+"nome": "Champion Wrestler (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"15EE889A": {
+"nome": "Champions Forever Boxing (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"8CD13E9A": {
+"nome": "Chew Man Fu (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"951ED380": {
+"nome": "Chibi Maruko-Chan Quiz de Pihyara (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"CAB21B2E": {
+"nome": "Chikuden Yatoubei - Kubikiri Yakata Yori (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"84098884": {
+"nome": "Chikudenya Toubei - Kubikiri Yakata Yori (Japan) (Alt 1)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"A2EE361D": {
+"nome": "China Warrior (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"269CD5EB": {
+"nome": "Chouzetsu Rinjin - Bravoman (J)[h1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"0DF57C90": {
+"nome": "Chouzetsu Rinjin Berabou Man (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"C3212C24": {
+"nome": "Circus Lido (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"B186D754": {
+"nome": "Circus Lido (J) [h1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"F91B055F": {
+"nome": "City Hunter (J)",
+"tamanho": 393216,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"0BD11C01": {
+"nome": "City Hunter (J) [h1](Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"E284C4B2": {
+"nome": "City Hunter (Japan)",
+"tamanho": 393216,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"99F7A572": {
+"nome": "Columns (J)",
+"tamanho": 131072,
+"situacao": "sim"
+},
+"0668F4EF": {
+"nome": "Columns (J) [h1] (Hack_qqture2005)",
+"tamanho": 131072,
+"situacao": "sim"
+},
+"B4D29E3B": {
+"nome": "Coryoon - Child of Dragon (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"78C4A618": {
+"nome": "Coryoon - Child of Dragon (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"D5389889": {
+"nome": "Coryoon - Child of Dragon (Japan) (Alt 1)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"4C813AF4": {
+"nome": "Crash by Bt Gardner V1.01 (PD)",
+"tamanho": 212992,
+"situacao": "sim"
+},
+"9033E83A": {
+"nome": "Cratermaze (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"2DF97BD0": {
+"nome": "Cross Wiber - Cyber Combat Police (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"7A9C6495": {
+"nome": "Cross Wiber - Cyber Combat Police (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"A98D276A": {
+"nome": "Cyber Core (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"B017FDF5": {
+"nome": "Cyber Core (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"DD4E2C29": {
+"nome": "Cyber Core (Japan)",
+"tamanho": 393216,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"4CFB6E3E": {
+"nome": "Cyber Core (U)",
+"tamanho": 393216,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"C1139BD3": {
+"nome": "Cyber Dodge (Japan)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "não abre no simulador, então não dá para provar"
+},
+"B5326B16": {
+"nome": "Cyber Dodgeball (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"2FBE0FA7": {
+"nome": "Cyber Dodgeball (J) [h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"A594FAC0": {
+"nome": "Cyber Knight (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"FB8DADFA": {
+"nome": "Cyber Knight (J) [h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"61A2935F": {
+"nome": "Daichikun Crisis (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"CA7F8811": {
+"nome": "Daimakai Mura (J)(SGX)时间人数不减_muxly",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"9107BCC8": {
+"nome": "Daisenpuu (J)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"E2B31A12": {
+"nome": "Daisenpuu (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"B0BA689F": {
+"nome": "Darius Alpha (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"2F5B7FE6": {
+"nome": "Darius Alpha (J)[h1][t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"BEBFE042": {
+"nome": "Darius Plus (J) (SGX)",
+"tamanho": 786432,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"4AC97606": {
+"nome": "Darkwing Duck (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"9EDAB596": {
+"nome": "Davis Cup Tennis (U)",
+"tamanho": 524288,
+"situacao": "sim, com ressalva",
+"explicacao": "em algumas telas não guarda"
+},
+"A6C5870C": {
+"nome": "Dead Moon (Japan)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"F5D98B0B": {
+"nome": "Dead Moon (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"56739BC7": {
+"nome": "Dead Moon - Tsuki Sekai no Akumu (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"5005FC62": {
+"nome": "Dead Moon - Tsuki Sekai no Akumu (J)[h1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"16B40B44": {
+"nome": "Deep Blue (U)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"053A0F83": {
+"nome": "Deep Blue - Kaitei Shinwa (J)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"C719A85E": {
+"nome": "Deep Blue - Kaitei Shinwa (J)[h1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"5CF59D80": {
+"nome": "Detana!! TwinBee (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"4A795709": {
+"nome": "Detana!! TwinBee (J)[h][t1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"DA9DB950": {
+"nome": "Detana!! TwinBee (J)[t1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"4EC81A80": {
+"nome": "Devil Crash (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"78B58E8E": {
+"nome": "Devil Crash - Naxat Pinball (J)[h1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"157B4492": {
+"nome": "Devil's Crush (U)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"1B5B1CB1": {
+"nome": "Die Hard (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"22CA75B6": {
+"nome": "Die Hard (J)[h1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"17BA3032": {
+"nome": "Digital Champ (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"2F219427": {
+"nome": "Digital Champ (J)[h1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"334300B3": {
+"nome": "Dinoforce (Japan)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"F42AA73E": {
+"nome": "Don Doko Don (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"0F315E6C": {
+"nome": "Don Doko Don! (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"B25D7C1B": {
+"nome": "Don Doko Don! (J)[t3](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"DC760A07": {
+"nome": "Doraemon - Meikyuu Daisakusen (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"7BD41E77": {
+"nome": "Doraemon - Meikyuu Daisakusen (J)[t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"013A747F": {
+"nome": "Doraemon - Nobita no Dorabian Night (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"C8EE179C": {
+"nome": "Doraemon - Nobita no Dorabian Night (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"86087B39": {
+"nome": "Double Dungeons (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"2C89ECC3": {
+"nome": "Double Dungeons (U) [T+Fre75%_Raph99]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"17C6C4E1": {
+"nome": "Double Dungeons - W (J) [h1](Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"B73FD034": {
+"nome": "Double Dungeons - W (Japan)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"4A1A8C60": {
+"nome": "Double Dungeons - W (USA)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"85101C20": {
+"nome": "Download (J)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"9CB7B6B1": {
+"nome": "Download (J) [t1](Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"4E0DE488": {
+"nome": "Download (Japan) (Alt 1)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"442405D5": {
+"nome": "Dragon Egg! (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"5C30F099": {
+"nome": "Dragon Egg! (J) [h1](Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"3219849C": {
+"nome": "Dragon Saber - After Story of Dragon Spirit (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"819256E4": {
+"nome": "Dragon Saber - After Story of Dragon Spirit (J)[h2](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"C89CE75A": {
+"nome": "Dragon Saber - After Story of Dragon Spirit (Japan) (Alt 1)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"01A76935": {
+"nome": "Dragon Spirit (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"BD1C3B81": {
+"nome": "Dragon Spirit (J)[h2](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"3163683A": {
+"nome": "Dragon Spirit (U) [T+Fre99%_Raph99]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"086F148C": {
+"nome": "Dragon Spirit (USA)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"C4C24185": {
+"nome": "Dragon's Curse (U) [T+Fre99%_Raph99]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"7D2C4B09": {
+"nome": "Dragon's Curse (USA)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"FEA27B32": {
+"nome": "Drop Off (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"67EC5EC4": {
+"nome": "Drop Rock Hora Hora (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"8C3DC235": {
+"nome": "Drop Rock Hora Hora (J) [t1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"8E81FCAC": {
+"nome": "Drop Rock Hora Hora (Japan) (Alt 1)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"E88A32CE": {
+"nome": "Druaga no Tou (J) [t1](Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"1B1A80A2": {
+"nome": "Dungeon Explorer (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"BC6CB2CB": {
+"nome": "Dungeon Explorer (J) [h1] (Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"BF83C05E": {
+"nome": "Dungeon Explorer (Japan)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"4FF01515": {
+"nome": "Dungeon Explorer (U)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"CA68FF21": {
+"nome": "Energy (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"DF9742E0": {
+"nome": "Energy (J) [h1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"D50FF730": {
+"nome": "F-1 Dream (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"4DD81E6C": {
+"nome": "F-1 Dream (J) [h1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"09048174": {
+"nome": "F-1 Pilot - You're King of Kings (J)",
+"tamanho": 393216,
+"situacao": "nao",
+"explicacao": "não volta certo"
+},
+"70939782": {
+"nome": "F-1 Pilot - You're King of Kings (J) [h1] (Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "nao",
+"explicacao": "não volta certo"
+},
+"D7CFD70F": {
+"nome": "F1 Circus '91 - World Championship (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"B268F2A2": {
+"nome": "F1 Circus '92 - The Speed of Sound (J)",
+"tamanho": 786432,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"6A019ADB": {
+"nome": "F1 Circus '92 - The Speed of Sound (J) [o1]",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"E14DEE08": {
+"nome": "F1 Circus (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"79705779": {
+"nome": "F1 Circus (Japan) (Alt 1)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"13BF0409": {
+"nome": "F1 Triple Battle (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"0BC0A12B": {
+"nome": "Falcon (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"72CB0F9D": {
+"nome": "Fantasy Zone (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"845AACE3": {
+"nome": "Fantasy Zone (J) [t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"E8C3573D": {
+"nome": "Fantasy Zone (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"1828D2E5": {
+"nome": "Fighting Run (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"F029B8AD": {
+"nome": "Fighting Run (J) [h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"C90971BA": {
+"nome": "Final Blaster (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"48E30F49": {
+"nome": "Final Blaster (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"C8C084E3": {
+"nome": "Final Lap Twin (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"41D23B71": {
+"nome": "Final Lap Twin (J)[h1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"854C37B3": {
+"nome": "Final Lap Twin (U)",
+"tamanho": 393216,
+"situacao": "nao",
+"explicacao": "não abre no simulador, então não dá para provar"
+},
+"26408EA3": {
+"nome": "Final Lap Twin (USA)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"560D2305": {
+"nome": "Final Match Tennis (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"AF2DD2AF": {
+"nome": "Final Soldier (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"A4569AED": {
+"nome": "Final Soldier (J) (Special Version)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"09DE3087": {
+"nome": "Final Soldier (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"02A578C5": {
+"nome": "Final Soldier Special Version (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"E88987BB": {
+"nome": "Fire Pro Wrestling - 2nd Bout (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"90ED6575": {
+"nome": "Fire Pro Wrestling - Combination Tag (J)",
+"tamanho": 393216,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"534E8808": {
+"nome": "Fire Pro Wrestling 3 - Legend Bout (J)",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"85A1E7B6": {
+"nome": "Formation Soccer - Human Cup '90 (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"E0EA4ACE": {
+"nome": "Formation Soccer - Human Cup '90 (J) [b1]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"7146027C": {
+"nome": "Formation Soccer on J. League (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"12C4E6FD": {
+"nome": "Fushigi no Yume no Alice (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"646A54BB": {
+"nome": "Fushigi no Yume no Alice (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"95F90DEC": {
+"nome": "Gai Flame (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"6FD6827C": {
+"nome": "Gaia no Monshou (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"1A8393C6": {
+"nome": "Galaga '88 (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"82BD35FB": {
+"nome": "Galaga '88 (J)[t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"EC42622E": {
+"nome": "Galaga '90 (Tai Sang Version) (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"2909DEC6": {
+"nome": "Galaga '90 (USA)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"51A12D90": {
+"nome": "Games Express CD Card 1993 (J)",
+"tamanho": 32768,
+"situacao": "sim"
+},
+"27A4D11A": {
+"nome": "Ganbare Golf Boys (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"4105A522": {
+"nome": "Gekisha Boy (J) [h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"9CFE7E17": {
+"nome": "Gekisha Boy (J) [T+Eng]",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"358BF664": {
+"nome": "Gekisha Boy (J) [T+Eng] [h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"E8702D51": {
+"nome": "Gekisha Boy (Japan)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"F27147EA": {
+"nome": "Gekisha Boy (Japan) (Translated En)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"AD450DFC": {
+"nome": "Genji Tsuushin Agedama (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"EFE57E2A": {
+"nome": "Genji Tsuushin Agedama (J)[h1][t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"90764EE8": {
+"nome": "Genji Tsuushin Agedama (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"B926C682": {
+"nome": "Genpei Toumaden (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"772922D6": {
+"nome": "Genpei Toumaden (J)[h1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"8793758C": {
+"nome": "Genpei Toumaden - Kan no Ni (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"A0F8C35F": {
+"nome": "Genpei Toumaden Ni no Maki (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"2DB4C1FD": {
+"nome": "Ghost Manor (U)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"E749A22C": {
+"nome": "Gokuraku! Chuuka Taisen (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"0B3DAB8D": {
+"nome": "Gokuraku! Chuuka Taisen (J)[h1][t1] (Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"4BD38F17": {
+"nome": "Gomola Speed (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"11BAA98B": {
+"nome": "Gomola Speed (J) [h1](Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"9A353AFD": {
+"nome": "Gomola Speed (Japan)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"8F590FF7": {
+"nome": "Gomola Speed (Japan)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"0517DA65": {
+"nome": "Gradius (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"46C55EF6": {
+"nome": "Gradius (J) [t1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"F370B58E": {
+"nome": "Gunboat (U)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "o jogo não avisa a cada quadro como os outros"
+},
+"A17D4D7E": {
+"nome": "Gunhed (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"A0429A44": {
+"nome": "Gunhed (J)[h1][t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"9BC9401F": {
+"nome": "Gunhed - Hudson Gunhed Taikai (J)[t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"57F183AE": {
+"nome": "Gunhed Taikai (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"DF231E3D": {
+"nome": "Hana Taaka Daka! (J)[h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"BA4D0DD4": {
+"nome": "Hana Taka Daka! (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"8ECDA550": {
+"nome": "Hanii in the Sky (J)[t1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"B493E146": {
+"nome": "Hanii on the Road (J) [h1] (Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"44E7DF53": {
+"nome": "Hatris (J)",
+"tamanho": 131072,
+"situacao": "sim"
+},
+"EB923DE5": {
+"nome": "Heavy Unit (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"5565A973": {
+"nome": "Hisou Kihei - Xserd (Japan)",
+"tamanho": 393216,
+"situacao": "nao",
+"explicacao": "não abre no simulador, então não dá para provar"
+},
+"1CAB1EE6": {
+"nome": "Hisou Kihei X Serd (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"DECC9695": {
+"nome": "Hisou Kihei X Serd (J) [h1](Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"320A3B68": {
+"nome": "Hit the Ice - VHL - The Official Video Hockey League (J) [h1] (Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"7ACB60C8": {
+"nome": "Hit the Ice - VHL - The Video Hockey League (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"8B29C3AA": {
+"nome": "Hit the Ice - VHL - The Video Hockey League (U) [!]",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"BF3E2CC7": {
+"nome": "Honey in the Sky (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"9897FA86": {
+"nome": "Honey on the Road (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"B01EE703": {
+"nome": "Honoo no Toukyuuji Dodge Danpei (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"9EC6FC6C": {
+"nome": "Idol Hanafuda Fan Club (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"A80C565F": {
+"nome": "Image Fight (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"781D0546": {
+"nome": "Image Fight (J)[t1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"E2470F5F": {
+"nome": "Impossamole (U)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "em muitas telas não guarda"
+},
+"0AD97B04": {
+"nome": "J. League Greatest Eleven (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"E01C5127": {
+"nome": "J.J. & Jeff (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"EA751E82": {
+"nome": "Jack Nicklaus' Greatest 18 Holes of Major Champ. Golf (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"83384572": {
+"nome": "Jack Nicklaus' Turbo Golf (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"C6FA6373": {
+"nome": "Jackie Chan (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"0741A0FA": {
+"nome": "Jackie Chan (J) (Hack By cyfe)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"9D2F6193": {
+"nome": "Jackie Chan's Action Kung Fu (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"CC7D3EEB": {
+"nome": "Jigoku Meguri (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"305D06BA": {
+"nome": "Jigoku Meguri (J)[h1][t1] (Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"C150637A": {
+"nome": "Jinmu Denshou (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"B7A374CD": {
+"nome": "Jinmu Denshou (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"84240EF9": {
+"nome": "Jinmu Denshou (Japan) (Alt 1)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"C8C7D63E": {
+"nome": "Juuouki (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"9425253E": {
+"nome": "Juuouki (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"6A628982": {
+"nome": "Juuouki (Japan) (Alt 1)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"A9084D6E": {
+"nome": "Kaizou Choujin Shubibinman (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"6DA65AEA": {
+"nome": "Kaizou Choujin Shubibinman (J)[t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"109BA474": {
+"nome": "Kaizou Choujin Shubibinman 2 - Aratanaru Teki (J)",
+"tamanho": 524288,
+"situacao": "sim, com ressalva",
+"explicacao": "use o controle no modo comum, de 2 botões: o próprio jogo não aceita o modo de 6"
+},
+"6069C5E7": {
+"nome": "Kato Chan & Ken Chan (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"CECDE6F4": {
+"nome": "Kato-chan & Ken-chan (J) [t1](Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"4F2844B0": {
+"nome": "Kattobi! Takuhaikun (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"474D7A72": {
+"nome": "Keith Courage in Alpha Zones (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"7E3C367B": {
+"nome": "Kick Ball (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"C0CB5ADD": {
+"nome": "Kiki Kaikai (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"1510A762": {
+"nome": "Kiki Kaikai (Japan)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"0343E4A8": {
+"nome": "Kikikai-kai (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"BF52788E": {
+"nome": "King of Casino (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"2F2E2240": {
+"nome": "King of Casino (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"C74FFBC9": {
+"nome": "Klax (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"1A6B210D": {
+"nome": "Klax (J) [h1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"0F1B59B4": {
+"nome": "Klax (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"C614116C": {
+"nome": "Knight Rider Special (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"5DE2AC9E": {
+"nome": "Knight Rider Special (J)[h1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"44F60137": {
+"nome": "Kore ga Pro Yakyuu '89 (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"1772B229": {
+"nome": "Kore ga Pro Yakyuu '90 (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"B552C906": {
+"nome": "Kung Fu, The (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"B2EB3814": {
+"nome": "Kung Fu, The (J)[h] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"3C9A48E6": {
+"nome": "Kyuukyoku Mahjong - Idol Graphics (J) [h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"02DDE03E": {
+"nome": "Kyuukyoku Mahjong Idol Graphic (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"E5B6B3E5": {
+"nome": "Kyuukyoku Mahjong Idol Graphic II (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"39493C03": {
+"nome": "Kyuukyoku Mahjong II (J) [h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"09509315": {
+"nome": "Kyuukyoku Tiger (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"49CEE22E": {
+"nome": "Kyuukyoku Tiger (J)[h1][t1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"E5A5D6B4": {
+"nome": "Kyuukyoku Tiger (J)[h2][t1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"789389DA": {
+"nome": "Kyuukyoku Tiger (Japan)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"C6F764EC": {
+"nome": "Lady Sword (J)",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"3343B39A": {
+"nome": "Lady Sword (J) [h1](Hack_qqture2005)",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"EB833D15": {
+"nome": "Lady Sword (Japan) (Alt 1)",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"C28B0D8A": {
+"nome": "Legend of Hero Tonma (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"B93F75F8": {
+"nome": "Legend of Hero Tonma (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"12E006EC": {
+"nome": "Legend of Hero Tonma (Japan)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"0258ACCB": {
+"nome": "Legend of Hero Tonma (U)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "não abre no simulador, então não dá para provar"
+},
+"3C131486": {
+"nome": "Legend of Hero Tonma (USA)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"AD285451": {
+"nome": "Legend of Hero Tonma, (U) [T+Fre95%_FagEmul]",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"220EBF91": {
+"nome": "Legendary Axe II, The (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"2D211007": {
+"nome": "Legendary Axe, The (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"E6EE1468": {
+"nome": "Lode Runner - Lost Labyrinth (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"2F0C1CC2": {
+"nome": "Lode Runner - Lost Labyrinth (J) [h1](Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"1F041166": {
+"nome": "Madouou Granzort (J) (SGX)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "não abre no simulador, então não dá para provar"
+},
+"262A8715": {
+"nome": "Maerchen Maze (J) [T+ENG] [t2](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"A8AC19CD": {
+"nome": "Maerchen Maze (J) [t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"DD0EBF8C": {
+"nome": "Magical Chase (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"77287856": {
+"nome": "Magical Chase (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"0114F87D": {
+"nome": "Magical Chase (Japan)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"95CD2979": {
+"nome": "Magical Chase (U) [!]",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"02B065B4": {
+"nome": "Mahjong Gakuen - Touma Soushirou Toujou (J) [h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"F5B90D55": {
+"nome": "Mahjong Gakuen - Toumasou Shirou Toujou (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"F4148600": {
+"nome": "Mahjong Gakuen Mild - Touma Soujirou Toujou (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"A827B84F": {
+"nome": "Mahjong Gakuen Mild - Touma Soushirou Toujou (J) [h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"3E4D432A": {
+"nome": "Mahjong Gakuen Mild - Touma Soushirou Toujou (Japan) (Alt 1)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"F8861456": {
+"nome": "Mahjong Gokuu Special (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"C889AF54": {
+"nome": "Mahjong Gokuu Special (J) [h1] (Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"DF10C895": {
+"nome": "Mahjong Haouden - Kaiser's Quest (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"B17711EE": {
+"nome": "Mahjong Haouden - Kaiser's Quest (J) [h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"6C34AAEA": {
+"nome": "Mahjong Shikaka Retsuden Mahjong Wars (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"0CE011E3": {
+"nome": "Mahjong Shikaku Retsuden - Mahjong Wars (J) [h1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"5C78FEE1": {
+"nome": "Maison Ikkoku (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"2F8935AA": {
+"nome": "Majin Eiyuu Den Wataru (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"BE62EEF5": {
+"nome": "Makai Hakkenden Shada (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"B101B333": {
+"nome": "Makai Prince Dorabocchan (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"208B8592": {
+"nome": "Makai Prince Dorabocchan (J) [h1] (Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"D4C5AF46": {
+"nome": "Makyou Densetsu - The Legendary Axe (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"318EC383": {
+"nome": "Makyou Densetsu - The Legendary Axe (J)[t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"99F2865C": {
+"nome": "Maniac Pro Wrestling - Asu he no Tatakai (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"A15A1F37": {
+"nome": "Marchen Maze (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"BCF75FAD": {
+"nome": "Mashin Eiyuu Den Wataru (J)[t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"E87190F1": {
+"nome": "Mesopotamia (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"1E7193CA": {
+"nome": "Mesopotamia (J)[h1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"25A02BEE": {
+"nome": "Metal Stoker (J)",
+"tamanho": 524288,
+"situacao": "sim, com ressalva",
+"explicacao": "use o controle no modo comum, de 2 botões: o próprio jogo não aceita o modo de 6"
+},
+"D85AADCE": {
+"nome": "Metal Stoker (J) [h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim, com ressalva",
+"explicacao": "use o controle no modo comum, de 2 botões: o próprio jogo não aceita o modo de 6"
+},
+"93F316F7": {
+"nome": "Military Madness (U)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"FD8D6247": {
+"nome": "Mizubaku Adventure (J) [t1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"B2EF558D": {
+"nome": "Mizubaku Daibouken (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"F860455C": {
+"nome": "Momotarou Densetsu Gaiden - Dai 1 Shuu (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"D9E1549A": {
+"nome": "Momotarou Densetsu II (J)",
+"tamanho": 786432,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"68C0F36A": {
+"nome": "Momotarou Densetsu II (J)[h1](by_qqture2005)",
+"tamanho": 786432,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"625221A6": {
+"nome": "Momotarou Densetsu Turbo (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"FD8BE8BD": {
+"nome": "Momotarou Densetsu Turbo (J)[h1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"345F43E9": {
+"nome": "Momotarou Katsugeki (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"F2E46D25": {
+"nome": "Monster Pro Wrestling (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"2546EFE0": {
+"nome": "Morita Shougi PC (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"428F36CD": {
+"nome": "Moto Roader (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"E2B0D544": {
+"nome": "Moto Roader (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"0B7F6E5F": {
+"nome": "Moto Roader II (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"4BA525BA": {
+"nome": "Moto Roader II (Japan) (Alt 1)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"2CB92290": {
+"nome": "Mr. Heli no Daibouken (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"E706A684": {
+"nome": "Mr. Heli no Daibouken (J) [h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"AC0CD796": {
+"nome": "Mr. Heli no Daibouken (Japan) (Alt 1)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"B01F70C2": {
+"nome": "Narazumo no Sentou Butai Bloody Wolf (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"56325097": {
+"nome": "Narazumono Sentai Butai - Bloody Wolf (J)[h1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"60ECAE22": {
+"nome": "Naxat Open (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"20A7D128": {
+"nome": "Naxat Stadium (Japan)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"FBA3A1A4": {
+"nome": "Naxat Stadium (Tai Sang Version) (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"0441D85A": {
+"nome": "Nazo no Masquerade (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"53109AE6": {
+"nome": "Necromancer (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"12E50DA8": {
+"nome": "Necromancer (J) [h1](Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"4F8BF39F": {
+"nome": "Necromancer (J)[T+ENG_v01b] [h1](Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"FB0FDCFE": {
+"nome": "Necros no Yousai (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"0243453B": {
+"nome": "Nectaris (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"B9831435": {
+"nome": "Nectaris (J) [h1] [t1] (Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"F2285C6D": {
+"nome": "Nekketsu Koukou Dodgeball Bu PC Soccer Hen (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"65FDB863": {
+"nome": "Nekketsu Koukou Dodgeball-bu - PC Bangai Hen (Japan)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"9C49EF11": {
+"nome": "Neutopia (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"5E07F306": {
+"nome": "Neutopia (J)[h1][t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"593E9B26": {
+"nome": "Neutopia (Japan)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"F327C4F7": {
+"nome": "Neutopia (U) [T+Fre95%_Raph99_Nebola_Airbud]",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"A9A94E1B": {
+"nome": "Neutopia (USA)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"2B94AEDC": {
+"nome": "Neutopia II (J)",
+"tamanho": 786432,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"DA0A2986": {
+"nome": "Neutopia II (J) [h1][t2](by_qqture2005)",
+"tamanho": 786432,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"C4ED4307": {
+"nome": "Neutopia II (U)",
+"tamanho": 786432,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"756A1802": {
+"nome": "New Adventure Island (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"8E4D75A8": {
+"nome": "New Zealand Story, The (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"5F18C5F4": {
+"nome": "New Zealand Story, The (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"82DEF9EE": {
+"nome": "NHK Okaasan to Issho Niko Niko Pun (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"1DA4A693": {
+"nome": "NHK Okaasan to Issho Niko Niko Pun (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"A32430D5": {
+"nome": "NHK Taiga Drama Taiheiki (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"C159761B": {
+"nome": "Night Creatures (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"67573BAC": {
+"nome": "Ninja Ryukenden (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"E3F11735": {
+"nome": "Ninja Ryuuken Den (Japan) (En,Ja,Zh)HACK",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"DE8AF1C1": {
+"nome": "Ninja Spirit (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"44B746AD": {
+"nome": "Ninja Warriors (J)hack by krizal",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"96E0CD9D": {
+"nome": "Ninja Warriors, The (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"5981D7AF": {
+"nome": "Obocchama-kun (J) [t1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"4D3B0BC9": {
+"nome": "Obocchamakun (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"FF898F87": {
+"nome": "Operation Wolf (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"444639DE": {
+"nome": "Operation Wolf (J)[h1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"FAE0FC60": {
+"nome": "Order of the Griffon (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"8C565CB6": {
+"nome": "Ordyne (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"90E5171D": {
+"nome": "Ordyne (J) [h1][t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"E7BF2A74": {
+"nome": "Ordyne (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"5CDB3F5B": {
+"nome": "Out Live - It's Far a Future on Planet (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"858A7407": {
+"nome": "Out Live - It's Far a Future on Planet (J) [h1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"D4EDE86E": {
+"nome": "Out Run (J) [h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"E203F223": {
+"nome": "OutRun (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"B74EC562": {
+"nome": "Override - Mission Code -Override- (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"86B9A465": {
+"nome": "Override - Mission Code -Override- (J) [t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"7632DB90": {
+"nome": "P-47 - The Freedom Fighter (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"B58F378E": {
+"nome": "P-47 - The Freedom Fighter (J)[t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"14FAD3BA": {
+"nome": "Pac-Land (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"30F09FE0": {
+"nome": "Pac-Land (J)[t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"32542679": {
+"nome": "Pac-Land (Japan)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"D6E30CCD": {
+"nome": "Pac-Land (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"4148FD7C": {
+"nome": "Pachiokun Juuban Shoubu (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"A980E0E9": {
+"nome": "Panza Kick Boxing (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"BB4429B6": {
+"nome": "Paranoia (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"52E2AF59": {
+"nome": "Paranoia (J)[h1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"9893E0E6": {
+"nome": "Paranoia (Japan)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"58770C77": {
+"nome": "Parasol Stars - The Story of Bubble Bobble 3 (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"51E86451": {
+"nome": "Parasol Stars - The Story of Bubble Bobble III (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"45885AFB": {
+"nome": "Parasol Stars - The Story of Bubble Bobble III (J) [o1]",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"E6458212": {
+"nome": "Parasol Stars - The Story of Bubble Bobble III (U)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"647718F9": {
+"nome": "Parodius Da! - Shinwa kara Owarai he (J)",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"388CA340": {
+"nome": "Parodius Da! - Shinwa kara Owarai he (J)[t1](Hack_dragon2snow)",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"740491C2": {
+"nome": "PC Denjin - Punkic Cyborgs (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"8FB4F228": {
+"nome": "PC Denjin - Punkic Cyborgs (Japan) (Alt 1)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"2CB5CD55": {
+"nome": "PC Genjin - Pithecanthropus Computerurus (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"05F399A3": {
+"nome": "PC Genjin - Pithecanthropus Computerurus (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"67B35E6E": {
+"nome": "PC Genjin - Pithecanthropus Computerurus (Japan) (Alt 1)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"3028F7CA": {
+"nome": "PC Genjin 2 - Pithecanthropus Computerurus (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"0C47B7D8": {
+"nome": "PC Genjin 2 - Pithecanthropus Computerurus (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"A170B60E": {
+"nome": "PC Genjin 3 - Pithecanthropus Computerurus (J)",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"D400FC6D": {
+"nome": "PC Genjin 3 - Pithecanthropus Computerurus (J)[h1](by_qqture2005)",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"6F6ED301": {
+"nome": "PC Genjin 3 Special (J) [!]",
+"tamanho": 786432,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"0AA88F33": {
+"nome": "PC Pachi-Slot 777 (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"083C956A": {
+"nome": "Populous (J)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "usa memória própria no mesmo lugar da nossa rotina"
+},
+"0A9ADE99": {
+"nome": "Populous (Japan) (Alt 1)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "usa memória própria no mesmo lugar da nossa rotina"
+},
+"25E0F6E9": {
+"nome": "Power Drift (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"99E6D988": {
+"nome": "Power Drift (Japan) (Alt 1)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"3E647D8B": {
+"nome": "Power Eleven (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"BE8B6E3B": {
+"nome": "Power Gate (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"876822E6": {
+"nome": "Power Gate (J) [t1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"EA324F07": {
+"nome": "Power Golf (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"ED1D3843": {
+"nome": "Power Golf (U)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"7D3E6F33": {
+"nome": "Power League '93 (J)",
+"tamanho": 786432,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"69180984": {
+"nome": "Power League (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"04A85769": {
+"nome": "Power League All Stars GOLD (J) [!]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"C5FDFA89": {
+"nome": "Power League II (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"8AA4B220": {
+"nome": "Power League III (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"30CC3563": {
+"nome": "Power League IV (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"8B61E029": {
+"nome": "Power League V (J)",
+"tamanho": 786432,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"BB654D1C": {
+"nome": "Power League V (J) [o1]",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"29EEC024": {
+"nome": "Power Sports (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"8DEF5AA1": {
+"nome": "Power Tennis (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"11A36745": {
+"nome": "Pro Tennis World Court (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"66B167A9": {
+"nome": "Pro Yakyuu World Stadium '91 (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"34E089A9": {
+"nome": "Pro Yakyuu World Stadium (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"03883EE8": {
+"nome": "Psycho Chaser (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"04801D36": {
+"nome": "Psycho Chaser (J)[t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"6CC10824": {
+"nome": "Psychosis (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"FAA6E187": {
+"nome": "Puzzle Boy (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"965C95B3": {
+"nome": "Puzznic (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"D63B7EEC": {
+"nome": "Puzznic (J) [h1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"CDDC88FF": {
+"nome": "Puzznic (Japan)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"F2E6856D": {
+"nome": "Quiz Toukou Shashin (J)",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"CEC3D28A": {
+"nome": "R-Type (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"45FC8CB9": {
+"nome": "R-Type (Tai Sang Version) (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"149D0511": {
+"nome": "R-Type (Tai Sang Version) (J) [t1]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"91CE5156": {
+"nome": "R-Type (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"56503CC2": {
+"nome": "R-Type Part-1 (J)[t1]无敌版(Hack_dragon2snow)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"F207ECAE": {
+"nome": "R-Type Part-2 (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"417B961D": {
+"nome": "R-Type Part-2 (J) [a1]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"124F430C": {
+"nome": "R-Type Part-2 (J) [b1]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"D74874FE": {
+"nome": "R-Type Part-2 (J) [b2]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"CFDAF48B": {
+"nome": "R-Type Part-2 (J) [b3]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"CDB0225D": {
+"nome": "R-Type Part-2 (J)[t1]无敌版(Hack_dragon2snow)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"CE4FBEFE": {
+"nome": "R-Type Part-2 (Tai Sang Version) (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"5EC2EA12": {
+"nome": "R-Type Part-2 (Tai Sang Version) (J) [b1]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"6EAB778C": {
+"nome": "R-Type Part-2 (Tai Sang Version) (J) [t1]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"D8373DE6": {
+"nome": "Rabio Lepus Special (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"3717377F": {
+"nome": "Rabio Lepus Special (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"3E79734C": {
+"nome": "Racing Damashii (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"850829F2": {
+"nome": "Raiden (J)",
+"tamanho": 786432,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"F20A7283": {
+"nome": "Raiden (J)[t1](by_qqture2005)",
+"tamanho": 786432,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"BC59C31E": {
+"nome": "Raiden (U)",
+"tamanho": 786432,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"00C38E69": {
+"nome": "Rastan Saga II (J)",
+"tamanho": 393216,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"1C4456FC": {
+"nome": "Rastan Saga II (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"6A3727E2": {
+"nome": "Reflectron (aetherbyte)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"2FD65312": {
+"nome": "Rock On (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"3E777072": {
+"nome": "Rock-On (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"91E6896F": {
+"nome": "Ryuukyuu (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"09A0BFCC": {
+"nome": "S.C.I. - Special Criminal Investigation (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"F999356F": {
+"nome": "Sadakichi Nanaban Series Hideyoshi no Ougon (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"0590A156": {
+"nome": "Saigo no Nindou - Ninja Spirit (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"C64BDC16": {
+"nome": "Saigo no Nindou - Ninja Spirit (J)无敌版_BBC",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"FAECCE20": {
+"nome": "Salamander (J)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"78304016": {
+"nome": "Salamander (J)[h2] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"89C046D1": {
+"nome": "Salamander (J)[h3] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"77A924B7": {
+"nome": "Samurai Ghost (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"F436B4AC": {
+"nome": "Santatlantean (aetherbyte)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"2E955051": {
+"nome": "Sekigahara (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"90E6BF49": {
+"nome": "Sengoku Mahjong (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"6923D736": {
+"nome": "Shanghai (J)",
+"tamanho": 131072,
+"situacao": "sim"
+},
+"2E6B6200": {
+"nome": "Shanghai (J) [T+Eng]",
+"tamanho": 131072,
+"situacao": "sim"
+},
+"BC655CF3": {
+"nome": "Shinobi (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"470C6AF0": {
+"nome": "Shinobi (J) [h1](Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"469A0FDF": {
+"nome": "Shiryou Sensen (J)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"2774462C": {
+"nome": "ShockMan (U)",
+"tamanho": 524288,
+"situacao": "sim, com ressalva",
+"explicacao": "use o controle no modo comum, de 2 botões: o próprio jogo não aceita o modo de 6"
+},
+"23EC8970": {
+"nome": "Shougi Shodan Icchokusen (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"457F2BC4": {
+"nome": "Shougi Shoshinsha Muyou (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"DE963B7E": {
+"nome": "Side Arms - Hyper Dyne (Magea Chip) (U) [p1]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"4F2BD39F": {
+"nome": "Side Arms - Hyper Dyne (Tai Sang) (J) [p1][t1]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"642B1782": {
+"nome": "SideArms - Hyper Dyne (J)[t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"E5E7B8B7": {
+"nome": "SideArms - Hyper Dyne (Japan)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"D1993C9F": {
+"nome": "SideArms - Hyper Dyne (USA)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "pode travar"
+},
+"616EA179": {
+"nome": "Silent Debuggers (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"FA4A2D3C": {
+"nome": "Silent Debuggers (J) [h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"FA7E5D66": {
+"nome": "Silent Debuggers (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"B5C4EEBD": {
+"nome": "Sindibad - Chitei no Daimakyuu (J)",
+"tamanho": 393216,
+"situacao": "nao",
+"explicacao": "o jogo não avisa a cada quadro como os outros"
+},
+"4F6E2DBD": {
+"nome": "Sinistron (U)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"4D539C9F": {
+"nome": "Skweek (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"E2842D0F": {
+"nome": "Skweek (J) [h1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"8420B12B": {
+"nome": "Soldier Blade (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"7DD528B6": {
+"nome": "Soldier Blade (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"713A12D3": {
+"nome": "Soldier Blade (Japan)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"4BB68B13": {
+"nome": "Soldier Blade (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"F39F38ED": {
+"nome": "Soldier Blade Special - Caravan Stage (J) [!]",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"68C334DB": {
+"nome": "Soldier Blade Special - Caravan Stage (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"8FCAF2E9": {
+"nome": "Somer Assault (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"D7921DF2": {
+"nome": "Son Son II (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"B3186D7A": {
+"nome": "Son Son II (J) [b1][T+Eng]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"D6C50FF1": {
+"nome": "Son Son II (J)攻击判定HP不减_dhx",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"15E314E2": {
+"nome": "Son Son II (J)攻击判定HP不减无敌隐身_dhx",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"F74E5EB3": {
+"nome": "Sonic Spike - World Championship Beach Volleyball (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"FB37DDC4": {
+"nome": "Soukoban World (J)",
+"tamanho": 131072,
+"situacao": "sim"
+},
+"ACB15611": {
+"nome": "Soukoban World (J) [h1] (Hack_qqture2005)",
+"tamanho": 131072,
+"situacao": "sim"
+},
+"64580427": {
+"nome": "Space Harrier (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"64705990": {
+"nome": "Space Harrier (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"43B05EB8": {
+"nome": "Space Harrier (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"99496DB3": {
+"nome": "Space Invaders - Fukkatsu no Hi (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"375F105E": {
+"nome": "Space Invaders - Fukkatsu no Hi (J)[h1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"8ED0A816": {
+"nome": "Special Criminal Investigation (J) [h1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"1C6FF459": {
+"nome": "Spin Pair (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"A5290DD0": {
+"nome": "Spiral Wave (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"6B319457": {
+"nome": "Splatterhouse (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"9BB43D24": {
+"nome": "Splatterhouse (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"D00CA74F": {
+"nome": "Splatterhouse (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"727F4656": {
+"nome": "Stratego (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"D15CB6BB": {
+"nome": "Street Fighter II' - Champion Edition (J)",
+"tamanho": 2621440,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"F05F8C5C": {
+"nome": "Street Fighter II' - Champion Edition (J) (AvengAngels)[h1]",
+"tamanho": 2621440,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"12AC2B49": {
+"nome": "Street Fighter II' - Champion Edition (J) [a1]",
+"tamanho": 2621440,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"FF24F2EE": {
+"nome": "Street Fighter II' - Champion Edition (J) [b1]",
+"tamanho": 2621440,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"1F818184": {
+"nome": "Street Fighter II' - Champion Edition (J) [b2]",
+"tamanho": 2621440,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"16674188": {
+"nome": "Street Fighter II' - Champion Edition (J) [b3]",
+"tamanho": 2621440,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"D6FC51CE": {
+"nome": "Strip Fighter II (J)",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"EDA089D9": {
+"nome": "Strip Fighter II (J) [h1] (Hack_qqture2005)",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"3347B4C8": {
+"nome": "Super Mario Bros (J) [p1]",
+"tamanho": 65536,
+"situacao": "nao",
+"explicacao": "não abre no simulador, então não dá para provar"
+},
+"A67311FC": {
+"nome": "Super Mario Bros (J) [p1] [t1] (Hack_qqture2005)",
+"tamanho": 65536,
+"situacao": "nao",
+"explicacao": "não abre no simulador, então não dá para provar"
+},
+"56488B36": {
+"nome": "Super Metal Crusher (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"4DDC8C0C": {
+"nome": "Super Metal Crusher (J) [t1](Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"3EB5304A": {
+"nome": "Super Momotarou Dentetsu (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"2BC023FC": {
+"nome": "Super Momotarou Dentetsu II (J)",
+"tamanho": 786432,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"1555697E": {
+"nome": "Super Momotarou Dentetsu II (J) [o1]",
+"tamanho": 1048576,
+"situacao": "nao",
+"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+},
+"5D0E3105": {
+"nome": "Super Star Soldier (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"49F5D2D7": {
+"nome": "Super Star Soldier (J)(by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"DB29486F": {
+"nome": "Super Star Soldier (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"CE2E4F9F": {
+"nome": "Super Volley Ball (J)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "não volta certo"
+},
+"245040B3": {
+"nome": "Super Volley Ball (U)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "não volta certo"
+},
+"FBDDD788": {
+"nome": "Susanoo Densetsu (J) [h1](Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"CF73D8FC": {
+"nome": "Susanoou Densetsu (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"6F4FD790": {
+"nome": "Taito Chase H.Q. (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"033E8C4A": {
+"nome": "Taito Chase H.Q. (J) [o1]",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"DAF99FFA": {
+"nome": "Taito Chase H.Q. (J)[h1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"9298254C": {
+"nome": "Taito Chase H.Q. (U)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"E415EA19": {
+"nome": "Takahashi Meijin no Shin Bouken Jima (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"BC4EC4EC": {
+"nome": "Takahashi Meijin no Shin Bouken-jima (J)[t1](Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"B456A730": {
+"nome": "Takahashi Meijin no Shin Bouken-jima (J)Hack_HeavenTrain",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"F022BE13": {
+"nome": "Takeda Shingen (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"DF7AF71C": {
+"nome": "Takeda Shingen (J) [a1]",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"317C1A69": {
+"nome": "Takeda Shingen (J) [t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"E9D51797": {
+"nome": "Takin' It to the Hoop (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"BAE9CECC": {
+"nome": "TaleSpin (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"EEB6DD43": {
+"nome": "Tatsu no Ko Fighter (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"A6088275": {
+"nome": "Tatsujin (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"EECEB2C5": {
+"nome": "Tatsujin (J)[t1] (Hack_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"C1B26659": {
+"nome": "Tatsujin (Japan) (Proto)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"75CDC81C": {
+"nome": "Tatsunoko Fighter (J)[t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"3B3808BD": {
+"nome": "Ten no Koe Memory Bank (J)",
+"tamanho": 131072,
+"situacao": "sim"
+},
+"2E278CCB": {
+"nome": "Tenseiryuu - Saint Dragon (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"795A76D2": {
+"nome": "Tenseiryuu - Saint Dragon (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"16FFC2E6": {
+"nome": "Terra Cresta II - Mandoraa no Gyakushuu (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"FC5972AA": {
+"nome": "Terra Cresta II - Mandoraa no Gyakushuu (Japan)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"1B2D0077": {
+"nome": "Terra Cresta II - Mandrer no Gyakushuu (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"DDC3E809": {
+"nome": "Thunder Blade (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"F826190A": {
+"nome": "Thunder Blade (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"985D492D": {
+"nome": "Tiger Road (U)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"02C39660": {
+"nome": "Time Cruise (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"CFEC1D6A": {
+"nome": "Time Cruise II (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"8C9F6760": {
+"nome": "Time Cruise II (J)[h2](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"413C500E": {
+"nome": "Timeball (U) [T+Fre1.0_FagEmul]",
+"tamanho": 131072,
+"situacao": "sim"
+},
+"5D395019": {
+"nome": "Timeball (USA)",
+"tamanho": 131072,
+"situacao": "sim"
+},
+"D20F382F": {
+"nome": "Titan (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"53B7784B": {
+"nome": "Toilet Kids (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"E73272AD": {
+"nome": "Toilet Kids (J)[h1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"2F493DAE": {
+"nome": "Tora e no Michi (J)[h1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"82AE3B16": {
+"nome": "Tora eno Michi - Tiger Road (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"B18D102D": {
+"nome": "Toshi Tensou Keikaku - Eternal City (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"34CB17D4": {
+"nome": "Toshi Tensou Keikaku - Eternal City (J) [h1] (Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"72E00BC4": {
+"nome": "Tower of Druaga, The - Druaga no Tou (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"97C5EE9A": {
+"nome": "Toy Shop Boys (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"49A4A445": {
+"nome": "Toy Shop Boys (J)[t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"3AEA2F8F": {
+"nome": "Tricky (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"48E6FD34": {
+"nome": "Tricky Kick (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"61A6E210": {
+"nome": "Tsuppari Oozumo - Heiseiban (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"F70112E5": {
+"nome": "Tsuru Teruhito no Jissen Kabushiki Bai Bai Game (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"EB045EDF": {
+"nome": "Turrican (U)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"10B60601": {
+"nome": "TV Sports Basketball (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"EA54D653": {
+"nome": "TV Sports Basketball (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"968D908A": {
+"nome": "TV Sports Football (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"5E25B557": {
+"nome": "TV Sports Football (U)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"E7529890": {
+"nome": "TV Sports Hockey (J)",
+"tamanho": 393216,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"97FE5BCF": {
+"nome": "TV Sports Hockey (U)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"1CAD4B7F": {
+"nome": "USA Pro Basketball (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"0112D0C7": {
+"nome": "Usagi no Kuni no Kangaroo Race Wallaby!! (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"A3303978": {
+"nome": "Valkyrie no Densetsu (J)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"599AC711": {
+"nome": "Valkyrie no Densetsu (J)[t1](by_qqture2005)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"1B778367": {
+"nome": "Valkyrie no Densetsu (Japan)",
+"tamanho": 524288,
+"situacao": "nao",
+"explicacao": "sem espaço no jogo para a nossa rotina"
+},
+"CFF0558C": {
+"nome": "Veigues - Tactical Gladiator (J)[h1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"04188C5C": {
+"nome": "Veigues Tactical Gladiator (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"99D14FB7": {
+"nome": "Veigues Tactical Gladiator (U)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"C0905CA9": {
+"nome": "Victory Life - Yuu Yuu Jinsei (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"03E28CFF": {
+"nome": "Victory Run (J)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "usa memória própria no mesmo lugar da nossa rotina"
+},
+"05E72011": {
+"nome": "Victory Run (J) [h1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "usa memória própria no mesmo lugar da nossa rotina"
+},
+"85CBD045": {
+"nome": "Victory Run (U)",
+"tamanho": 262144,
+"situacao": "nao",
+"explicacao": "usa memória própria no mesmo lugar da nossa rotina"
+},
+"E4124FE0": {
+"nome": "Vigilante (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"4A0215AE": {
+"nome": "Vigilante (J)[h1] (Hack_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"F688B8E3": {
+"nome": "Vigilante (Japan)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"79D49A0D": {
+"nome": "Vigilante (U)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"1BC36B36": {
+"nome": "Violent Soldier (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"87408026": {
+"nome": "Violent Soldier (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"AD226F30": {
+"nome": "Volfied (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"C2D8C656": {
+"nome": "Volfied (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"BE990010": {
+"nome": "W Ring - The Double Rings (J)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"074BFEC9": {
+"nome": "W-Ring - The Double Rings (J)[t1](by_qqture2005)",
+"tamanho": 393216,
+"situacao": "sim"
+},
+"A2A0776E": {
+"nome": "Wai Wai Mahjong - Yukai na Janyuutachi (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"9B5EBC58": {
+"nome": "Winning Shot (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"59D07314": {
+"nome": "Wonder Momo (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"89C5F0F4": {
+"nome": "Wonder Momo (J) [h1] (Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"4FF29F38": {
+"nome": "Wonder Momo (Japan)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"BE850530": {
+"nome": "World Beach Volley (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"B3EEEA2E": {
+"nome": "World Circuit (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"4186D0C0": {
+"nome": "World Class Baseball (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"A4457DF0": {
+"nome": "World Court Tennis (U)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"A9AB2954": {
+"nome": "World Jockey (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"4B93F0AC": {
+"nome": "World Sports Competition (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"F8F85EEC": {
+"nome": "Xevious - Fardraut Densetsu (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"0E33F914": {
+"nome": "Xevious - Fardraut Densetsu (J)[t1](by_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"3CA7DB48": {
+"nome": "Yo, Bro (U)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"F131B706": {
+"nome": "Youkai Douchuuki (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"D56E716F": {
+"nome": "Youkai Douchuuki (J) (Hack By cyfe)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"B77F2E2F": {
+"nome": "Zero 4 Champ (J)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"EE156721": {
+"nome": "Zero 4 Champ (Japan)",
+"tamanho": 524288,
+"situacao": "sim"
+},
+"67AAB7A1": {
+"nome": "Zipang (J)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"F62C161A": {
+"nome": "Zipang (J) [t1](Hack_qqture2005)",
+"tamanho": 262144,
+"situacao": "sim"
+},
+"8C27E80B": {
+"nome": "Zipang (Japan)",
+"tamanho": 262144,
+"situacao": "sim"
+}
+}

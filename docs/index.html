@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCE-PLUS: um menu novo para o Turbo EverDrive</title>
+<meta name="description" content="PCE-PLUS: menu em português para o clone do Turbo EverDrive, com capas, save state, trapaças, busca e favoritos.">
+<link rel="icon" href="site/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site/estilo.css">
+</head>
+<body>
+<a class="pula" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo">
+  <a class="logo" href="#"><img src="site/logo.svg" width="730" height="140" alt="PCE-PLUS, início"></a>
+  <nav aria-label="Principal"><a href="#serve">Meu cartucho serve?</a><a href="#funcoes">Funções</a><a href="#no-console">Como usar</a><a href="ajuda/index.html">Ajuda</a><a href="https://github.com/ftbraian/PCE-Plus">GitHub</a></nav>
+</header>
+
+<main id="conteudo">
+<div id="inicio">
+  <div class="abre">
+    <div class="texto">
+      <h1>Um menu novo para o seu Turbo EverDrive</h1>
+      <p>Capas, save state, trapaças, busca e favoritos, em português. Você copia para o microSD pelo navegador, e ele abre como um jogo.</p>
+      <div class="acoes"><button type="button" class="botao" data-abrir>Abrir o microSD</button><a href="#serve">Ver se o meu cartucho serve</a></div>
+      <div id="abrir-aviso" class="aviso" role="status" hidden><span id="abrir-texto"></span> <button type="button" class="liso" id="abrir-mesmo" hidden>Continuar com esta pasta mesmo assim</button></div><input type="file" id="pasta" webkitdirectory multiple hidden>
+      <p class="nota" id="navegador" hidden>Este navegador não grava direto no cartão: no fim, você baixa os arquivos e copia. Com o Chrome ou o Edge, no computador, o site grava sozinho.</p>
+      <p class="nota">Nada é instalado no cartucho. O menu original continua lá e volta quando você reinicia o console.</p>
+    </div>
+    <div class="jogo cena"><div class="tocador" data-clipe="hero"><div class="tela"><img class="px" src="img/lista1.png" width="256" height="240" alt="O PCE-PLUS em uso: capas, ficha, trapaças, save state, menu do jogo e troca de tema"></div><svg class="console" viewBox="0 0 496 150" aria-hidden="true">
+      <path class="cs-cabo" d="M204 119c-60 0-62-26-104-22-46 4-50 24-50 56"/><path class="cs-cabo" d="M330 36c0-22 30-14 30-40"/>
+      <path class="cs-sombra" d="M158 142h226l14 8H150z"/>
+      <path class="cs-topo" d="M190 30h164q8 0 11 8l19 56H160l19-56q3-8 11-8z"/>
+      <path class="cs-frente" d="M160 94h224v38q0 10-10 10H170q-10 0-10-10z"/>
+      <path class="cs-linha" d="M160 94h224M198 38h148"/>
+      <path class="cs-fenda" d="M222 50h100l3 12H219z"/>
+      <path class="cs-card" d="M228 56h88l10 40H218z"/><path class="cs-faixa" d="M228 56h88l3 11h-94z"/><path class="cs-brilho" d="M236 74h72l3 14h-78z"/>
+      <path class="cs-chave" d="M184 62h20l-3 14h-22z"/><path class="cs-chave on" d="M194 62h10l-3 14h-10z"/>
+      <circle class="cs-porta" cx="204" cy="119" r="11"/><circle class="cs-plugue" cx="204" cy="119" r="6"/>
+      <path class="cs-linha" d="M236 106h128M236 114h128M236 122h128M236 130h128"/>
+    </svg></div><p class="nota demo">Jogos e capas pertencem aos seus donos.</p></div>
+  </div>
+
+  <section id="serve" class="cinza">
+    <h2>Meu cartucho serve?</h2>
+    <p class="chega">O que decide é a <b>versão do sistema original</b>, que aparece na tela da TV. Dois cartuchos iguais por fora podem ser diferentes por dentro.</p>
+    <div class="confere">
+      <ol class="numeros">
+        <li><div>Ligue o console com o seu cartucho.</div></li>
+        <li><div>No menu original, aperte <b>I</b>. Aparece a tela de informações.</div></li>
+        <li><div>Compare com o quadro. <b>Tudo igual?</b> É a versão em que o PCE-PLUS foi testado.</div></li>
+        <li><div><b>Algo diferente?</b> Ninguém testou ainda. Você pode <a href="#teste">fazer o teste</a>.</div></li>
+      </ol>
+      <figure class="infos"><figcaption>Versão testada e aprovada</figcaption><dl><div><dt>OS Version</dt><dd>4</dd></div><div><dt>Firm. Version</dt><dd>1</dd></div><div><dt>Assembly Date</dt><dd>31.07.2012</dd></div></dl><p>Testada num console de verdade.</p></figure>
+    </div>
+    <div class="cartuchos">
+      <article class="cartucho sim"><div class="selo"><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10l5 5 9-11" fill="none" stroke="#fff" stroke-width="3.6"/></svg>Testado e funciona</div><div class="foto"><img src="img/cartucho-placa-preta.png" width="356" height="498" loading="lazy" alt="Cartucho de placa preta com etiqueta Turbo EverDrive em letras douradas"></div><div class="txt"><h3>Placa preta, “Turbo EverDrive”</h3><p>Com <b>OS Version 4</b> e <b>Firm. Version 1</b>.</p></div></article>
+      <article class="cartucho"><div class="selo"><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 7a4 4 0 1 1 5.3 3.8C10.2 11.2 10 12 10 13M10 15.5v2.7" fill="none" stroke="#fff" stroke-width="2.8"/></svg>Ainda não testado</div><div class="foto"><img src="img/cartucho-gt.png" width="323" height="464" loading="lazy" alt="Cartucho de placa preta com etiqueta GT em letras laranja"></div><div class="txt"><h3>Placa preta, “GT”</h3><p>Dá para experimentar. Confira a versão na tela e <a href="#teste">siga o teste</a>.</p></div></article>
+      <article class="cartucho nao"><div class="selo"><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="#fff" stroke-width="3.4"/></svg>Não deve funcionar</div><div class="foto"><img src="img/cartucho-v2-verde.png" width="314" height="500" loading="lazy" alt="Cartucho de placa verde, com TURBO-ED v2.5 escrito na placa"></div><div class="txt"><h3>Placa verde, “TURBO-ED v2.5”</h3><p>O sistema dele é o <b>Turbo EverDrive V2</b>. Por dentro é outro cartucho. O PRO e o CORE também não devem funcionar.</p></div></article>
+    </div>
+    <p class="vale">A foto só ajuda a reconhecer. O que vale é o que aparece na tela.</p>
+
+    <div class="teste" id="teste">
+      <h3>Minha versão é outra. Como faço o teste?</h3>
+      <p>Você põe só um arquivo no cartão e vê se ele abre. Se não abrir, é só apagar.</p>
+      <div class="dois">
+        <ol class="numeros">
+          <li><div>Copie o microSD inteiro para o computador.</div></li>
+          <li><div>Ponha só o arquivo <code>!MENU PCEPLUS.PCE</code> no cartão, fora das pastas.<br><a class="liso" href="versoes/PCEPLUS-v1.00.pce" download="!MENU PCEPLUS.PCE">Baixar só o menu para o teste</a></div></li>
+          <li><div>Ligue o console. No menu original, escolha <b>!MENU PCEPLUS</b> e aperte <b>RUN</b>.</div></li>
+          <li><div>Veja se a lista de jogos aparece. Se aparecer, abra um jogo.</div></li>
+        </ol>
+        <div class="saidas">
+          <div class="saida"><h3>A lista e o jogo abriram</h3><p>Funciona no seu. <a href="ajuda/index.html#conte-para-nos">Conte para nós</a> qual é a versão, para ajudar outras pessoas.</p></div>
+          <div class="saida ruim"><h3>Tela preta ou um aviso</h3><p>Desligue, apague o arquivo do cartão e siga usando o menu original.</p></div>
+          <p>Antes de abrir o primeiro jogo, o PCE-PLUS confere o cartucho. Se não for o que ele espera, mostra “Cartucho fora do esperado.” e “Nada foi gravado.” e para ali.</p>
+          <p class="nota">Em outras versões, o teste é por sua conta: a conferência ajuda, mas não garante. Se a tela mostrar “Turbo EverDrive V2”, é outro cartucho e o teste não vale a pena.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="funcoes" class="preta">
+    <div class="destaque">
+      <div><h2>Save state: pare onde quiser</h2><p class="chega">Guarde o jogo no meio da fase e volte outro dia, mesmo depois de desligar o console.</p>
+        <span class="num">591</span><p>jogos com save state, um ponto guardado em cada um.</p>
+        <ul><li><span class="combo">SELECT + cima</span> guarda</li><li><span class="combo">SELECT + baixo</span> volta ao ponto</li><li><span class="combo">SELECT + lado</span> abre o menu do jogo</li></ul></div>
+      <div class="tocador" data-clipe="estado"><div class="tela"><img class="px" src="img/como3.png" width="256" height="240" loading="lazy" alt="Guardar o jogo e voltar ao ponto guardado"></div></div>
+    </div>
+  </section>
+
+  <section class="cinza">
+    <div class="destaque inverte">
+      <div><h2>Trapaças certas para o seu jogo</h2><p class="chega">Você liga na ficha do jogo, antes de começar.</p>
+        <ul><li>Só aparecem as feitas para a versão exata do seu jogo.</li><li>Ligue uma ou várias e aperte <b>RUN</b> para jogar.</li><li>Valem só para aquele jogo e são esquecidas ao abrir outro.</li></ul></div>
+      <div class="tocador" data-clipe="trapacas"><div class="tela"><img class="px" src="img/lista1.png" width="256" height="240" loading="lazy" alt="Lista de trapaças na ficha do jogo"></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>E tem mais</h2>
+    <p class="chega">Escolha uma função para ver na tela.</p>
+    <div class="varias">
+      <div class="escolha" role="tablist" aria-label="Funções do menu" aria-orientation="vertical">
+        <button type="button" role="tab" id="fn1" aria-controls="fn-tela" aria-selected="true" data-clipe="capas" data-reserva="lista1.png" data-alt="Lista com a capa ao lado e a ficha do jogo"><b>Capas e ficha</b>A capa ao lado da lista. Na ficha, foto, ano, gênero e jogadores.</button>
+        <button type="button" role="tab" id="fn2" aria-controls="fn-tela" aria-selected="false" tabindex="-1" data-clipe="jogo" data-reserva="como3.png" data-alt="Menu aberto durante o jogo"><b>Menu dentro do jogo</b>SELECT + lado: continuar, guardar, voltar ao ponto ou sair para a lista.</button>
+        <button type="button" role="tab" id="fn3" aria-controls="fn-tela" aria-selected="false" tabindex="-1" data-clipe="busca" data-reserva="menu1.png" data-alt="Teclado de busca com os jogos aparecendo"><b>Busca</b>Procura em todo o cartão enquanto você escreve.</button>
+        <button type="button" role="tab" id="fn4" aria-controls="fn-tela" aria-selected="false" tabindex="-1" data-clipe="favoritos" data-reserva="menu1.png" data-alt="Marcar um jogo e abrir a lista de favoritos"><b>Favoritos e recentes</b>128 favoritos e os 16 últimos jogos que você abriu.</button>
+        <button type="button" role="tab" id="fn5" aria-controls="fn-tela" aria-selected="false" tabindex="-1" data-clipe="temas" data-reserva="lista2.png" data-alt="Os três temas do menu"><b>Três temas</b>PCE Plus, Noite e Turbo. A escolha fica guardada.</button>
+        <button type="button" role="tab" id="fn6" aria-controls="fn-tela" aria-selected="false" tabindex="-1" data-clipe="idiomas" data-reserva="menu1.png" data-alt="Menu em português e em inglês"><b>Português e inglês</b>Muda as telas, as fichas e as trapaças.</button>
+      </div>
+      <div class="painel" id="fn-tela" role="tabpanel" aria-labelledby="fn1"><div class="tocador" id="fn-tocador" data-clipe="capas"><div class="tela"><img class="px" src="img/lista1.png" width="256" height="240" loading="lazy" alt="Lista com a capa ao lado e a ficha do jogo"></div></div></div>
+    </div>
+    <p class="mais"><b>No próprio console:</b> sons que você pode desligar e a tela “Como usar”, com todos os botões.</p>
+    <p class="nota">Jogos, capas e fotos pertencem aos seus donos e aparecem só para mostrar o menu.</p>
+  </section>
+
+  <section id="no-console" class="cinza">
+    <h2>E no console, como eu uso?</h2>
+    <p class="chega">O PCE-PLUS fica no microSD e abre como se fosse um jogo.</p>
+    <div class="uso">
+      <ol class="numeros"><li><div><b>Ligue o console.</b> Aparece o menu original do cartucho, como sempre.</div></li><li><div><b>Escolha !MENU PCEPLUS</b>, logo depois das pastas, e aperte <b>RUN</b>.</div></li><li><div><b>Pronto.</b> Daí em diante, você escolhe e abre os jogos pelo PCE-PLUS.</div></li></ol>
+      <div class="infos limite"><h3>É preciso fazer isso toda vez que ligar</h3><p>É um limite do cartucho. O menu original fica numa memória interna e sempre abre primeiro. O PCE-PLUS não mexe nela, para não pôr o cartucho em risco.</p><p>Para trocar de jogo sem desligar, aperte <b>SELECT + lado</b> e escolha <b>Sair para o menu</b>, nos jogos com save state. Nos outros, reinicie o console e abra o PCE-PLUS de novo.</p></div>
+    </div>
+  </section>
+
+  <section id="versoes">
+    <h2>Versões do menu</h2>
+    <dl class="versoes"><dt>v1.00</dt><dd>Primeira versão pública, com tudo o que as anteriores trouxeram.</dd><dt>v0.23</dt><dd>Cor nova: um vermelho mais fiel nos temas PCE Plus e Noite.</dd><dt>v0.22</dt><dd>Tela “Como usar”, com seis páginas de ajuda.</dd><dt>v0.21</dt><dd>Sons no menu e correção do jogo Tower of Druaga.</dd><dt>v0.20</dt><dd>Escolha entre português e inglês.</dd></dl>
+  </section>
+
+  <section class="duvidas cinza" id="ajuda">
+    <h2>Dúvidas?</h2>
+    <ul><li><a href="ajuda/index.html#serve-no-meu">Serve no meu cartucho?</a></li><li><a href="ajuda/index.html#pode-estragar">Pode estragar o cartucho?</a></li><li><a href="ajuda/index.html#botoes">Quais são os botões?</a></li><li><a href="ajuda/index.html#menu-original">Como volto ao menu original?</a></li><li><a href="ajuda/index.html#sem-save-state">Por que um jogo não tem save state?</a></li><li><a href="ajuda/index.html#tela-preta">Apareceu uma tela preta. E agora?</a></li></ul>
+    <a class="leve" href="ajuda/index.html">Ver todas as perguntas</a>
+  </section>
+</div>
+
+<div id="cartao" hidden>
+  <div class="aberto"><div><b>Cartão aberto: <span id="nome-cartao"></span></b><br><span id="qual"></span></div><a class="leve" href="#" id="outro">Abrir outro cartão</a></div>
+  <ol class="passos" aria-label="Passos"><li><a href="#cartao-menu">1. Menu</a></li><li><a href="#cartao-capas">2. Capas</a></li><li><a href="#cartao-tema">3. Tema e sons</a></li><li><a href="#cartao-pronto">Pronto</a></li></ol>
+  <p id="recado" role="status" hidden></p>
+
+  <div class="passo" hidden><div class="duas"><div class="texto">
+    <div id="menu-tem"><h1 tabindex="-1" id="menu-titulo"></h1><p class="chega" id="menu-texto"></p></div>
+    <div id="menu-novo"><h1 tabindex="-1">Copiar o menu para o cartão</h1><p class="chega">O PCE-PLUS vai para o microSD como se fosse um jogo. Nada é instalado no cartucho.</p>
+      <div>
+      <p class="aviso" id="aviso-v2" hidden>Este cartão parece ser de um Turbo EverDrive <b>V2</b>. Por dentro é outro cartucho, e o PCE-PLUS não foi feito para ele.</p>
+      <fieldset class="quadro"><legend>O que o menu original mostra?</legend>
+        <label class="marca"><input type="radio" name="versao"><span>OS Version <b>4</b>, Firm. Version <b>1</b> e a data <b>31.07.2012</b></span></label>
+        <label class="marca"><input type="radio" name="versao" id="v-outra"><span>Outra coisa, e quero fazer o teste</span></label>
+        <p class="aviso" id="aviso-outra" hidden>Nessa versão ninguém testou ainda. O teste é por sua conta. Se der tela preta ou aviso, apague o arquivo e siga com o menu original.</p></fieldset>
+      <div class="quadro"><label class="marca"><input type="checkbox" id="copia"><span><b>Já copiei o microSD inteiro para o computador.</b> É o que garante voltar atrás.</span></label></div></div></div>
+    <div class="acoes"><button type="button" class="botao" id="gravar-menu"></button><button type="button" class="liso" id="passar-menu" data-vai="capas">Continuar sem mudar</button></div>
+    <p class="nota" id="falta">Responda à pergunta e confirme a cópia para continuar.</p>
+    <details class="outras" id="outras"><summary>Outras versões do menu</summary><p>Você pode voltar a uma versão anterior. Seus favoritos e save states continuam no cartão.</p><div class="acoes" id="outras-lista"></div></details>
+  </div><div class="tocador"><div class="tela"><img class="px" src="img/como1.png" width="256" height="240" alt="Tela Como usar, com os botões do menu"></div></div></div></div>
+
+  <div class="passo" hidden>
+    <h1 tabindex="-1">Capas, fichas, trapaças e save state</h1>
+    <div data-estado="antes"><p class="chega">Encontrei <b id="total"></b> no cartão. O site reconhece cada um, prepara as fichas, as trapaças e o save state, e busca as capas num acervo público. Nenhum jogo sai do seu computador.</p><div class="acoes"><button type="button" class="botao" id="buscar">Preparar os jogos</button><button type="button" class="liso" data-vai="tema">Continuar sem preparar</button></div></div>
+    <div data-estado="busca"><p class="chega">Deixe esta página aberta. Se você parar, o que já veio fica guardado.</p><progress id="barra" max="100" value="0" aria-label="Jogos conferidos"></progress><p class="linha"><span id="conta"></span><span id="resta"></span></p><button type="button" class="leve" id="parar">Parar</button></div>
+    <div data-estado="fim"><p class="chega" id="capas-fim" role="status"></p><div id="numeros" class="numeros-capas"></div><p class="aviso" id="aviso-velho" hidden>O menu do cartão é antigo e não entende o arquivo novo dos save states. Atualize o menu no passo 1 antes de gravar.</p><div class="acoes"><button type="button" class="botao" id="gravar-capas">Gravar no cartão</button><button type="button" class="liso" id="continuar-busca">Continuar a busca</button></div></div>
+    <div class="grade-area" data-estado="antes fim"><h2 class="menor">Seus jogos</h2><p>Clique em um jogo para trocar a capa.</p>
+      <div class="filtros"><input id="filtro" type="search" placeholder="Procurar um jogo" aria-label="Procurar um jogo"><select id="quais" aria-label="Quais jogos mostrar"><option value="">Todos os jogos</option><option value="sem">Só os sem capa</option><option value="com">Só os com capa</option></select></div>
+      <ul id="grade"></ul><p id="nada" hidden>Nenhum jogo aqui. Mude a busca ou o filtro.</p><button type="button" class="leve" id="mais" hidden></button>
+      <div class="acoes" id="trocadas" hidden><button type="button" class="botao" id="gravar-trocas">Gravar as capas trocadas</button></div></div>
+  </div>
+
+  <div class="passo" hidden>
+    <h1 tabindex="-1">Tema e sons</h1><p class="chega">É assim que o menu vai aparecer. Também dá para trocar no console: aperte SELECT na lista.</p>
+    <fieldset class="temas" aria-label="Tema"><label><input type="radio" name="tema" value="PCE Plus" checked><img class="px" src="img/lista1.png" width="256" height="240" alt=""><span>PCE Plus</span></label><label><input type="radio" name="tema" value="Noite"><img class="px" src="img/lista2.png" width="256" height="240" alt=""><span>Noite</span></label><label><input type="radio" name="tema" value="Turbo"><img class="px" src="img/lista3.png" width="256" height="240" alt=""><span>Turbo</span></label></fieldset>
+    <div class="quadro"><label class="marca"><input type="checkbox" id="sons" checked><span><b>Sons do menu ligados</b></span></label></div>
+    <div class="acoes"><button type="button" class="botao" id="gravar-tema">Gravar tema e sons</button><button type="button" class="liso" data-vai="pronto">Continuar sem mudar</button></div>
+  </div>
+
+  <div class="passo" hidden><div class="duas"><div class="texto">
+    <h1 tabindex="-1" id="pronto-titulo">Pronto</h1><br>
+    <div class="quadro"><b>Resumo</b><ul id="resumo"></ul></div>
+    <p class="aviso" id="sem-gravar" hidden>Você trocou capas e ainda não gravou. <a href="#cartao-capas">Voltar às capas</a></p>
+    <div id="com-zip" hidden><div class="acoes"><button type="button" class="botao" id="baixar-zip">Baixar os arquivos</button></div>
+    <ol class="numeros"><li><div>Abra o arquivo baixado. Dentro há uma ou duas pastas numeradas.</div></li><li><div>Copie o que está <b>dentro</b> de cada pasta para o lugar que o nome dela diz. Se o computador perguntar, substitua os arquivos.</div></li><li><div><b>Não troque a pasta PCEPLUS inteira</b> por outra: é nela que ficam seus favoritos e save states.</div></li><li><div>Ejete o cartão antes de tirar.</div></li></ol></div><div id="sem-zip">
+    <h2 class="menor">Agora</h2>
+    <ol class="numeros"><li><div>Ejete o cartão no computador antes de tirar.</div></li><li><div>Ponha o cartão no cartucho e ligue o console.</div></li><li><div>No menu original, escolha <b>!MENU PCEPLUS</b>, logo depois das pastas, e aperte <b>RUN</b>.</div></li></ol></div>
+    <p class="aviso" id="sempre"><b>O menu original sempre aparece primeiro.</b> É um limite do cartucho: o menu dele fica numa memória interna, que o PCE-PLUS não altera. Toda vez que ligar o console, abra o <b>!MENU PCEPLUS</b> por ele.</p><br>
+    <button type="button" class="botao" id="concluir">Concluir</button>
+  </div><div class="tocador"><div class="tela"><img class="px" src="img/lista1.png" width="256" height="240" alt="Primeira tela do PCE-PLUS"></div></div></div></div>
+</div>
+</main>
+
+<footer><p>PCE-PLUS é um projeto de fã, gratuito, criado por ftbraian, sem garantia e sem ligação com os fabricantes do console ou dos cartuchos. Este site não distribui jogos. Jogos, capas e fotos pertencem aos seus donos. O projeto está no <a href="https://github.com/ftbraian/PCE-Plus">GitHub</a>. Capas e dados: libretro. Dados das fichas e trapaças: <a href="https://github.com/libretro/libretro-database">libretro-database</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br">CC BY-SA 4.0</a>.</p></footer>
+
+<dialog id="troca" aria-labelledby="troca-nome"><h2 id="troca-nome" class="menor"></h2>
+  <p class="nota" id="troca-estado"></p>
+  <div class="troca"><div><div class="arte" id="troca-agora"></div><p class="nota" id="troca-aviso" role="status"></p></div><div><label for="troca-busca"><b>Outras capas do acervo</b></label><input type="search" id="troca-busca"><div id="troca-lista"></div><p class="nota" id="troca-vazio"></p><button type="button" class="liso" id="troca-arquivo">Usar uma imagem do computador</button><input type="file" id="imagem" accept="image/*" hidden></div></div>
+  <div class="acoes"><button type="button" class="botao" id="usar">Usar esta capa</button><button type="button" class="liso" id="cancelar">Cancelar</button></div></dialog>
+
+<script src="img/demo/demo.js"></script>
+<script src="site/tocador.js"></script>
+<script src="site/capa.js"></script>
+<script src="site/nucleo.js"></script>
+<script src="site/cartao.js"></script>
+<script src="site/app.js"></script>
+</body>
+</html>

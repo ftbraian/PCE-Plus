@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 730 140" role="img" aria-label="PCE-PLUS">
+<title>PCE-PLUS</title>
+<defs>
+<linearGradient id="l" x1="0" y1="-16" x2="0" y2="116" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4444e"/><stop offset=".45" stop-color="#ec222d"/><stop offset="1" stop-color="#d91722"/></linearGradient>
+<linearGradient id="p" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3a3a3a"/><stop offset=".48" stop-color="#161616"/><stop offset=".5" stop-color="#000"/></linearGradient>
+<clipPath id="c"><path d="M292 -16H690V116H292Z"/></clipPath>
+</defs>
+<g transform="translate(31 18) skewX(-14)">
+<path fill="#b04500" d="M292 -10H690V122H292Z"/>
+<path fill="url(#l)" d="M292 -16H690V116H292Z"/>
+<g clip-path="url(#c)"><g fill="#c94f00" opacity=".55"><path d="M560 -14H690V-8H560Z"/><path d="M590 -2H690V4H590Z"/><path d="M616 10H690V16H616Z"/><path d="M638 22H690V28H638Z"/><path d="M656 34H690V40H656Z"/></g><path fill="#fff" opacity=".7" d="M292 -16H690V-13H292Z"/></g>
+<g fill="#8f3800" transform="translate(5 5)"><path transform="translate(314)" d="M0 0H58Q90 0 90 33.5Q90 67 58 67H33V100H0ZM33 24V43H51Q58 43 58 33.5Q58 24 51 24Z"/><path transform="translate(411)" d="M0 0H33V74H72V100H0Z"/><path transform="translate(490)" d="M0 0H33V61Q33 74 44 74Q55 74 55 61V0H88V60Q88 100 44 100Q0 100 0 60Z"/><path transform="translate(585)" d="M35 0H82V25H39Q32 25 32 31Q32 37 39 37H51Q86 37 86 68.5Q86 100 51 100H2V75H46Q53 75 53 68.5Q53 62 46 62H34Q0 62 0 31Q0 0 35 0Z"/></g>
+<g fill="#fff"><path transform="translate(314)" d="M0 0H58Q90 0 90 33.5Q90 67 58 67H33V100H0ZM33 24V43H51Q58 43 58 33.5Q58 24 51 24Z"/><path transform="translate(411)" d="M0 0H33V74H72V100H0Z"/><path transform="translate(490)" d="M0 0H33V61Q33 74 44 74Q55 74 55 61V0H88V60Q88 100 44 100Q0 100 0 60Z"/><path transform="translate(585)" d="M35 0H82V25H39Q32 25 32 31Q32 37 39 37H51Q86 37 86 68.5Q86 100 51 100H2V75H46Q53 75 53 68.5Q53 62 46 62H34Q0 62 0 31Q0 0 35 0Z"/></g>
+<g fill="url(#p)"><path transform="translate(0)" d="M0 0H58Q90 0 90 33.5Q90 67 58 67H33V100H0ZM33 24V43H51Q58 43 58 33.5Q58 24 51 24Z"/><path transform="translate(97)" d="M38 0H86V26H44Q33 26 33 38V62Q33 74 44 74H86V100H38Q0 100 0 62V38Q0 0 38 0Z"/><path transform="translate(191)" d="M0 0H80V25H33V38H74V62H33V75H80V100H0Z"/></g>
+</g>
+</svg>

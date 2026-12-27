@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ajuda do PCE-PLUS</title>
+<meta name="description" content="Perguntas e respostas sobre o PCE-PLUS: como começar, botões, save state, trapaças, capas e problemas.">
+<link rel="icon" href="../site/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site/estilo.css">
+</head>
+<body class="ajuda">
+<a class="pula" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo">
+  <a class="logo" href="../index.html"><img src="../site/logo.svg" width="730" height="140" alt="PCE-PLUS, início"></a>
+  <nav aria-label="Principal"><a href="../index.html">Início</a><a href="index.html" aria-current="page">Ajuda</a><a href="https://github.com/ftbraian/PCE-Plus">GitHub</a></nav>
+</header>
+<main id="conteudo">
+  <div class="pergunta">
+    <h1>Como podemos ajudar?</h1>
+    <p>Dúvidas sobre o menu, o save state, as capas e este site.</p>
+    <input id="procurar" type="search" placeholder="Digite uma palavra, como capa ou favorito" aria-label="Procurar nas perguntas" hidden>
+    <div id="assuntos" role="group" aria-label="Assunto" hidden></div>
+    <p id="achadas" role="status"></p>
+  </div>
+
+  <section class="assunto" data-assunto="Começar">
+    <h2>Começar</h2>
+    <details id="serve-no-meu"><summary>Serve no meu cartucho?</summary><div><p>Ligue o console e, no menu original, aperte <b>I</b>. O PCE-PLUS foi testado num console com um cartucho que mostra <b>OS Version 4</b>, <b>Firm. Version 1</b> e <b>Assembly Date 31.07.2012</b>.</p><p>Se a sua tela mostra outra versão, ninguém testou ainda. Você pode <a href="#fazer-o-teste">fazer o teste</a>. O “Turbo EverDrive V2”, o PRO e o CORE são cartuchos diferentes por dentro e não devem funcionar.</p></div></details>
+    <details id="como-comecar"><summary>Como ponho o PCE-PLUS no cartão?</summary><div><ol><li>Copie o microSD inteiro para o computador.</li><li>Abra <a href="../index.html">a página inicial</a> no Chrome ou no Edge, no computador, clique em <b>Abrir o microSD</b> e escolha o cartão inteiro.</li><li>Siga os passos: menu, capas, tema e sons.</li><li>Ejete o cartão no computador, ponha no cartucho e ligue o console.</li></ol></div></details>
+    <details id="como-abrir"><summary>Como abro o PCE-PLUS no console?</summary><div><p>Ligue o console. No menu original, escolha <b>!MENU PCEPLUS</b>, que fica logo depois das pastas, e aperte <b>RUN</b>. É preciso fazer isso cada vez que você liga o console.</p></div></details>
+    <details id="fazer-o-teste"><summary>Minha versão é outra. Como faço o teste?</summary><div><ol><li>Copie o microSD inteiro para o computador.</li><li>Ponha só o arquivo <code>!MENU PCEPLUS.PCE</code> no cartão, fora das pastas.</li><li>No menu original, escolha esse arquivo e aperte <b>RUN</b>.</li><li>Se a lista aparecer, abra um jogo.</li></ol><p>A lista e o jogo abriram? Funciona no seu cartucho. <a href="#conte-para-nos">Conte para nós</a>. Apareceu tela preta ou um aviso? Desligue, apague o arquivo e siga usando o menu original.</p><p>Nessas versões, o teste é por sua conta. O menu confere o cartucho antes de abrir o primeiro jogo, mas isso não garante que nada dê errado.</p></div></details>
+    <details id="pode-estragar"><summary>Pode estragar o cartucho?</summary><div><p>O PCE-PLUS não troca o menu do cartucho. Ele fica no microSD e abre como um jogo. Antes de abrir o primeiro jogo, confere o cartucho; se não for o esperado, avisa e para sem gravar.</p><p>Mesmo assim, é um projeto de fã, sem garantia, e só foi testado na versão mostrada em <a href="#serve-no-meu">Serve no meu cartucho?</a>.</p></div></details>
+    <details id="liga-direto"><summary>Por que o console não liga direto no PCE-PLUS?</summary><div><p>Por um limite do cartucho. O menu original fica numa memória interna, que o PCE-PLUS não altera, e por isso sempre aparece primeiro. Toda vez que ligar o console, escolha <b>!MENU PCEPLUS</b> e aperte <b>RUN</b>.</p></div></details>
+    <details id="menu-original"><summary>Como volto ao menu original?</summary><div><p>Reinicie o console: o menu original aparece. Para deixar de usar o PCE-PLUS, apague do cartão o arquivo <code>!MENU PCEPLUS.PCE</code>. Se também apagar a pasta <code>PCEPLUS</code>, você perde os favoritos e os save states.</p></div></details>
+    <details id="como-atualizar"><summary>Saiu uma versão nova. Como atualizo?</summary><div><p>Abra o cartão no site. A versão nova aparece no primeiro passo. Seus favoritos e save states continuam como estão.</p></div></details>
+    <details id="quanto-custa"><summary>É pago? Vem com jogos?</summary><div><p>É gratuito. Não vem com jogos, e este projeto não ajuda a encontrá-los.</p></div></details>
+    <details id="jogos-de-cd"><summary>Serve para jogos de CD?</summary><div><p>Não. O PCE-PLUS abre só jogos de cartão, em arquivos <code>.pce</code>.</p></div></details>
+  </section>
+
+  <section class="assunto" data-assunto="Menu">
+    <h2>Menu</h2>
+    <details id="botoes"><summary>Quais são os botões?</summary><div><p>Na lista de jogos:</p><div class="rola"><table><thead><tr><th>Botão</th><th>Toque</th><th>Segurando</th></tr></thead><tbody><tr><td>Cima e baixo</td><td>escolhe</td><td>rola rápido</td></tr><tr><td>Lados</td><td>muda a página</td><td></td></tr><tr><td><b>I</b></td><td>abre a ficha</td><td>marca favorito</td></tr><tr><td><b>II</b></td><td>volta</td><td>mostra favoritos</td></tr><tr><td><b>SELECT</b></td><td>abre o menu</td><td>busca</td></tr><tr><td><b>RUN</b></td><td>abre o último jogo</td><td>mostra recentes</td></tr></tbody></table></div><p>No console, essa lista está em <b>SELECT &gt; Como usar</b>.</p></div></details>
+    <details id="abrir-jogo"><summary>Como abro um jogo?</summary><div><p>Escolha o jogo e aperte <b>I</b> para ver a ficha. Nela, aperte <b>I</b> em <b>Jogar</b>, ou <b>RUN</b>. <b>II</b> volta para a lista.</p><p>Não desligue o console enquanto aparecer “Preparando...”.</p></div></details>
+    <details id="ficha"><summary>O que tem na ficha do jogo?</summary><div><p>As opções Jogar, Trapaças e Favorito, o aviso de save state, uma foto, o ano, os jogadores, o gênero, a produtora e a editora. O que ninguém informou não aparece.</p></div></details>
+    <details id="buscar-jogo"><summary>Como busco um jogo?</summary><div><p>Na lista, segure <b>SELECT</b>. Escolha as letras com o direcional: <b>I</b> escreve, <b>II</b> apaga e <b>RUN</b> mostra a lista. Com duas letras, o menu já procura em todo o cartão. Sem letras, <b>II</b> fecha a busca.</p></div></details>
+    <details id="favoritos"><summary>Como uso os favoritos?</summary><div><p>Segure <b>I</b> em um jogo para marcar ou desmarcar. Segure <b>II</b> para ver todos. Cabem 128, e eles continuam lá depois de desligar.</p></div></details>
+    <details id="recentes"><summary>Como vejo os últimos jogos que abri?</summary><div><p>Segure <b>RUN</b> na lista. Aparecem os 16 últimos. Um toque curto em <b>RUN</b> abre direto o último jogo.</p></div></details>
+    <details id="mudar-de-pasta"><summary>Mudei um jogo de pasta. Perco o favorito?</summary><div><p>Não, se o nome do arquivo continuar o mesmo: o menu procura o jogo no cartão inteiro. Se o arquivo foi apagado, aparece “Este jogo saiu do cartão.”.</p></div></details>
+    <details id="tema-idioma-sons"><summary>Como troco o tema, o idioma ou os sons?</summary><div><p>Na lista, aperte <b>SELECT</b>. Vá até <b>Tema</b>, <b>Idioma</b> ou <b>Sons</b> e aperte <b>I</b>. São três temas, português ou inglês, e sons ligados ou desligados. A escolha fica guardada.</p></div></details>
+    <details id="nome-cortado"><summary>Por que o nome do jogo aparece cortado?</summary><div><p>A lista divide a tela com a capa. O nome mais completo do jogo escolhido aparece embaixo.</p></div></details>
+  </section>
+
+  <section class="assunto" data-assunto="Save state e trapaças">
+    <h2>Save state e trapaças</h2>
+    <details id="usar-save-state"><summary>Como guardo o jogo e volto depois?</summary><div><p>Durante o jogo:</p><ul><li><b>SELECT + cima</b> guarda o ponto;</li><li><b>SELECT + baixo</b> volta ao ponto;</li><li><b>SELECT + lado</b> abre o menu do jogo.</li></ul><p>Tela verde: guardou. Tela vermelha: não deu. O ponto continua guardado depois de desligar.</p></div></details>
+    <details id="quantos-pontos"><summary>Quantos pontos posso guardar?</summary><div><p>Um por jogo. Guardar de novo troca o ponto anterior.</p></div></details>
+    <details id="quais-jogos"><summary>Como sei se um jogo tem save state?</summary><div><p>A ficha do jogo diz: “não tem”, “sim, vazio” ou “guardado”. São 591 jogos com save state.</p></div></details>
+    <details id="sem-save-state"><summary>Por que um jogo não tem save state?</summary><div><p>Cada jogo foi testado antes de entrar na lista. Alguns ficaram de fora porque não têm espaço livre para o recurso ou porque não voltaram certo no teste. Os maiores, com mais de 512 KB, ainda não foram avaliados.</p><p>Traduções e versões modificadas também contam como jogos diferentes, e nem todas estão na lista.</p></div></details>
+    <details id="menu-do-jogo"><summary>O que faz o menu dentro do jogo?</summary><div><p><b>SELECT + lado</b> abre quatro opções: continuar, guardar o save state, voltar ao save state e sair para a lista. Ele só existe nos jogos com save state. Se não abrir numa tela de carregamento, tente de novo um pouco depois.</p></div></details>
+    <details id="sair-do-jogo"><summary>Como saio de um jogo sem save state?</summary><div><p>Desligue e ligue o console. Depois, abra o PCE-PLUS de novo pelo menu original.</p></div></details>
+    <details id="usar-trapacas"><summary>Como uso as trapaças?</summary><div><p>Na ficha do jogo, vá até <b>Trapaças</b> e aperte <b>I</b>. Na lista, <b>I</b> liga ou desliga e <b>RUN</b> joga. Elas valem só para aquele jogo e são esquecidas quando você abre outro.</p></div></details>
+    <details id="sem-trapacas"><summary>Por que um jogo não tem trapaças?</summary><div><p>Uma trapaça feita para outra versão pode travar o jogo. Por isso, só entram as da versão exata do arquivo que está no seu cartão.</p></div></details>
+    <details id="trapaca-e-save"><summary>Liguei trapaças e o save state sumiu</summary><div><p>Em alguns jogos não há espaço para os dois. Nesses, aparece “Sem save state” ao abrir com trapaças. Abra o jogo sem elas para o save state voltar.</p></div></details>
+  </section>
+
+  <section class="assunto" data-assunto="Capas">
+    <h2>Capas</h2>
+    <details id="de-onde-vem"><summary>De onde vêm as capas e os dados?</summary><div><p>Do <a href="https://github.com/libretro-thumbnails">libretro-thumbnails</a> e do <a href="https://github.com/libretro/libretro-database">libretro-database</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br">CC BY-SA 4.0</a>), dois acervos públicos. A arte das capas pertence aos seus donos.</p></div></details>
+    <details id="sem-capa"><summary>Por que alguns jogos ficam sem capa?</summary><div><p>Demonstrações, músicas e alguns jogos não têm capa no acervo. No passo <b>2. Capas</b>, use o filtro <b>Só os sem capa</b> para ver quais são e clique no jogo para escolher uma.</p></div></details>
+    <details id="trocar-capa"><summary>Posso trocar uma capa?</summary><div><p>Sim. No passo <b>2. Capas</b>, clique no jogo, escolha outra capa do acervo ou uma imagem do computador e clique em <b>Usar esta capa</b>. No fim, clique no botão vermelho para gravar.</p></div></details>
+    <details id="capa-sumiu"><summary>Renomeei um jogo e a capa sumiu</summary><div><p>A capa é achada pelo nome do arquivo. Abra o cartão no site e busque as capas de novo.</p></div></details>
+    <details id="ano-diferente"><summary>O ano ou a editora está diferente. Por quê?</summary><div><p>Quando não há dados da versão exata, a ficha usa os do jogo de mesmo nome, que podem ser do lançamento em outro país.</p></div></details>
+  </section>
+
+  <section class="assunto" data-assunto="Site">
+    <h2>Site</h2>
+    <details id="navegadores"><summary>Quais navegadores funcionam?</summary><div><p>O Chrome e o Edge, no computador, gravam direto no microSD. Nos outros, o site prepara os arquivos para você baixar e copiar para o cartão.</p></div></details>
+    <details id="meus-arquivos"><summary>Meus jogos são enviados para algum lugar?</summary><div><p>Não. O site lê e grava o cartão no seu próprio navegador. Nenhum arquivo do cartão sai do computador.</p></div></details>
+    <details id="o-que-grava"><summary>O que fica gravado no cartão?</summary><div><p>O menu, <code>!MENU PCEPLUS.PCE</code>, fora das pastas. O resto fica na pasta <code>PCEPLUS</code>:</p><ul><li><code>CAPAS.DAT</code>, <code>FICHAS.DAT</code> e <code>FOTOS.DAT</code>: capas, dados e fotos;</li><li><code>TRAPACAS.DAT</code>: trapaças;</li><li><code>ESTADOS.DAT</code>: quais jogos têm save state;</li><li><code>SALVOS.DAT</code> e <code>SALVOS2.DAT</code>: seus save states;</li><li><code>DADOS.DAT</code>: favoritos, recentes, tema, idioma e sons.</li></ul></div></details>
+    <details id="pasta-pceplus"><summary>Posso apagar a pasta PCEPLUS?</summary><div><p>Não apague: ela guarda os seus favoritos e save states. Ela não aparece na lista do PCE-PLUS, mas continua no cartão.</p></div></details>
+  </section>
+
+  <section class="assunto" data-assunto="Problemas">
+    <h2>Problemas</h2>
+    <details id="tela-preta"><summary>Apareceu uma tela preta. E agora?</summary><div><ol><li>Desligue e ligue o console. O menu original deve aparecer.</li><li>Se a tela preta foi ao abrir o PCE-PLUS, apague o arquivo <code>!MENU PCEPLUS.PCE</code> do cartão e copie de novo.</li><li>Se continuar, siga com o menu original e <a href="#conte-para-nos">conte para nós</a>.</li></ol></div></details>
+    <details id="fora-do-esperado"><summary>“Cartucho fora do esperado.”</summary><div><p>O seu cartucho não é igual ao que o PCE-PLUS conhece. Ele parou antes de abrir o jogo, e nada foi gravado. Desligue, apague o arquivo do menu e siga com o menu original. Se puder, <a href="#conte-para-nos">conte para nós</a> qual é a versão.</p></div></details>
+    <details id="arrumando"><summary>“Arrumando o menu...”</summary><div><p>O menu original às vezes lê errado um arquivo que ficou em pedaços no cartão. O PCE-PLUS percebe e se conserta sozinho. Espere terminar, sem desligar. Se ele pedir, copie o arquivo do menu para o cartão de novo.</p></div></details>
+    <details id="jogo-travou"><summary>O jogo travou</summary><div><p>Desligue e ligue o console. Se havia trapaças ligadas, abra o jogo sem elas.</p></div></details>
+    <details id="tela-vermelha"><summary>A tela ficou vermelha ao guardar</summary><div><p>O save state não foi guardado. Tente de novo em outro momento do jogo.</p></div></details>
+    <details id="falta-dados"><summary>“Falta o arquivo DADOS.DAT.”</summary><div><p>Sem esse arquivo, o menu abre os jogos, mas não guarda favoritos, recentes nem ajustes. Abra o cartão no site para pôr o arquivo de volta.</p></div></details>
+    <details id="cartao-fat32"><summary>O menu não consegue ler o cartão</summary><div><p>O cartão precisa estar no formato FAT32. Se for preciso formatar, copie tudo para o computador antes, porque formatar apaga o cartão.</p></div></details>
+    <details id="conte-para-nos"><summary>Meu problema não está aqui</summary><div><p>Conte no <a href="https://github.com/ftbraian/PCE-Plus/issues">GitHub</a>. Diga a versão do PCE-PLUS, o que a tela de informações do menu original mostra, o que você fez e o que apareceu. Uma foto da TV ajuda. Não anexe jogos.</p></div></details>
+  </section>
+  <div class="fim-ajuda"><a class="leve" href="../index.html">Voltar para a página inicial</a></div>
+</main>
+<footer><p>PCE-PLUS é um projeto de fã, gratuito, criado por ftbraian, sem garantia e sem ligação com os fabricantes do console ou dos cartuchos. Este site não distribui jogos. <a href="https://github.com/ftbraian/PCE-Plus">GitHub</a>.</p></footer>
+<script src="../site/ajuda.js"></script>
+</body>
+</html>

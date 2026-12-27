@@ -1,0 +1,8119 @@
+{
+"Adventure Island (Japan)": {
+"crc": "8E71D4F3",
+"tamanho": 262144,
+"espaco": [
+8139,
+33
+],
+"vetor": 57433,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+5146,
+40
+]
+]
+],
+[
+"Ouro infinito",
+[
+[
+5154,
+9
+]
+]
+],
+[
+"Bolas de fogo sem fim",
+[
+[
+5126,
+99
+]
+]
+],
+[
+"Redemoinho infinito",
+[
+[
+5127,
+99
+]
+]
+],
+[
+"Flechas infinitas",
+[
+[
+5128,
+99
+]
+]
+],
+[
+"Bumerangue infinito",
+[
+[
+5129,
+99
+]
+]
+],
+[
+"Raios infinitos",
+[
+[
+5130,
+99
+]
+]
+],
+[
+"Ouro no máximo",
+[
+[
+5149,
+9
+],
+[
+5150,
+9
+],
+[
+5151,
+9
+],
+[
+5152,
+9
+],
+[
+5153,
+9
+]
+]
+],
+[
+"Espada lendária",
+[
+[
+5096,
+1
+]
+]
+],
+[
+"Espada de marfim",
+[
+[
+5097,
+1
+]
+]
+],
+[
+"Espada de mithril",
+[
+[
+5098,
+1
+]
+]
+],
+[
+"Espada do xogum",
+[
+[
+5099,
+1
+]
+]
+],
+[
+"Espada de cristal",
+[
+[
+5100,
+1
+]
+]
+],
+[
+"Sabre do trovão",
+[
+[
+5101,
+1
+]
+]
+],
+[
+"Sabre mágico",
+[
+[
+5102,
+1
+]
+]
+],
+[
+"Espada da sorte",
+[
+[
+5103,
+1
+]
+]
+],
+[
+"Espada Muramasa",
+[
+[
+5104,
+1
+]
+]
+],
+[
+"Espada Tasmaniana",
+[
+[
+5105,
+1
+]
+]
+],
+[
+"Escudo lendário",
+[
+[
+5106,
+1
+]
+]
+],
+[
+"Escudo de marfim",
+[
+[
+5107,
+1
+]
+]
+],
+[
+"Escudo de mithril",
+[
+[
+5108,
+1
+]
+]
+],
+[
+"Escudo do xogum",
+[
+[
+5109,
+1
+]
+]
+],
+[
+"Escudo de cristal",
+[
+[
+5110,
+1
+]
+]
+],
+[
+"Escudo de cavaleiro",
+[
+[
+5111,
+1
+]
+]
+],
+[
+"Escudo dançante",
+[
+[
+5112,
+1
+]
+]
+],
+[
+"Escudo Aqua",
+[
+[
+5113,
+1
+]
+]
+],
+[
+"Escudo mestre",
+[
+[
+5114,
+1
+]
+]
+],
+[
+"Escudo celestial",
+[
+[
+5115,
+1
+]
+]
+],
+[
+"Armadura lendária",
+[
+[
+5116,
+1
+]
+]
+],
+[
+"Armadura de marfim",
+[
+[
+5117,
+1
+]
+]
+],
+[
+"Armadura de mithril",
+[
+[
+5118,
+1
+]
+]
+],
+[
+"Armadura do xogum",
+[
+[
+5119,
+1
+]
+]
+],
+[
+"Armadura de cristal",
+[
+[
+5120,
+1
+]
+]
+],
+[
+"Armadura de goblin",
+[
+[
+5121,
+1
+]
+]
+],
+[
+"Armadura de samurai",
+[
+[
+5122,
+1
+]
+]
+],
+[
+"Armadura de dragão",
+[
+[
+5123,
+1
+]
+]
+],
+[
+"Armadura do príncipe",
+[
+[
+5124,
+1
+]
+]
+],
+[
+"Armadura de Hades",
+[
+[
+5125,
+1
+]
+]
+]
+]
+},
+"Aero Blasters (USA)": {
+"crc": "B03E0B32",
+"tamanho": 524288,
+"espaco": [
+8131,
+41
+],
+"vetor": 57455,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+7121,
+2
+]
+]
+],
+[
+"Invencível",
+[
+[
+1412,
+1
+]
+]
+],
+[
+"Créditos infinitos",
+[
+[
+0,
+9
+]
+]
+],
+[
+"Vidas infinitas: jog. 1",
+[
+[
+7121,
+9
+]
+]
+],
+[
+"Vidas infinitas: jog. 2",
+[
+[
+7122,
+9
+]
+]
+],
+[
+"Invencível: jog. 2",
+[
+[
+1413,
+1
+]
+]
+]
+]
+},
+"After Burner II (Japan) (En)": {
+"crc": "CA72A828",
+"tamanho": 524288,
+"espaco": [
+2323,
+233
+],
+"vetor": 60734,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+4275,
+3
+]
+]
+],
+[
+"Mísseis infinitos",
+[
+[
+4276,
+80
+]
+]
+],
+[
+"Inimigos não atiram",
+[
+[
+37,
+25
+]
+]
+]
+]
+},
+"Alien Crush (Japan) (En)": {
+"crc": "60EDF4E1",
+"tamanho": 262144,
+"espaco": [
+8139,
+33
+],
+"vetor": 57748,
+"trapacas": [
+[
+"Bolas infinitas",
+[
+[
+70,
+3
+]
+]
+]
+]
+},
+"Alien Crush (USA)": {
+"crc": "EA488494",
+"tamanho": 262144,
+"espaco": [
+4672,
+14
+],
+"vetor": 57774,
+"trapacas": [
+[
+"Bolas infinitas",
+[
+[
+70,
+3
+]
+]
+]
+]
+},
+"Appare! Gateball (Japan)": {
+"crc": "2B54CBA2",
+"tamanho": 262144,
+"espaco": [
+7875,
+281
+],
+"vetor": 57422,
+"trapacas": [
+[
+"Partida rápida",
+[
+[
+2471,
+96
+]
+]
+]
+]
+},
+"Armed F (Japan) (En)": {
+"crc": "20EF87FD",
+"tamanho": 262144,
+"espaco": [
+8021,
+135
+],
+"vetor": 57444,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+29,
+3
+]
+]
+],
+[
+"Invencível",
+[
+[
+522,
+197
+]
+]
+],
+[
+"Tipos F infinitos",
+[
+[
+44,
+3
+]
+]
+]
+]
+},
+"Atomic Robo-Kid Special (Japan) (En)": {
+"crc": "DD175EFD",
+"tamanho": 524288,
+"espaco": [
+7265,
+512
+],
+"vetor": 57581,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+529,
+3
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+3997,
+20
+]
+]
+],
+[
+"Invencível",
+[
+[
+3999,
+2
+]
+]
+]
+]
+},
+"Ballistix (USA)": {
+"crc": "420FA189",
+"tamanho": 262144,
+"espaco": [
+7829,
+327
+],
+"vetor": 57508,
+"trapacas": [
+[
+"Adversário não pontua",
+[
+[
+1757,
+0
+]
+]
+]
+]
+},
+"Bari Bari Densetsu (Japan)": {
+"crc": "C267E25D",
+"tamanho": 393216,
+"espaco": [
+8005,
+151
+],
+"vetor": 57610,
+"trapacas": [
+[
+"Volta mais rápida",
+[
+[
+4187,
+1
+]
+]
+],
+[
+"Vitória ou última volta",
+[
+[
+2694,
+1
+]
+]
+],
+[
+"Sempre em primeiro",
+[
+[
+2692,
+1
+],
+[
+2693,
+1
+],
+[
+3239,
+1
+]
+]
+]
+]
+},
+"Barunba (Japan)": {
+"crc": "4A3DF3CA",
+"tamanho": 524288,
+"espaco": [
+7265,
+512
+],
+"vetor": 57516,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+1666,
+5
+]
+]
+],
+[
+"Invulnerável",
+[
+[
+1699,
+58
+]
+]
+]
+]
+},
+"Batman (Japan) (En)": {
+"crc": "106BB7B2",
+"tamanho": 393216,
+"espaco": [
+8026,
+130
+],
+"vetor": 57427,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+5034,
+2
+]
+]
+],
+[
+"Tempo parado",
+[
+[
+5031,
+9
+]
+]
+],
+[
+"Invencível",
+[
+[
+135,
+0
+]
+]
+],
+[
+"Escolher a fase",
+[
+[
+88,
+0
+]
+]
+],
+[
+"Falta só 1 item na fase",
+[
+[
+5035,
+1
+]
+]
+]
+]
+},
+"Battle Lode Runner (Japan) (En)": {
+"crc": "59E44F45",
+"tamanho": 262144,
+"espaco": [
+7305,
+512
+],
+"vetor": 57428,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+2418,
+2
+]
+]
+],
+[
+"Invencível a inimigos",
+[
+[
+3195,
+0
+]
+]
+]
+]
+},
+"Benkei Gaiden (Japan)": {
+"crc": "E1A73797",
+"tamanho": 393216,
+"espaco": [
+8082,
+74
+],
+"vetor": 58088,
+"trapacas": [
+[
+"Ouro infinito",
+[
+[
+183,
+255
+],
+[
+184,
+255
+]
+]
+],
+[
+"Vida atual cheia",
+[
+[
+513,
+255
+]
+]
+],
+[
+"Vida máxima no topo",
+[
+[
+707,
+255
+]
+]
+]
+]
+},
+"Blazing Lazers (USA)": {
+"crc": "B4A1B0F6",
+"tamanho": 393216,
+"espaco": [
+7345,
+512
+],
+"vetor": 60296,
+"trapacas": [
+[
+"Bombas infinitas",
+[
+[
+897,
+3
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+893,
+2
+]
+]
+],
+[
+"Invencível",
+[
+[
+4880,
+2
+]
+]
+]
+]
+},
+"Blodia (Japan) (En)": {
+"crc": "958BCD09",
+"tamanho": 131072,
+"espaco": [
+7147,
+512
+],
+"vetor": 57595,
+"trapacas": [
+[
+"Sem contagem regressiva",
+[
+[
+5676,
+9
+],
+[
+5677,
+9
+],
+[
+5678,
+9
+]
+]
+]
+]
+},
+"Bloody Wolf (USA)": {
+"crc": "37BAF6BC",
+"tamanho": 524288,
+"espaco": [
+7992,
+164
+],
+"vetor": 57460,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+1285,
+3
+]
+]
+],
+[
+"Granadas infinitas",
+[
+[
+1306,
+32
+]
+]
+],
+[
+"Chefe fácil",
+[
+[
+65,
+0
+]
+]
+],
+[
+"Chefe fácil (2)",
+[
+[
+1302,
+6
+]
+]
+]
+]
+},
+"Bodycon Quest II - Kyuseishu (Japan)": {
+"crc": "FFD92458",
+"tamanho": 524288,
+"espaco": [
+8063,
+109
+],
+"vetor": 57468,
+"trapacas": [
+[
+"Vida infinita",
+[
+[
+2302,
+255
+]
+]
+],
+[
+"Ouro infinito",
+[
+[
+2303,
+255
+],
+[
+2304,
+255
+]
+]
+]
+]
+},
+"Bomberman '93 (USA)": {
+"crc": "56171C1C",
+"tamanho": 524288,
+"espaco": [
+7871,
+301
+],
+"vetor": 57618,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+6303,
+2
+]
+]
+],
+[
+"Tempo parado",
+[
+[
+182,
+59
+]
+]
+]
+]
+},
+"Bomberman '94 (Japan)": {
+"crc": "05362516",
+"tamanho": 1048576,
+"espaco": [
+7563,
+512
+],
+"vetor": 57651,
+"trapacas": [
+[
+"Tempo infinito",
+[
+[
+7051,
+89
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+5892,
+3
+]
+]
+]
+]
+},
+"Bomberman (USA)": {
+"crc": "5F6F3C2A",
+"tamanho": 262144,
+"espaco": [
+7875,
+297
+],
+"vetor": 57616,
+"trapacas": [
+[
+"Tempo infinito",
+[
+[
+3460,
+4
+],
+[
+3470,
+0
+]
+]
+],
+[
+"Invencível",
+[
+[
+1082,
+0
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+3470,
+9
+]
+]
+],
+[
+"Vidas infinitas (2)",
+[
+[
+101,
+0
+]
+]
+],
+[
+"Vidas infinitas (outro)",
+[
+[
+1080,
+9
+]
+]
+]
+]
+},
+"Bonk 3 - Bonk's Big Adventure (USA)": {
+"crc": "5A3F76D8",
+"tamanho": 1048576,
+"espaco": [
+8053,
+103
+],
+"vetor": 57739,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+2959,
+15
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+2957,
+2
+]
+]
+],
+[
+"Invencível",
+[
+[
+2486,
+1
+]
+]
+]
+]
+},
+"Bonk's Adventure (USA)": {
+"crc": "599EAD9B",
+"tamanho": 393216,
+"espaco": [
+7214,
+11
+],
+"vetor": 57733,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+3508,
+15
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+3505,
+2
+]
+]
+],
+[
+"Invencível",
+[
+[
+3075,
+1
+]
+]
+],
+[
+"Pulo mais alto",
+[
+[
+3510,
+99
+]
+]
+],
+[
+"Velocidade no máximo",
+[
+[
+3511,
+7
+]
+]
+],
+[
+"Bonk gigante",
+[
+[
+3514,
+2
+]
+]
+]
+]
+},
+"Bonk's Revenge (USA)": {
+"crc": "14250F9A",
+"tamanho": 524288,
+"espaco": [
+7290,
+512
+],
+"vetor": 57454,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+3719,
+15
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+2586,
+2
+]
+]
+],
+[
+"Invencível",
+[
+[
+3738,
+1
+]
+]
+]
+]
+},
+"Bouken Danshaku Don - The Lost Sunheart (Japan)": {
+"crc": "8F4D9F94",
+"tamanho": 524288,
+"espaco": [
+8021,
+135
+],
+"vetor": 57481,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+1815,
+8
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+1807,
+3
+]
+]
+],
+[
+"Invencível",
+[
+[
+1816,
+39
+]
+]
+],
+[
+"Chefe morre com 1 golpe",
+[
+[
+2099,
+0
+]
+]
+]
+]
+},
+"Boxyboy (USA)": {
+"crc": "605BE213",
+"tamanho": 131072,
+"espaco": [
+6911,
+512
+],
+"vetor": 59257,
+"trapacas": [
+[
+"Vitória na hora",
+[
+[
+50,
+1
+],
+[
+85,
+1
+]
+]
+]
+]
+},
+"Bravoman (USA)": {
+"crc": "CCA08B02",
+"tamanho": 524288,
+"espaco": [
+8037,
+119
+],
+"vetor": 61453,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+599,
+32
+]
+]
+],
+[
+"Invencível",
+[
+[
+598,
+1
+]
+]
+]
+]
+},
+"Bull Fight - Ring no Hasha (Japan)": {
+"crc": "5C4D1991",
+"tamanho": 393216,
+"espaco": [
+7856,
+300
+],
+"vetor": 57741,
+"trapacas": [
+[
+"Energia infinita: jog. 1",
+[
+[
+1953,
+72
+]
+]
+],
+[
+"1 golpe derruba: jog. 1",
+[
+[
+1938,
+0
+]
+]
+],
+[
+"1 golpe dá TKO: jog. 1",
+[
+[
+693,
+3
+]
+]
+],
+[
+"Força no máximo: jog. 1",
+[
+[
+2341,
+99
+]
+]
+],
+[
+"Fôlego no máximo: jog. 1",
+[
+[
+2343,
+99
+]
+]
+],
+[
+"Rapidez no máximo: jog. 1",
+[
+[
+2345,
+99
+]
+]
+],
+[
+"Técnica no máximo: jog. 1",
+[
+[
+2347,
+99
+]
+]
+],
+[
+"Rival sem força (POW)",
+[
+[
+2342,
+0
+]
+]
+],
+[
+"Rival sem fôlego (STA)",
+[
+[
+2344,
+0
+]
+]
+],
+[
+"Rival sem rapidez (SPD)",
+[
+[
+2346,
+0
+]
+]
+],
+[
+"Rival sem técnica (TEC)",
+[
+[
+2348,
+0
+]
+]
+]
+]
+},
+"Champion Wrestler (Japan) (En)": {
+"crc": "9EDC0AEA",
+"tamanho": 393216,
+"espaco": [
+7215,
+512
+],
+"vetor": 57472,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+524,
+128
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+1874,
+5
+],
+[
+1875,
+0
+],
+[
+1876,
+0
+]
+]
+]
+]
+},
+"Champions Forever Boxing (USA)": {
+"crc": "15EE889A",
+"tamanho": 524288,
+"espaco": [
+7673,
+483
+],
+"vetor": 57684,
+"trapacas": [
+[
+"Força infinita: jog. 1",
+[
+[
+596,
+72
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+581,
+2
+],
+[
+582,
+5
+],
+[
+583,
+9
+]
+]
+],
+[
+"Fôlego infinito: jog. 1",
+[
+[
+600,
+72
+]
+]
+],
+[
+"Jogador 2 sem força",
+[
+[
+598,
+0
+]
+]
+],
+[
+"Jogador 2 sem fôlego",
+[
+[
+602,
+0
+]
+]
+],
+[
+"1 queda dá TKO: jog. 1",
+[
+[
+1452,
+3
+]
+]
+]
+]
+},
+"Chase H.Q. (USA)": {
+"crc": "9298254C",
+"tamanho": 393216,
+"espaco": [
+7525,
+512
+],
+"vetor": 57509,
+"trapacas": [
+[
+"Turbo infinito",
+[
+[
+1959,
+3
+]
+]
+],
+[
+"Velocidade no máximo",
+[
+[
+163,
+255
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+83,
+80
+]
+]
+],
+[
+"Chefe sem energia",
+[
+[
+2002,
+20
+]
+]
+]
+]
+},
+"Chew-Man-Fu (USA)": {
+"crc": "8CD13E9A",
+"tamanho": 262144,
+"espaco": [
+8156,
+16
+],
+"vetor": 64799,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+2322,
+2
+]
+]
+],
+[
+"Invencível",
+[
+[
+219,
+32
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+2187,
+147
+],
+[
+2188,
+9
+]
+]
+],
+[
+"21 diamantes",
+[
+[
+2318,
+21
+]
+]
+]
+]
+},
+"China Warrior (USA)": {
+"crc": "A2EE361D",
+"tamanho": 262144,
+"espaco": [
+523,
+29
+],
+"vetor": 57457,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+3011,
+10
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+3044,
+3
+]
+]
+]
+]
+},
+"Chou Zetsurinjin Bravoman (Japan)": {
+"crc": "0DF57C90",
+"tamanho": 524288,
+"espaco": [
+8012,
+160
+],
+"vetor": 61428,
+"trapacas": [
+[
+"Invencível",
+[
+[
+600,
+1
+]
+]
+],
+[
+"Vida infinita",
+[
+[
+599,
+20
+]
+]
+],
+[
+"Invulnerável",
+[
+[
+598,
+55
+]
+]
+]
+]
+},
+"Circus Lido (Japan) (En)": {
+"crc": "C3212C24",
+"tamanho": 262144,
+"espaco": [
+7276,
+512
+],
+"vetor": 57579,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+131,
+2
+]
+]
+]
+]
+},
+"Columns (Japan)": {
+"crc": "99F7A572",
+"tamanho": 131072,
+"espaco": [
+7215,
+512
+],
+"vetor": 57618,
+"trapacas": [
+[
+"Joias no máximo",
+[
+[
+843,
+255
+],
+[
+844,
+99
+]
+]
+]
+]
+},
+"Cratermaze (USA)": {
+"crc": "9033E83A",
+"tamanho": 262144,
+"espaco": [
+8145,
+27
+],
+"vetor": 57595,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+6911,
+5
+]
+]
+],
+[
+"Invencível",
+[
+[
+83,
+4
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+6904,
+59
+]
+]
+],
+[
+"1 objeto dá a chave",
+[
+[
+6924,
+1
+]
+]
+]
+]
+},
+"Cross Wiber - Cyber Combat Police (Japan) (En)": {
+"crc": "2DF97BD0",
+"tamanho": 524288,
+"espaco": [
+7673,
+483
+],
+"vetor": 58180,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+4375,
+39
+]
+]
+],
+[
+"Invencível",
+[
+[
+1764,
+1
+]
+]
+]
+]
+},
+"Cyber Dodge (Japan) (En)": {
+"crc": "B5326B16",
+"tamanho": 524288,
+"espaco": [
+1813,
+512
+],
+"vetor": 58263,
+"trapacas": [
+[
+"Vida infinita: lutador 1",
+[
+[
+1551,
+24
+]
+]
+],
+[
+"Vida infinita: lutador 2",
+[
+[
+1567,
+24
+]
+]
+],
+[
+"Vida infinita: lutador 3",
+[
+[
+1583,
+24
+]
+]
+],
+[
+"Vida infinita: lutador 4",
+[
+[
+1599,
+24
+]
+]
+],
+[
+"1 golpe: rival 1",
+[
+[
+1543,
+0
+]
+]
+],
+[
+"1 golpe: rival 2",
+[
+[
+1544,
+0
+]
+]
+],
+[
+"1 golpe: rival 3",
+[
+[
+1545,
+0
+]
+]
+],
+[
+"1 golpe: rival 4",
+[
+[
+1546,
+0
+]
+]
+]
+]
+},
+"Darius Alpha (Japan) (En) (SG Enhanced)": {
+"crc": "B0BA689F",
+"tamanho": 393216,
+"espaco": [
+7379,
+512
+],
+"vetor": 57717,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+2506,
+4
+]
+]
+],
+[
+"Invencível",
+[
+[
+2487,
+54
+]
+]
+]
+]
+},
+"Darkwing Duck (USA)": {
+"crc": "4AC97606",
+"tamanho": 524288,
+"espaco": [
+8102,
+54
+],
+"vetor": 57355,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+767,
+2
+]
+]
+],
+[
+"Munição infinita",
+[
+[
+8118,
+9
+]
+]
+]
+]
+},
+"Dead Moon (USA)": {
+"crc": "F5D98B0B",
+"tamanho": 524288,
+"espaco": [
+7803,
+353
+],
+"vetor": 59534,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+33,
+2
+]
+]
+],
+[
+"Bombas infinitas",
+[
+[
+34,
+3
+]
+]
+],
+[
+"Invencível",
+[
+[
+2294,
+3
+]
+]
+]
+]
+},
+"Dead Moon - Getsu Sekai no Akumu (Japan) (En)": {
+"crc": "56739BC7",
+"tamanho": 524288,
+"espaco": [
+7778,
+378
+],
+"vetor": 59509,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+33,
+2
+]
+]
+],
+[
+"Bombas infinitas",
+[
+[
+34,
+3
+]
+]
+],
+[
+"Invencível",
+[
+[
+2294,
+3
+]
+]
+]
+]
+},
+"Detana!! TwinBee (Japan)": {
+"crc": "5CF59D80",
+"tamanho": 524288,
+"espaco": [
+8036,
+88
+],
+"vetor": 57585,
+"trapacas": [
+[
+"Vidas infinitas: jog. 1",
+[
+[
+135,
+9
+]
+]
+],
+[
+"Invencível: jog. 1",
+[
+[
+6157,
+20
+]
+]
+],
+[
+"Vidas infinitas: jog. 2",
+[
+[
+136,
+9
+]
+]
+],
+[
+"Invencível: jog. 2",
+[
+[
+6158,
+20
+]
+]
+]
+]
+},
+"Devil Crash - Naxat Pinball (Japan) (En)": {
+"crc": "4EC81A80",
+"tamanho": 393216,
+"espaco": [
+7759,
+413
+],
+"vetor": 57407,
+"trapacas": [
+[
+"Bolas infinitas",
+[
+[
+3410,
+100
+]
+]
+]
+]
+},
+"Devil's Crush (USA)": {
+"crc": "157B4492",
+"tamanho": 393216,
+"espaco": [
+7759,
+413
+],
+"vetor": 57432,
+"trapacas": [
+[
+"Bolas infinitas",
+[
+[
+3410,
+3
+]
+]
+]
+]
+},
+"Die Hard (Japan)": {
+"crc": "1B5B1CB1",
+"tamanho": 524288,
+"espaco": [
+7215,
+512
+],
+"vetor": 59835,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+1057,
+35
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+5718,
+89
+]
+]
+],
+[
+"Continues infinitos",
+[
+[
+1546,
+9
+]
+]
+],
+[
+"Munição infinita",
+[
+[
+5720,
+100
+]
+]
+]
+]
+},
+"Digital Champ - Battle Boxing (Japan)": {
+"crc": "17BA3032",
+"tamanho": 262144,
+"espaco": [
+7265,
+512
+],
+"vetor": 57452,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+526,
+86
+]
+]
+]
+]
+},
+"Don Doko Don! (Japan)": {
+"crc": "F42AA73E",
+"tamanho": 393216,
+"espaco": [
+7567,
+512
+],
+"vetor": 57546,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+6485,
+3
+]
+]
+],
+[
+"Invencível",
+[
+[
+1320,
+1
+]
+]
+],
+[
+"Créditos infinitos",
+[
+[
+33,
+9
+]
+]
+]
+]
+},
+"Doraemon - Meikyuu Daisakusen (Japan)": {
+"crc": "DC760A07",
+"tamanho": 262144,
+"espaco": [
+8149,
+23
+],
+"vetor": 57570,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+6911,
+5
+]
+]
+],
+[
+"Invencível",
+[
+[
+83,
+4
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+6904,
+89
+]
+]
+],
+[
+"1 objeto dá a chave",
+[
+[
+6924,
+1
+]
+]
+]
+]
+},
+"Doraemon - Nobita no Dorabian Night (Japan)": {
+"crc": "013A747F",
+"tamanho": 524288,
+"espaco": [
+8023,
+149
+],
+"vetor": 62981,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+2524,
+2
+]
+]
+],
+[
+"Invencível",
+[
+[
+153,
+2
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+2265,
+4
+]
+]
+]
+]
+},
+"Dragon Egg! (Japan)": {
+"crc": "442405D5",
+"tamanho": 524288,
+"espaco": [
+8038,
+118
+],
+"vetor": 57591,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+869,
+4
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+6328,
+3
+]
+]
+],
+[
+"Ouro infinito",
+[
+[
+5733,
+255
+]
+]
+],
+[
+"Chefe fácil",
+[
+[
+871,
+0
+]
+]
+],
+[
+"4 potes de cura",
+[
+[
+5841,
+4
+]
+]
+],
+[
+"Ter barreira",
+[
+[
+5837,
+1
+]
+]
+],
+[
+"Ter caveira",
+[
+[
+5842,
+1
+]
+]
+],
+[
+"Força extra no máximo",
+[
+[
+5838,
+2
+]
+]
+],
+[
+"Dragão no máximo",
+[
+[
+5839,
+2
+]
+]
+],
+[
+"Vida extra no máximo",
+[
+[
+5840,
+2
+]
+]
+]
+]
+},
+"Drop Off (USA)": {
+"crc": "FEA27B32",
+"tamanho": 262144,
+"espaco": [
+2340,
+512
+],
+"vetor": 57410,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+582,
+3
+]
+]
+],
+[
+"Vidas infinitas (2)",
+[
+[
+965,
+3
+]
+]
+],
+[
+"Vidas infinitas (outro)",
+[
+[
+3265,
+3
+]
+]
+]
+]
+},
+"Drop Rock Hora Hora (Japan) (En)": {
+"crc": "67EC5EC4",
+"tamanho": 262144,
+"espaco": [
+2315,
+512
+],
+"vetor": 57385,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+582,
+9
+]
+]
+],
+[
+"Vidas infinitas (2)",
+[
+[
+965,
+9
+]
+]
+]
+]
+},
+"Dungeon Explorer (USA)": {
+"crc": "4FF01515",
+"tamanho": 393216,
+"espaco": [
+7882,
+290
+],
+"vetor": 59079,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+724,
+255
+]
+]
+]
+]
+},
+"Dungeons & Dragons - Order of the Griffon (USA)": {
+"crc": "FAE0FC60",
+"tamanho": 524288,
+"espaco": [
+7953,
+203
+],
+"vetor": 57426,
+"trapacas": [
+[
+"Ouro infinito",
+[
+[
+2222,
+255
+],
+[
+2223,
+255
+]
+]
+]
+]
+},
+"Energy (Japan)": {
+"crc": "CA68FF21",
+"tamanho": 262144,
+"espaco": [
+7981,
+175
+],
+"vetor": 57581,
+"trapacas": [
+[
+"Vida infinita",
+[
+[
+1751,
+100
+]
+]
+]
+]
+},
+"Eternal City - Toshi Tensou Keikaku (Japan)": {
+"crc": "B18D102D",
+"tamanho": 393216,
+"espaco": [
+7917,
+239
+],
+"vetor": 58483,
+"trapacas": [
+[
+"Arma no máximo",
+[
+[
+1330,
+80
+]
+]
+],
+[
+"Escudo no máximo",
+[
+[
+1288,
+80
+]
+]
+]
+]
+},
+"F1 Triple Battle (Japan) (En)": {
+"crc": "13BF0409",
+"tamanho": 393216,
+"espaco": [
+7832,
+324
+],
+"vetor": 57866,
+"trapacas": [
+[
+"Tempo infinito",
+[
+[
+1962,
+0
+],
+[
+1963,
+0
+]
+]
+],
+[
+"Velocidade no máximo",
+[
+[
+1491,
+255
+],
+[
+1492,
+255
+]
+]
+]
+]
+},
+"Fantasy Zone (USA)": {
+"crc": "E8C3573D",
+"tamanho": 262144,
+"espaco": [
+8144,
+12
+],
+"vetor": 57816,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+12,
+10
+]
+]
+],
+[
+"Asa grande (ligue na loja)",
+[
+[
+1565,
+1
+]
+]
+],
+[
+"Motor jet (ligue na loja)",
+[
+[
+1566,
+1
+]
+]
+],
+[
+"Turbo (ligue na loja)",
+[
+[
+1567,
+1
+]
+]
+],
+[
+"Foguete (ligue na loja)",
+[
+[
+1568,
+1
+]
+]
+],
+[
+"Tiro largo (ligue na loja)",
+[
+[
+1570,
+1
+]
+]
+],
+[
+"Laser (ligue na loja)",
+[
+[
+1571,
+1
+]
+]
+]
+]
+},
+"Fighting Run (Japan)": {
+"crc": "1828D2E5",
+"tamanho": 524288,
+"espaco": [
+8012,
+144
+],
+"vetor": 57456,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+3453,
+0
+]
+]
+],
+[
+"Atributos no máximo",
+[
+[
+5349,
+4
+],
+[
+5350,
+4
+],
+[
+5351,
+4
+]
+]
+],
+[
+"Inimigo cai com 1 golpe",
+[
+[
+3549,
+1
+]
+]
+]
+]
+},
+"Final Blaster (Japan) (En)": {
+"crc": "C90971BA",
+"tamanho": 393216,
+"espaco": [
+7772,
+111
+],
+"vetor": 57481,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+2911,
+2
+]
+]
+],
+[
+"Invencível",
+[
+[
+3879,
+0
+]
+]
+],
+[
+"Créditos infinitos",
+[
+[
+125,
+5
+]
+]
+]
+]
+},
+"Final Soldier (Japan) (En)": {
+"crc": "AF2DD2AF",
+"tamanho": 524288,
+"espaco": [
+7506,
+512
+],
+"vetor": 57483,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+252,
+2
+]
+]
+],
+[
+"Invencível",
+[
+[
+220,
+2
+]
+]
+]
+]
+},
+"Final Soldier - Special Version (Japan) (En)": {
+"crc": "02A578C5",
+"tamanho": 524288,
+"espaco": [
+7506,
+512
+],
+"vetor": 57483,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+252,
+2
+]
+]
+],
+[
+"Invencível",
+[
+[
+220,
+2
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+249,
+137
+]
+]
+]
+]
+},
+"Fushigi no Yume no Alice (Japan)": {
+"crc": "12C4E6FD",
+"tamanho": 393216,
+"espaco": [
+7578,
+512
+],
+"vetor": 64209,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+1818,
+5
+]
+]
+],
+[
+"Invencível",
+[
+[
+7680,
+151
+],
+[
+7681,
+151
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+1815,
+7
+]
+]
+],
+[
+"Carga na hora",
+[
+[
+1817,
+3
+]
+]
+]
+]
+},
+"Galaga '88 (Japan) (En)": {
+"crc": "1A8393C6",
+"tamanho": 262144,
+"espaco": [
+8015,
+141
+],
+"vetor": 57853,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+138,
+3
+]
+]
+],
+[
+"Invencível",
+[
+[
+139,
+3
+]
+]
+],
+[
+"Bônus perfeito",
+[
+[
+165,
+64
+]
+]
+]
+]
+},
+"Genji Tsuushin Agedama (Japan)": {
+"crc": "AD450DFC",
+"tamanho": 524288,
+"espaco": [
+3274,
+120
+],
+"vetor": 57423,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+896,
+35
+]
+]
+],
+[
+"Energia infinita (2)",
+[
+[
+1280,
+2
+],
+[
+3329,
+0
+]
+]
+]
+]
+},
+"Genpei Toumaden (Japan)": {
+"crc": "B926C682",
+"tamanho": 524288,
+"espaco": [
+6110,
+512
+],
+"vetor": 57668,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+118,
+115
+]
+]
+],
+[
+"Energia infinita (2)",
+[
+[
+180,
+2
+]
+]
+]
+]
+},
+"Genpei Toumaden - Kan no Ni (Japan)": {
+"crc": "8793758C",
+"tamanho": 524288,
+"espaco": [
+7215,
+512
+],
+"vetor": 57829,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+5576,
+73
+]
+]
+]
+]
+},
+"Gokuraku! Chuuka Taisen (Japan)": {
+"crc": "E749A22C",
+"tamanho": 393216,
+"espaco": [
+7841,
+315
+],
+"vetor": 57466,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+3596,
+9
+]
+]
+],
+[
+"Créditos infinitos",
+[
+[
+3597,
+9
+]
+]
+],
+[
+"Mais velocidade",
+[
+[
+3587,
+4
+]
+]
+],
+[
+"Invencível",
+[
+[
+528,
+1
+]
+]
+]
+]
+},
+"Gomola Speed (Japan) (En)": {
+"crc": "4BD38F17",
+"tamanho": 393216,
+"espaco": [
+7593,
+512
+],
+"vetor": 57791,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+534,
+3
+]
+]
+],
+[
+"Créditos infinitos",
+[
+[
+537,
+9
+]
+]
+],
+[
+"Toda a comida pega",
+[
+[
+4534,
+0
+]
+]
+],
+[
+"2 chaves ao pegar uma",
+[
+[
+535,
+2
+]
+]
+]
+]
+},
+"Gradius (Japan) (En)": {
+"crc": "0517DA65",
+"tamanho": 262144,
+"espaco": [
+8126,
+30
+],
+"vetor": 57628,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+133,
+2
+]
+]
+],
+[
+"Ter velocidade extra",
+[
+[
+4620,
+2
+]
+]
+],
+[
+"Ter míssil",
+[
+[
+4388,
+2
+]
+]
+],
+[
+"Ter laser",
+[
+[
+4272,
+4
+]
+]
+]
+]
+},
+"Gunhed (Japan) (En)": {
+"crc": "A17D4D7E",
+"tamanho": 393216,
+"espaco": [
+7212,
+512
+],
+"vetor": 60163,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+893,
+9
+]
+]
+],
+[
+"Bombas infinitas",
+[
+[
+897,
+9
+]
+]
+],
+[
+"Invencível",
+[
+[
+784,
+2
+]
+]
+]
+]
+},
+"Gunhed - Special Version (Japan) (En)": {
+"crc": "57F183AE",
+"tamanho": 262144,
+"espaco": [
+6346,
+15
+],
+"vetor": 59485,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+893,
+2
+]
+]
+],
+[
+"Bombas infinitas",
+[
+[
+897,
+3
+]
+]
+],
+[
+"Invencível",
+[
+[
+784,
+2
+]
+]
+]
+]
+},
+"Hana Taaka Daka! (Japan)": {
+"crc": "BA4D0DD4",
+"tamanho": 524288,
+"espaco": [
+8070,
+102
+],
+"vetor": 57627,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+1069,
+3
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+1797,
+1
+]
+]
+],
+[
+"Invencível",
+[
+[
+3317,
+64
+]
+]
+]
+]
+},
+"Hanii in the Sky (Japan)": {
+"crc": "BF3E2CC7",
+"tamanho": 262144,
+"espaco": [
+7923,
+233
+],
+"vetor": 57600,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+1659,
+39
+]
+]
+]
+]
+},
+"Hanii on the Road (Japan)": {
+"crc": "9897FA86",
+"tamanho": 393216,
+"espaco": [
+7265,
+512
+],
+"vetor": 57695,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+7688,
+4
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+7696,
+89
+]
+]
+]
+]
+},
+"Heavy Unit (Japan) (En)": {
+"crc": "EB923DE5",
+"tamanho": 393216,
+"espaco": [
+8102,
+54
+],
+"vetor": 61204,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+8,
+3
+]
+]
+],
+[
+"Invencível",
+[
+[
+530,
+0
+]
+]
+]
+]
+},
+"Hit the Ice - VHL - The Official Video Hockey League (USA)": {
+"crc": "8B29C3AA",
+"tamanho": 393216,
+"espaco": [
+7952,
+204
+],
+"vetor": 60978,
+"trapacas": [
+[
+"Adversário não pontua",
+[
+[
+3055,
+0
+]
+]
+]
+]
+},
+"Idol Hanafuda Fan Club (Japan)": {
+"crc": "9EC6FC6C",
+"tamanho": 524288,
+"espaco": [
+5473,
+512
+],
+"vetor": 57384,
+"trapacas": [
+[
+"Tempo infinito no menu",
+[
+[
+4662,
+15
+]
+]
+],
+[
+"Tempo infinito no turno",
+[
+[
+18,
+5
+]
+]
+],
+[
+"Magia infinita",
+[
+[
+4665,
+9
+],
+[
+4666,
+9
+],
+[
+4667,
+9
+]
+]
+]
+]
+},
+"Impossamole (USA)": {
+"crc": "E2470F5F",
+"tamanho": 524288,
+"espaco": [
+1730,
+12
+],
+"vetor": 59380,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+34,
+3
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+80,
+11
+]
+]
+],
+[
+"Invencível",
+[
+[
+110,
+3
+]
+]
+]
+]
+},
+"J.J. & Jeff (USA)": {
+"crc": "E01C5127",
+"tamanho": 262144,
+"espaco": [
+8143,
+29
+],
+"vetor": 58051,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+2662,
+2
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+2664,
+10
+]
+]
+],
+[
+"Invencível",
+[
+[
+2845,
+20
+]
+]
+]
+]
+},
+"J.League Greatest Eleven (Japan)": {
+"crc": "0AD97B04",
+"tamanho": 524288,
+"espaco": [
+7704,
+452
+],
+"vetor": 57680,
+"trapacas": [
+[
+"Tempo infinito",
+[
+[
+4118,
+5
+]
+]
+],
+[
+"Rival não pontua",
+[
+[
+3926,
+0
+]
+]
+]
+]
+},
+"Jack Nicklaus' Greatest 18 Holes of Major Championship Golf (Japan) (En)": {
+"crc": "EA751E82",
+"tamanho": 262144,
+"espaco": [
+8036,
+53
+],
+"vetor": 58718,
+"trapacas": [
+[
+"Sempre acerta de primeira",
+[
+[
+1969,
+0
+],
+[
+2041,
+0
+]
+]
+]
+]
+},
+"Jack Nicklaus' Turbo Golf (USA)": {
+"crc": "83384572",
+"tamanho": 262144,
+"espaco": [
+8009,
+163
+],
+"vetor": 59044,
+"trapacas": [
+[
+"Sempre acerta de primeira",
+[
+[
+1969,
+0
+],
+[
+2041,
+0
+]
+]
+]
+]
+},
+"Jackie Chan's Action Kung Fu (USA)": {
+"crc": "9D2F6193",
+"tamanho": 524288,
+"espaco": [
+8141,
+31
+],
+"vetor": 57451,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+210,
+63
+]
+]
+],
+[
+"Especial infinito",
+[
+[
+211,
+5
+]
+]
+],
+[
+"Continues infinitos",
+[
+[
+256,
+9
+]
+]
+],
+[
+"Invencível",
+[
+[
+113,
+255
+]
+]
+]
+]
+},
+"Jigoku Meguri (Japan)": {
+"crc": "CC7D3EEB",
+"tamanho": 393216,
+"espaco": [
+8113,
+43
+],
+"vetor": 57592,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+4441,
+2
+]
+]
+],
+[
+"Invencível",
+[
+[
+4408,
+1
+]
+]
+],
+[
+"Créditos infinitos",
+[
+[
+7015,
+9
+]
+]
+]
+]
+},
+"Jinmu Denshou (Japan)": {
+"crc": "C150637A",
+"tamanho": 524288,
+"espaco": [
+7923,
+233
+],
+"vetor": 57722,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+29,
+50
+]
+]
+],
+[
+"Invencível",
+[
+[
+140,
+85
+]
+]
+]
+]
+},
+"Kaizou Choujin Shubibinman 2 - Aratanaru Teki (Japan)": {
+"crc": "109BA474",
+"tamanho": 524288,
+"espaco": [
+8099,
+57
+],
+"vetor": 57599,
+"trapacas": [
+[
+"Invencível",
+[
+[
+5576,
+3
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+3596,
+24
+]
+]
+],
+[
+"Chefe morre com 1 golpe",
+[
+[
+3597,
+0
+]
+]
+]
+]
+},
+"Kato-chan Ken-chan (Japan)": {
+"crc": "6069C5E7",
+"tamanho": 262144,
+"espaco": [
+6562,
+14
+],
+"vetor": 58026,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+2662,
+2
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+2664,
+16
+]
+]
+],
+[
+"Inimigo não empurra",
+[
+[
+2845,
+2
+]
+]
+]
+]
+},
+"Kattobi! Takuhai-kun (Japan)": {
+"crc": "4F2844B0",
+"tamanho": 393216,
+"espaco": [
+8123,
+49
+],
+"vetor": 59642,
+"trapacas": [
+[
+"Tempo infinito",
+[
+[
+1799,
+153
+]
+]
+],
+[
+"Força no máximo",
+[
+[
+87,
+251
+]
+]
+],
+[
+"Dano no máximo",
+[
+[
+3620,
+100
+]
+]
+]
+]
+},
+"Keith Courage in Alpha Zones (USA)": {
+"crc": "474D7A72",
+"tamanho": 262144,
+"espaco": [
+7960,
+212
+],
+"vetor": 59622,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+200,
+95
+]
+]
+],
+[
+"Invencível",
+[
+[
+72,
+2
+]
+]
+],
+[
+"Bombas de raio infinitas",
+[
+[
+203,
+99
+]
+]
+],
+[
+"Dinheiro no máximo",
+[
+[
+205,
+39
+],
+[
+206,
+99
+]
+]
+]
+]
+},
+"KickBall (Japan)": {
+"crc": "7E3C367B",
+"tamanho": 393216,
+"espaco": [
+8130,
+26
+],
+"vetor": 64170,
+"trapacas": [
+[
+"Rival não pontua",
+[
+[
+3534,
+0
+]
+]
+],
+[
+"Jogador 1 marca 99",
+[
+[
+3533,
+99
+]
+]
+]
+]
+},
+"Kiki Kaikai (Japan) (En)": {
+"crc": "C0CB5ADD",
+"tamanho": 393216,
+"espaco": [
+8125,
+31
+],
+"vetor": 58384,
+"trapacas": [
+[
+"Créditos infinitos",
+[
+[
+7943,
+9
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+7944,
+8
+]
+]
+]
+]
+},
+"Klax (USA)": {
+"crc": "0F1B59B4",
+"tamanho": 262144,
+"espaco": [
+8130,
+42
+],
+"vetor": 58298,
+"trapacas": [
+[
+"Termina com 1 peça",
+[
+[
+72,
+0
+]
+]
+],
+[
+"Créditos infinitos",
+[
+[
+107,
+9
+]
+]
+]
+]
+},
+"Kung Fu, The (Japan)": {
+"crc": "B552C906",
+"tamanho": 262144,
+"espaco": [
+8123,
+33
+],
+"vetor": 57432,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+2868,
+3
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+3011,
+16
+]
+]
+]
+]
+},
+"Kyuukyoku Tiger (Japan) (En)": {
+"crc": "09509315",
+"tamanho": 262144,
+"espaco": [
+7923,
+233
+],
+"vetor": 57711,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+5755,
+4
+]
+]
+],
+[
+"Créditos infinitos",
+[
+[
+5764,
+8
+]
+]
+],
+[
+"Bombas infinitas",
+[
+[
+5745,
+9
+]
+]
+]
+]
+},
+"Legendary Axe II (USA)": {
+"crc": "220EBF91",
+"tamanho": 262144,
+"espaco": [
+8084,
+72
+],
+"vetor": 57676,
+"trapacas": [
+[
+"Invencível",
+[
+[
+152,
+20
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+4365,
+2
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+4366,
+5
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+4364,
+89
+]
+]
+],
+[
+"Créditos infinitos",
+[
+[
+7513,
+9
+]
+]
+],
+[
+"Bombas infinitas",
+[
+[
+4370,
+9
+]
+]
+]
+]
+},
+"Legendary Axe, The (USA)": {
+"crc": "2D211007",
+"tamanho": 262144,
+"espaco": [
+7965,
+191
+],
+"vetor": 57489,
+"trapacas": [
+[
+"Invencível",
+[
+[
+172,
+20
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+9,
+3
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+147,
+16
+]
+]
+],
+[
+"Créditos infinitos",
+[
+[
+4596,
+9
+]
+]
+],
+[
+"Asas no máximo",
+[
+[
+1167,
+2
+]
+]
+],
+[
+"Energia no máximo",
+[
+[
+1175,
+4
+]
+]
+]
+]
+},
+"Maerchen Maze (Japan)": {
+"crc": "A15A1F37",
+"tamanho": 262144,
+"espaco": [
+7265,
+512
+],
+"vetor": 57968,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+1573,
+2
+]
+]
+],
+[
+"Chefe morre com 1 golpe",
+[
+[
+2921,
+0
+]
+]
+],
+[
+"Invencível",
+[
+[
+1897,
+1
+],
+[
+2069,
+2
+]
+]
+]
+]
+},
+"Magical Chase (Japan)": {
+"crc": "DD0EBF8C",
+"tamanho": 524288,
+"espaco": [
+8094,
+62
+],
+"vetor": 57347,
+"trapacas": [
+[
+"Vida infinita",
+[
+[
+3648,
+16
+],
+[
+3904,
+16
+]
+]
+],
+[
+"Dinheiro infinito",
+[
+[
+7994,
+255
+],
+[
+7995,
+255
+]
+]
+],
+[
+"Invencível",
+[
+[
+3781,
+35
+]
+]
+]
+]
+},
+"Magical Chase (USA)": {
+"crc": "95CD2979",
+"tamanho": 524288,
+"espaco": [
+8117,
+39
+],
+"vetor": 57347,
+"trapacas": [
+[
+"Vida infinita",
+[
+[
+3648,
+16
+],
+[
+3904,
+16
+]
+]
+],
+[
+"Dinheiro infinito",
+[
+[
+7994,
+255
+],
+[
+7995,
+255
+]
+]
+],
+[
+"Invencível",
+[
+[
+3781,
+35
+]
+]
+]
+]
+},
+"Makai Prince Dorabocchan (Japan)": {
+"crc": "B101B333",
+"tamanho": 393216,
+"espaco": [
+7596,
+512
+],
+"vetor": 57636,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+2111,
+2
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+6209,
+6
+]
+]
+],
+[
+"Chefe morre com 1 golpe",
+[
+[
+1061,
+1
+]
+]
+],
+[
+"Tomates no máximo",
+[
+[
+2104,
+9
+],
+[
+2105,
+9
+]
+]
+],
+[
+"Ter arma melhorada",
+[
+[
+2160,
+1
+]
+]
+],
+[
+"Traje infinito ao pegar",
+[
+[
+2099,
+3
+]
+]
+],
+[
+"Pulo duplo",
+[
+[
+2148,
+1
+]
+]
+]
+]
+},
+"Maniac Pro Wres - Asu e no Tatakai (Japan)": {
+"crc": "99F2865C",
+"tamanho": 524288,
+"espaco": [
+8022,
+134
+],
+"vetor": 57740,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+4914,
+70
+]
+]
+],
+[
+"Rival sem vida",
+[
+[
+5203,
+0
+]
+]
+],
+[
+"Braço no máximo",
+[
+[
+4899,
+255
+],
+[
+4900,
+255
+]
+]
+],
+[
+"Perna no máximo",
+[
+[
+4901,
+255
+],
+[
+4902,
+255
+]
+]
+],
+[
+"Corpo no máximo",
+[
+[
+4903,
+255
+],
+[
+4904,
+255
+]
+]
+],
+[
+"Velocidade no máximo",
+[
+[
+4905,
+255
+],
+[
+4906,
+255
+]
+]
+]
+]
+},
+"Mesopotamia (Japan)": {
+"crc": "E87190F1",
+"tamanho": 524288,
+"espaco": [
+8089,
+67
+],
+"vetor": 58903,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+4369,
+3
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+4864,
+4
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+4372,
+9
+]
+]
+]
+]
+},
+"Metal Stoker (Japan) (En)": {
+"crc": "25A02BEE",
+"tamanho": 524288,
+"espaco": [
+7295,
+512
+],
+"vetor": 64372,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+1554,
+4
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+1556,
+2
+]
+]
+]
+]
+},
+"Mizubaku Daibouken (Japan)": {
+"crc": "B2EF558D",
+"tamanho": 524288,
+"espaco": [
+8020,
+136
+],
+"vetor": 58562,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+1553,
+3
+]
+]
+],
+[
+"Invencível",
+[
+[
+1654,
+54
+]
+]
+]
+]
+},
+"Momotarou Densetsu Turbo (Japan)": {
+"crc": "625221A6",
+"tamanho": 393216,
+"espaco": [
+8020,
+152
+],
+"vetor": 58801,
+"trapacas": [
+[
+"Dinheiro infinito",
+[
+[
+5908,
+255
+],
+[
+5909,
+255
+]
+]
+]
+]
+},
+"Momotarou Katsugeki (Japan)": {
+"crc": "345F43E9",
+"tamanho": 524288,
+"espaco": [
+8030,
+126
+],
+"vetor": 57400,
+"trapacas": [
+[
+"Dinheiro infinito",
+[
+[
+6978,
+255
+],
+[
+6979,
+255
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+7096,
+2
+]
+]
+],
+[
+"Invencível",
+[
+[
+6554,
+1
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+7241,
+32
+]
+]
+]
+]
+},
+"Monster Pro Wres (Japan)": {
+"crc": "F2E46D25",
+"tamanho": 524288,
+"espaco": [
+7969,
+25
+],
+"vetor": 57432,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+3261,
+85
+]
+]
+],
+[
+"Pontos sem fim",
+[
+[
+133,
+50
+]
+]
+],
+[
+"Rival sem energia",
+[
+[
+3277,
+0
+]
+]
+],
+[
+"Rival sem atributos",
+[
+[
+3276,
+0
+],
+[
+3278,
+0
+],
+[
+3279,
+0
+],
+[
+3127,
+0
+]
+]
+],
+[
+"ST no máximo: jog. 1",
+[
+[
+3260,
+200
+]
+]
+]
+]
+},
+"Moto Roader (USA)": {
+"crc": "E2B0D544",
+"tamanho": 262144,
+"espaco": [
+7540,
+512
+],
+"vetor": 57566,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+2932,
+40
+]
+]
+],
+[
+"Dinheiro sem fim (compre)",
+[
+[
+2766,
+9
+],
+[
+2767,
+9
+],
+[
+2768,
+9
+],
+[
+2769,
+9
+]
+]
+]
+]
+},
+"Moto Roader II (Japan) (En)": {
+"crc": "0B7F6E5F",
+"tamanho": 393216,
+"espaco": [
+8004,
+152
+],
+"vetor": 57542,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+1785,
+99
+]
+]
+],
+[
+"Dinheiro infinito",
+[
+[
+1978,
+153
+]
+]
+],
+[
+"Elimina rivais 2 a 5",
+[
+[
+1786,
+153
+],
+[
+1787,
+153
+],
+[
+1788,
+153
+],
+[
+1789,
+153
+]
+]
+]
+]
+},
+"Mr. Heli no Daibouken (Japan)": {
+"crc": "2CB92290",
+"tamanho": 524288,
+"espaco": [
+8118,
+38
+],
+"vetor": 57550,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+4100,
+10
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+4099,
+3
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+1268,
+67
+]
+]
+],
+[
+"Passa de fase na hora",
+[
+[
+4101,
+6
+]
+]
+]
+]
+},
+"Naxat Open (Japan)": {
+"crc": "60ECAE22",
+"tamanho": 393216,
+"espaco": [
+7923,
+233
+],
+"vetor": 59363,
+"trapacas": [
+[
+"Sempre acerta de primeira",
+[
+[
+1359,
+1
+]
+]
+]
+]
+},
+"Neutopia II (USA)": {
+"crc": "C4ED4307",
+"tamanho": 786432,
+"espaco": [
+7297,
+512
+],
+"vetor": 57344,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+7731,
+80
+]
+]
+],
+[
+"Invencível",
+[
+[
+2509,
+16
+]
+]
+],
+[
+"Bombas infinitas",
+[
+[
+7766,
+20
+]
+]
+],
+[
+"Remédio infinito",
+[
+[
+7767,
+2
+]
+]
+],
+[
+"Anel mágico infinito",
+[
+[
+7768,
+1
+]
+]
+],
+[
+"Ter cajado de fogo",
+[
+[
+8025,
+1
+]
+]
+],
+[
+"Ter cajado do vento",
+[
+[
+7770,
+1
+]
+]
+],
+[
+"Ter cajado do raio",
+[
+[
+7771,
+1
+]
+]
+],
+[
+"Asas de volta infinitas",
+[
+[
+7772,
+1
+]
+]
+],
+[
+"Ter cálice da agonia",
+[
+[
+7774,
+1
+]
+]
+],
+[
+"Ter erva Manipula",
+[
+[
+7775,
+1
+]
+]
+],
+[
+"Ter gancho",
+[
+[
+7777,
+1
+]
+]
+],
+[
+"Ter gota do arco-íris",
+[
+[
+7782,
+1
+]
+]
+],
+[
+"Ter pulmão aquático",
+[
+[
+7783,
+1
+]
+]
+],
+[
+"Ter mão mágica",
+[
+[
+7784,
+1
+]
+]
+],
+[
+"Ter medalhão amarelo",
+[
+[
+7785,
+1
+]
+]
+],
+[
+"Ter medalhão vermelho",
+[
+[
+7786,
+1
+]
+]
+],
+[
+"Ter medalhão azul",
+[
+[
+7787,
+1
+]
+]
+],
+[
+"Ter medalhão verde",
+[
+[
+7788,
+1
+]
+]
+],
+[
+"Ter bola de cristal",
+[
+[
+7789,
+1
+]
+]
+],
+[
+"Ter chave da cripta",
+[
+[
+7790,
+1
+]
+]
+],
+[
+"Ouro infinito (outro)",
+[
+[
+7733,
+15
+]
+]
+]
+]
+},
+"New Adventure Island (USA)": {
+"crc": "756A1802",
+"tamanho": 524288,
+"espaco": [
+7264,
+512
+],
+"vetor": 58759,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+724,
+2
+]
+]
+],
+[
+"Vitalidade infinita",
+[
+[
+722,
+12
+]
+]
+],
+[
+"Skate sempre",
+[
+[
+2259,
+2
+]
+]
+],
+[
+"Invencível",
+[
+[
+2260,
+28
+]
+]
+]
+]
+},
+"NewZealand Story, The (Japan) (En)": {
+"crc": "8E4D75A8",
+"tamanho": 393216,
+"espaco": [
+4748,
+512
+],
+"vetor": 57426,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+44,
+3
+]
+]
+],
+[
+"Tanque infinito",
+[
+[
+690,
+80
+]
+]
+],
+[
+"Invencível",
+[
+[
+83,
+4
+],
+[
+85,
+2
+]
+]
+]
+]
+},
+"Ninja Ryuuken Den (Japan) (En,Ja,Zh)": {
+"crc": "67573BAC",
+"tamanho": 524288,
+"espaco": [
+7681,
+491
+],
+"vetor": 64727,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+3759,
+2
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+3757,
+22
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+3803,
+9
+]
+]
+],
+[
+"Invencível",
+[
+[
+3758,
+13
+]
+]
+],
+[
+"Textos em inglês",
+[
+[
+4727,
+1
+]
+]
+],
+[
+"Ninjutsu infinito",
+[
+[
+4442,
+9
+]
+]
+]
+]
+},
+"Ninja Spirit (USA)": {
+"crc": "DE8AF1C1",
+"tamanho": 524288,
+"espaco": [
+8006,
+150
+],
+"vetor": 57729,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+2920,
+3
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+6089,
+5
+]
+]
+],
+[
+"Invencível",
+[
+[
+7662,
+4
+]
+]
+],
+[
+"Duplos de espírito",
+[
+[
+6220,
+103
+]
+]
+],
+[
+"Armas melhoradas",
+[
+[
+7768,
+1
+]
+]
+]
+]
+},
+"Ninjawarriors, The (Japan)": {
+"crc": "96E0CD9D",
+"tamanho": 393216,
+"espaco": [
+8133,
+39
+],
+"vetor": 58866,
+"trapacas": [
+[
+"Tempo infinito",
+[
+[
+4040,
+89
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+4889,
+40
+]
+]
+],
+[
+"Shurikens infinitas",
+[
+[
+3709,
+48
+]
+]
+]
+]
+},
+"Obocchama-kun (Japan)": {
+"crc": "4D3B0BC9",
+"tamanho": 524288,
+"espaco": [
+7801,
+355
+],
+"vetor": 57873,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+7684,
+3
+]
+]
+]
+]
+},
+"Okaasan to Issho - Niko Niko Pun (Japan)": {
+"crc": "82DEF9EE",
+"tamanho": 524288,
+"espaco": [
+3343,
+512
+],
+"vetor": 57403,
+"trapacas": [
+[
+"Tempo infinito",
+[
+[
+5665,
+89
+]
+]
+],
+[
+"Invencível",
+[
+[
+1315,
+7
+]
+]
+]
+]
+},
+"Operation Wolf (Japan)": {
+"crc": "FF898F87",
+"tamanho": 524288,
+"espaco": [
+7680,
+117
+],
+"vetor": 62730,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+2340,
+0
+],
+[
+2342,
+0
+]
+]
+],
+[
+"2a arma infinita",
+[
+[
+2371,
+72
+]
+]
+],
+[
+"Granadas infinitas",
+[
+[
+2372,
+5
+]
+]
+]
+]
+},
+"Ordyne (USA)": {
+"crc": "E7BF2A74",
+"tamanho": 524288,
+"espaco": [
+7406,
+38
+],
+"vetor": 57619,
+"trapacas": [
+[
+"Vidas infinitas: jog. 1",
+[
+[
+81,
+5
+]
+]
+],
+[
+"Invencível: jog. 1",
+[
+[
+177,
+20
+]
+]
+],
+[
+"Cristais sem fim: jog. 1",
+[
+[
+87,
+9
+],
+[
+88,
+9
+],
+[
+89,
+9
+],
+[
+90,
+9
+]
+]
+],
+[
+"Vidas infinitas: jog. 2",
+[
+[
+82,
+5
+]
+]
+],
+[
+"Invencível: jog. 2",
+[
+[
+178,
+20
+]
+]
+],
+[
+"Cristais sem fim: jog. 2",
+[
+[
+91,
+9
+],
+[
+92,
+9
+],
+[
+93,
+9
+],
+[
+83,
+9
+]
+]
+]
+]
+},
+"Out Live (Japan)": {
+"crc": "5CDB3F5B",
+"tamanho": 262144,
+"espaco": [
+8035,
+121
+],
+"vetor": 57419,
+"trapacas": [
+[
+"Créditos infinitos",
+[
+[
+1617,
+255
+],
+[
+1618,
+255
+]
+]
+]
+]
+},
+"OutRun (Japan) (En)": {
+"crc": "E203F223",
+"tamanho": 524288,
+"espaco": [
+3073,
+512
+],
+"vetor": 57369,
+"trapacas": [
+[
+"Tempo infinito",
+[
+[
+43,
+117
+]
+]
+],
+[
+"Teste do controle",
+[
+[
+145,
+2
+]
+]
+]
+]
+},
+"Override (Japan) (En)": {
+"crc": "B74EC562",
+"tamanho": 262144,
+"espaco": [
+8131,
+25
+],
+"vetor": 57474,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+86,
+36
+]
+]
+],
+[
+"Invencível",
+[
+[
+3008,
+1
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+87,
+2
+]
+]
+]
+]
+},
+"P-47 - The Freedom Fighter (Japan) (En)": {
+"crc": "7632DB90",
+"tamanho": 262144,
+"espaco": [
+3238,
+512
+],
+"vetor": 57712,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+1328,
+9
+]
+]
+],
+[
+"Invencível",
+[
+[
+1325,
+33
+]
+]
+]
+]
+},
+"PC Denjin - Punkic Cyborgs (Japan)": {
+"crc": "740491C2",
+"tamanho": 524288,
+"espaco": [
+8154,
+18
+],
+"vetor": 57941,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+178,
+10
+]
+]
+],
+[
+"Invencível",
+[
+[
+6791,
+20
+]
+]
+]
+]
+},
+"PC Genjin - Pithecanthropus Computerurus (Japan)": {
+"crc": "2CB5CD55",
+"tamanho": 393216,
+"espaco": [
+8104,
+68
+],
+"vetor": 57708,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+3503,
+9
+]
+]
+],
+[
+"Vida infinita",
+[
+[
+3506,
+15
+]
+]
+],
+[
+"Invencível",
+[
+[
+3075,
+76
+]
+]
+]
+]
+},
+"PC Genjin 2 - Pithecanthropus Computerurus (Japan)": {
+"crc": "3028F7CA",
+"tamanho": 524288,
+"espaco": [
+7264,
+512
+],
+"vetor": 57428,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+2586,
+9
+]
+]
+],
+[
+"Invencível",
+[
+[
+3737,
+20
+]
+]
+],
+[
+"Vida infinita",
+[
+[
+3718,
+15
+]
+]
+],
+[
+"99 carinhas",
+[
+[
+3782,
+99
+]
+]
+]
+]
+},
+"PC Genjin 3 - Pithecanthropus Computerurus (Japan)": {
+"crc": "A170B60E",
+"tamanho": 1048576,
+"espaco": [
+8028,
+128
+],
+"vetor": 57714,
+"trapacas": [
+[
+"Invencível: jog. 1",
+[
+[
+2486,
+20
+]
+]
+],
+[
+"Invencível: jog. 2",
+[
+[
+2487,
+20
+]
+]
+],
+[
+"Vida infinita: os dois",
+[
+[
+2957,
+20
+]
+]
+],
+[
+"Vidas infinitas: os dois",
+[
+[
+2955,
+9
+]
+]
+]
+]
+},
+"Pac-Land (USA)": {
+"crc": "D6E30CCD",
+"tamanho": 262144,
+"espaco": [
+6881,
+512
+],
+"vetor": 57540,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+359,
+5
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+1353,
+116
+],
+[
+403,
+9
+]
+]
+]
+]
+},
+"Parasol Stars - The Story of Bubble Bobble III (USA)": {
+"crc": "E6458212",
+"tamanho": 393216,
+"espaco": [
+7879,
+277
+],
+"vetor": 60547,
+"trapacas": [
+[
+"Invencível: jog. 1",
+[
+[
+5037,
+20
+]
+]
+],
+[
+"Vidas infinitas: jog. 1",
+[
+[
+6573,
+4
+]
+]
+],
+[
+"Invencível: jog. 2",
+[
+[
+5045,
+20
+]
+]
+],
+[
+"Vidas infinitas: jog. 2",
+[
+[
+6576,
+4
+]
+]
+]
+]
+},
+"Parodius Da! - Shinwa kara Owarai e (Japan) (En)": {
+"crc": "647718F9",
+"tamanho": 1048576,
+"espaco": [
+8095,
+29
+],
+"vetor": 57566,
+"trapacas": [
+[
+"Vidas infinitas: jog. 1",
+[
+[
+135,
+5
+]
+]
+],
+[
+"Vidas infinitas: jog. 2",
+[
+[
+136,
+5
+]
+]
+]
+]
+},
+"Power Eleven (Japan)": {
+"crc": "3E647D8B",
+"tamanho": 393216,
+"espaco": [
+7635,
+512
+],
+"vetor": 57513,
+"trapacas": [
+[
+"Jogador 1 marca 99",
+[
+[
+5980,
+0
+]
+]
+],
+[
+"Adversário não pontua",
+[
+[
+5981,
+0
+]
+]
+],
+[
+"Tempo baixo",
+[
+[
+6369,
+1
+]
+]
+]
+]
+},
+"Power Gate (Japan)": {
+"crc": "BE8B6E3B",
+"tamanho": 262144,
+"espaco": [
+5023,
+512
+],
+"vetor": 58397,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+7276,
+9
+]
+]
+]
+]
+},
+"Power League (Japan)": {
+"crc": "69180984",
+"tamanho": 262144,
+"espaco": [
+7901,
+255
+],
+"vetor": 57424,
+"trapacas": [
+[
+"Jogador 1 marca 99",
+[
+[
+841,
+99
+]
+]
+],
+[
+"Rival não pontua: torneio",
+[
+[
+842,
+0
+]
+]
+]
+]
+},
+"Pro Yakyuu World Stadium '91 (Japan)": {
+"crc": "66B167A9",
+"tamanho": 262144,
+"espaco": [
+6740,
+512
+],
+"vetor": 58614,
+"trapacas": [
+[
+"Jogador 1 marca 99",
+[
+[
+280,
+99
+]
+]
+],
+[
+"Rival não pontua",
+[
+[
+281,
+0
+]
+]
+]
+]
+},
+"Pro Yakyuu World Stadium (Japan)": {
+"crc": "34E089A9",
+"tamanho": 262144,
+"espaco": [
+8002,
+154
+],
+"vetor": 61872,
+"trapacas": [
+[
+"Jogador 1 marca 99",
+[
+[
+280,
+99
+]
+]
+],
+[
+"Rival não pontua",
+[
+[
+281,
+0
+]
+]
+]
+]
+},
+"Psycho Chaser (Japan) (En)": {
+"crc": "03883EE8",
+"tamanho": 262144,
+"espaco": [
+7951,
+205
+],
+"vetor": 57485,
+"trapacas": [
+[
+"Chefe morre com 1 golpe",
+[
+[
+2648,
+0
+]
+]
+],
+[
+"Invencível",
+[
+[
+2592,
+109
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+65,
+9
+]
+]
+],
+[
+"Vidas infinitas (outro)",
+[
+[
+66,
+9
+]
+]
+]
+]
+},
+"Psychosis (USA)": {
+"crc": "6CC10824",
+"tamanho": 262144,
+"espaco": [
+8129,
+27
+],
+"vetor": 63923,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+4940,
+3
+]
+]
+],
+[
+"Invencível",
+[
+[
+3319,
+16
+]
+]
+]
+]
+},
+"Puzznic (Japan) (En)": {
+"crc": "965C95B3",
+"tamanho": 262144,
+"espaco": [
+8138,
+18
+],
+"vetor": 59436,
+"trapacas": [
+[
+"Tempo infinito",
+[
+[
+1073,
+89
+]
+]
+],
+[
+"Tentativas infinitas",
+[
+[
+1091,
+2
+]
+]
+]
+]
+},
+"R-Type (USA)": {
+"crc": "91CE5156",
+"tamanho": 524288,
+"espaco": [
+7954,
+218
+],
+"vetor": 57668,
+"trapacas": [
+[
+"Créditos infinitos",
+[
+[
+323,
+9
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+322,
+9
+]
+]
+],
+[
+"Tiro carregado automático",
+[
+[
+367,
+128
+]
+]
+],
+[
+"Invulnerável",
+[
+[
+3457,
+123
+]
+]
+]
+]
+},
+"R-Type I (Japan) (En)": {
+"crc": "CEC3D28A",
+"tamanho": 262144,
+"espaco": [
+7731,
+441
+],
+"vetor": 57601,
+"trapacas": [
+[
+"Créditos infinitos",
+[
+[
+5239,
+9
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+5238,
+9
+]
+]
+],
+[
+"Tiro carregado automático",
+[
+[
+336,
+128
+]
+]
+],
+[
+"Invulnerável",
+[
+[
+3446,
+1
+]
+]
+]
+]
+},
+"R-Type II (Japan) (En)": {
+"crc": "F207ECAE",
+"tamanho": 262144,
+"espaco": [
+7326,
+512
+],
+"vetor": 57918,
+"trapacas": [
+[
+"Créditos infinitos",
+[
+[
+5189,
+9
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+5188,
+9
+]
+]
+],
+[
+"Tiro carregado automático",
+[
+[
+336,
+128
+]
+]
+]
+]
+},
+"Rabio Lepus Special (Japan)": {
+"crc": "D8373DE6",
+"tamanho": 393216,
+"espaco": [
+7945,
+211
+],
+"vetor": 62323,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+391,
+9
+]
+]
+],
+[
+"Invencível",
+[
+[
+91,
+133
+]
+]
+],
+[
+"Escudo infinito",
+[
+[
+389,
+3
+]
+]
+],
+[
+"Mísseis infinitos",
+[
+[
+393,
+9
+]
+]
+],
+[
+"Créditos infinitos",
+[
+[
+387,
+9
+]
+]
+]
+]
+},
+"Racing Damashii (Japan)": {
+"crc": "3E79734C",
+"tamanho": 524288,
+"espaco": [
+8098,
+58
+],
+"vetor": 61538,
+"trapacas": [
+[
+"Volta rápida: jog. 1",
+[
+[
+4362,
+0
+]
+]
+],
+[
+"Sempre em primeiro",
+[
+[
+5398,
+1
+],
+[
+5406,
+2
+]
+]
+]
+]
+},
+"Raiden (USA)": {
+"crc": "BC59C31E",
+"tamanho": 786432,
+"espaco": [
+5365,
+512
+],
+"vetor": 57741,
+"trapacas": [
+[
+"Continues infinitos",
+[
+[
+5334,
+9
+]
+]
+],
+[
+"Bombas infinitas",
+[
+[
+5317,
+9
+]
+]
+],
+[
+"Tiro em 5 direções",
+[
+[
+5346,
+5
+]
+]
+],
+[
+"Força (M) no máximo",
+[
+[
+5352,
+4
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+5327,
+10
+]
+]
+],
+[
+"Vidas infinitas (outro)",
+[
+[
+5217,
+9
+]
+]
+],
+[
+"Invencível (outro código)",
+[
+[
+1478,
+1
+]
+]
+]
+]
+},
+"Rock-On (Japan)": {
+"crc": "2FD65312",
+"tamanho": 393216,
+"espaco": [
+8013,
+143
+],
+"vetor": 58373,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+1669,
+7
+]
+]
+]
+]
+},
+"Samurai-Ghost (USA)": {
+"crc": "77A924B7",
+"tamanho": 524288,
+"espaco": [
+7215,
+512
+],
+"vetor": 57854,
+"trapacas": [
+[
+"Vida infinita",
+[
+[
+5576,
+49
+],
+[
+5577,
+49
+]
+]
+],
+[
+"Invencível",
+[
+[
+163,
+23
+]
+]
+]
+]
+},
+"Shinobi (Japan)": {
+"crc": "BC655CF3",
+"tamanho": 393216,
+"espaco": [
+7580,
+512
+],
+"vetor": 64095,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+2021,
+6
+]
+]
+],
+[
+"Sem resgates a fazer",
+[
+[
+2092,
+0
+]
+]
+],
+[
+"Começa no chefe final",
+[
+[
+2018,
+3
+],
+[
+2019,
+3
+]
+]
+]
+]
+},
+"Shockman (USA)": {
+"crc": "2774462C",
+"tamanho": 524288,
+"espaco": [
+8099,
+57
+],
+"vetor": 57599,
+"trapacas": [
+[
+"Invencível",
+[
+[
+6984,
+45
+]
+]
+],
+[
+"Vida infinita",
+[
+[
+3596,
+20
+]
+]
+],
+[
+"Tiros carregados",
+[
+[
+7818,
+1
+]
+]
+]
+]
+},
+"Silent Debuggers (USA)": {
+"crc": "FA7E5D66",
+"tamanho": 524288,
+"espaco": [
+8087,
+69
+],
+"vetor": 57814,
+"trapacas": [
+[
+"Bateria infinita",
+[
+[
+131,
+48
+],
+[
+132,
+48
+]
+]
+],
+[
+"Canhão infinito",
+[
+[
+538,
+137
+]
+]
+],
+[
+"2a arma infinita",
+[
+[
+541,
+255
+]
+]
+]
+]
+},
+"Sinistron (USA)": {
+"crc": "4F6E2DBD",
+"tamanho": 393216,
+"espaco": [
+7215,
+512
+],
+"vetor": 57536,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+6642,
+10
+]
+]
+]
+]
+},
+"Skweek (Japan) (En)": {
+"crc": "4D539C9F",
+"tamanho": 262144,
+"espaco": [
+7955,
+201
+],
+"vetor": 57627,
+"trapacas": [
+[
+"Tempo infinito",
+[
+[
+1964,
+153
+]
+]
+],
+[
+"Falta 1 peça na rodada",
+[
+[
+4368,
+0
+],
+[
+4369,
+0
+]
+]
+]
+]
+},
+"Somer Assault (USA)": {
+"crc": "8FCAF2E9",
+"tamanho": 524288,
+"espaco": [
+7963,
+193
+],
+"vetor": 58928,
+"trapacas": [
+[
+"Invencível",
+[
+[
+2090,
+20
+]
+]
+],
+[
+"Vida infinita",
+[
+[
+4369,
+3
+]
+]
+],
+[
+"Tempo infinito",
+[
+[
+4370,
+9
+],
+[
+4371,
+9
+],
+[
+4372,
+9
+]
+]
+]
+]
+},
+"Splatterhouse (USA)": {
+"crc": "D00CA74F",
+"tamanho": 524288,
+"espaco": [
+7953,
+219
+],
+"vetor": 57534,
+"trapacas": [
+[
+"Corações infinitos",
+[
+[
+2637,
+5
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+3572,
+5
+]
+]
+],
+[
+"Tiros de 12 infinitos",
+[
+[
+2642,
+8
+]
+]
+],
+[
+"Invencível",
+[
+[
+597,
+20
+]
+]
+],
+[
+"Ter a arma da fase",
+[
+[
+3147,
+5
+]
+]
+],
+[
+"1 golpe: motosserras",
+[
+[
+2652,
+0
+]
+]
+],
+[
+"1 golpe: máscaras",
+[
+[
+2657,
+0
+]
+]
+],
+[
+"1 golpe: Jennifer",
+[
+[
+2654,
+0
+]
+]
+],
+[
+"1 golpe: raiz",
+[
+[
+2650,
+0
+]
+]
+],
+[
+"1 golpe: chefe final",
+[
+[
+2653,
+0
+]
+]
+],
+[
+"Modo difícil",
+[
+[
+4194,
+1
+]
+]
+]
+]
+},
+"Street Fighter II' - Champion Edition (Japan)": {
+"crc": "D15CB6BB",
+"tamanho": 2621440,
+"espaco": [
+5243,
+11
+],
+"vetor": 57793,
+"trapacas": [
+[
+"Tempo infinito",
+[
+[
+3516,
+153
+]
+]
+],
+[
+"Bônus 2 perfeito: jog. 1",
+[
+[
+6088,
+32
+]
+]
+],
+[
+"Golpes no ar: jog. 1",
+[
+[
+5684,
+0
+]
+]
+],
+[
+"Golpes no ar: jog. 2",
+[
+[
+5685,
+0
+]
+]
+]
+]
+},
+"Strip Fighter II (Japan)": {
+"crc": "D6FC51CE",
+"tamanho": 1048576,
+"espaco": [
+7672,
+260
+],
+"vetor": 57785,
+"trapacas": [
+[
+"Tempo infinito",
+[
+[
+892,
+99
+]
+]
+],
+[
+"Vida infinita: jog. 1",
+[
+[
+3897,
+0
+],
+[
+3899,
+0
+]
+]
+],
+[
+"Jogador 1 vence na hora",
+[
+[
+3898,
+96
+],
+[
+3900,
+96
+]
+]
+]
+]
+},
+"Super Metal Crusher (Japan) (En)": {
+"crc": "56488B36",
+"tamanho": 262144,
+"espaco": [
+8016,
+140
+],
+"vetor": 57544,
+"trapacas": [
+[
+"Pontos de ajuste sem fim",
+[
+[
+6302,
+255
+]
+]
+],
+[
+"Vida infinita: jog. 1",
+[
+[
+1792,
+255
+]
+]
+],
+[
+"FL infinito: jog. 1",
+[
+[
+1793,
+255
+]
+]
+],
+[
+"CG infinito: jog. 1",
+[
+[
+1794,
+255
+]
+]
+],
+[
+"Rival sem vida",
+[
+[
+1824,
+0
+]
+]
+],
+[
+"Rival sem FL",
+[
+[
+1825,
+0
+]
+]
+],
+[
+"Rival sem CG",
+[
+[
+1826,
+0
+]
+]
+],
+[
+"Inteligência no máximo",
+[
+[
+6305,
+32
+]
+]
+],
+[
+"Raciocínio no máximo",
+[
+[
+6306,
+32
+]
+]
+],
+[
+"Natureza no máximo",
+[
+[
+6307,
+32
+]
+]
+],
+[
+"Ferocidade no máximo",
+[
+[
+6308,
+32
+]
+]
+],
+[
+"Velocidade no máximo",
+[
+[
+6309,
+32
+]
+]
+],
+[
+"Destreza no máximo",
+[
+[
+6310,
+32
+]
+]
+],
+[
+"Resistência no máximo",
+[
+[
+6311,
+32
+]
+]
+],
+[
+"Escudo no máximo",
+[
+[
+6312,
+32
+]
+]
+],
+[
+"Torque no máximo",
+[
+[
+6313,
+32
+]
+]
+],
+[
+"Tanque no máximo",
+[
+[
+6314,
+32
+]
+]
+],
+[
+"Mira no máximo",
+[
+[
+6315,
+32
+]
+]
+],
+[
+"Destruição no máximo",
+[
+[
+6316,
+32
+]
+]
+],
+[
+"Alcance no máximo",
+[
+[
+6317,
+32
+]
+]
+],
+[
+"Radar no máximo",
+[
+[
+6318,
+32
+]
+]
+],
+[
+"Carga no máximo",
+[
+[
+6319,
+32
+]
+]
+],
+[
+"Libera Super Battle e 2x2",
+[
+[
+6272,
+1
+]
+]
+],
+[
+"Vida infinita: parceiro",
+[
+[
+1808,
+255
+]
+]
+],
+[
+"FL infinito: parceiro",
+[
+[
+1809,
+255
+]
+]
+],
+[
+"CG infinito: parceiro",
+[
+[
+1810,
+255
+]
+]
+],
+[
+"Parceiro rival sem vida",
+[
+[
+1840,
+0
+]
+]
+],
+[
+"Parceiro rival sem FL",
+[
+[
+1841,
+0
+]
+]
+],
+[
+"Parceiro rival sem CG",
+[
+[
+1842,
+0
+]
+]
+]
+]
+},
+"Super Star Soldier (USA)": {
+"crc": "DB29486F",
+"tamanho": 524288,
+"espaco": [
+8084,
+72
+],
+"vetor": 57851,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+111,
+9
+]
+]
+],
+[
+"Invencível, sem itens",
+[
+[
+108,
+20
+]
+]
+]
+]
+},
+"Super Volleyball (USA)": {
+"crc": "245040B3",
+"tamanho": 262144,
+"espaco": [
+7610,
+512
+],
+"vetor": 57673,
+"trapacas": [
+[
+"Jogador 1 marca 20",
+[
+[
+4907,
+20
+]
+]
+],
+[
+"Adversário não pontua",
+[
+[
+4908,
+0
+]
+]
+]
+]
+},
+"Susanoou Densetsu (Japan)": {
+"crc": "CF73D8FC",
+"tamanho": 524288,
+"espaco": [
+7721,
+451
+],
+"vetor": 57459,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+978,
+255
+]
+]
+],
+[
+"Vida no máximo",
+[
+[
+1002,
+255
+]
+]
+],
+[
+"Vontade no máximo",
+[
+[
+1050,
+255
+]
+]
+],
+[
+"Ouro infinito",
+[
+[
+640,
+255
+],
+[
+641,
+255
+]
+]
+],
+[
+"Experiência no máximo",
+[
+[
+642,
+255
+],
+[
+643,
+255
+]
+]
+]
+]
+},
+"Takahashi Meijin no Shin Bouken-jima (Japan) (En)": {
+"crc": "E415EA19",
+"tamanho": 524288,
+"espaco": [
+7264,
+512
+],
+"vetor": 58737,
+"trapacas": [
+[
+"Energia e tempo infinitos",
+[
+[
+722,
+12
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+724,
+9
+],
+[
+1864,
+9
+]
+]
+]
+]
+},
+"Takeda Shingen (Japan)": {
+"crc": "F022BE13",
+"tamanho": 262144,
+"espaco": [
+6721,
+512
+],
+"vetor": 58630,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+33,
+80
+]
+]
+],
+[
+"Invencível",
+[
+[
+2098,
+20
+]
+]
+],
+[
+"Chefe morre com 1 golpe",
+[
+[
+1880,
+0
+]
+]
+]
+]
+},
+"TaleSpin (USA)": {
+"crc": "BAE9CECC",
+"tamanho": 524288,
+"espaco": [
+7851,
+305
+],
+"vetor": 59282,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+6110,
+9
+]
+]
+],
+[
+"Invencível",
+[
+[
+6107,
+20
+]
+]
+],
+[
+"Energia infinita",
+[
+[
+6111,
+5
+]
+]
+]
+]
+},
+"Tatsujin (Japan) (En)": {
+"crc": "A6088275",
+"tamanho": 524288,
+"espaco": [
+7965,
+191
+],
+"vetor": 57513,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+84,
+9
+]
+]
+],
+[
+"Créditos infinitos",
+[
+[
+80,
+9
+]
+]
+]
+]
+},
+"Tenseiryuu - Saint Dragon (Japan) (En)": {
+"crc": "2E278CCB",
+"tamanho": 393216,
+"espaco": [
+8153,
+19
+],
+"vetor": 57344,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+4812,
+5
+]
+]
+]
+]
+},
+"Tiger Road (USA)": {
+"crc": "985D492D",
+"tamanho": 393216,
+"espaco": [
+8146,
+26
+],
+"vetor": 59158,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+217,
+16
+]
+]
+],
+[
+"Invencível",
+[
+[
+74,
+1
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+3319,
+2
+]
+]
+]
+]
+},
+"Time Cruise (USA)": {
+"crc": "02C39660",
+"tamanho": 524288,
+"espaco": [
+8073,
+83
+],
+"vetor": 58174,
+"trapacas": [
+[
+"Bolas infinitas",
+[
+[
+1584,
+10
+]
+]
+],
+[
+"Mover a bola livremente",
+[
+[
+5,
+1
+]
+]
+],
+[
+"Menu extra da bola",
+[
+[
+1847,
+14
+]
+]
+]
+]
+},
+"Time Cruise II (Japan) (En)": {
+"crc": "CFEC1D6A",
+"tamanho": 524288,
+"espaco": [
+8113,
+43
+],
+"vetor": 58214,
+"trapacas": [
+[
+"Bolas infinitas",
+[
+[
+1584,
+10
+]
+]
+]
+]
+},
+"Titan (Japan) (En)": {
+"crc": "D20F382F",
+"tamanho": 262144,
+"espaco": [
+7265,
+512
+],
+"vetor": 58247,
+"trapacas": [
+[
+"Tempo infinito",
+[
+[
+64,
+9
+],
+[
+63,
+153
+]
+]
+]
+]
+},
+"Toilet Kids (Japan)": {
+"crc": "53B7784B",
+"tamanho": 524288,
+"espaco": [
+6650,
+24
+],
+"vetor": 57674,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+143,
+99
+]
+]
+],
+[
+"Continues infinitos",
+[
+[
+1,
+3
+]
+]
+],
+[
+"Cocô infinito",
+[
+[
+142,
+99
+]
+]
+]
+]
+},
+"Tora e no Michi (Japan)": {
+"crc": "82AE3B16",
+"tamanho": 393216,
+"espaco": [
+8122,
+50
+],
+"vetor": 59158,
+"trapacas": [
+[
+"Energia infinita",
+[
+[
+217,
+16
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+3319,
+9
+]
+]
+]
+]
+},
+"Tower of Druaga, The (Japan)": {
+"crc": "72E00BC4",
+"tamanho": 524288,
+"espaco": [
+5937,
+11
+],
+"vetor": 57709,
+"trapacas": [
+[
+"Invencível",
+[
+[
+134,
+0
+]
+]
+],
+[
+"Vida atual no máximo",
+[
+[
+143,
+255
+]
+]
+],
+[
+"Vida máxima no topo",
+[
+[
+142,
+255
+]
+]
+],
+[
+"Ter fósforos",
+[
+[
+7460,
+2
+]
+]
+],
+[
+"Ter vela",
+[
+[
+7461,
+2
+]
+]
+],
+[
+"Ter livro da luz",
+[
+[
+7462,
+1
+]
+]
+],
+[
+"Ter livro das chaves",
+[
+[
+7463,
+1
+]
+]
+],
+[
+"Ter mapa",
+[
+[
+7464,
+1
+]
+]
+],
+[
+"Ter sino de prata",
+[
+[
+7465,
+1
+]
+]
+],
+[
+"Ter sino de ouro",
+[
+[
+7466,
+1
+]
+]
+],
+[
+"Ter colar de esmeralda",
+[
+[
+7467,
+1
+]
+]
+],
+[
+"Ter colar de rubi",
+[
+[
+7468,
+1
+]
+]
+],
+[
+"Ter colar água-marinha",
+[
+[
+7469,
+1
+]
+]
+],
+[
+"Ter anel vermelho",
+[
+[
+7470,
+1
+]
+]
+],
+[
+"Ter anel azul",
+[
+[
+7471,
+1
+]
+]
+],
+[
+"Ter Ankh",
+[
+[
+7472,
+4
+]
+]
+],
+[
+"Ter clava vermelha",
+[
+[
+7473,
+1
+]
+]
+],
+[
+"Ter espelho",
+[
+[
+7474,
+1
+]
+]
+],
+[
+"Ter espelho de ouro",
+[
+[
+7475,
+1
+]
+]
+]
+]
+},
+"Toy Shop Boys (Japan) (En)": {
+"crc": "97C5EE9A",
+"tamanho": 262144,
+"espaco": [
+7082,
+512
+],
+"vetor": 57431,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+3051,
+99
+]
+]
+],
+[
+"Força no máximo",
+[
+[
+3642,
+4
+]
+]
+],
+[
+"Velocidade no máximo",
+[
+[
+3643,
+4
+]
+]
+]
+]
+},
+"Tricky (Japan)": {
+"crc": "3AEA2F8F",
+"tamanho": 262144,
+"espaco": [
+2852,
+13
+],
+"vetor": 57512,
+"trapacas": [
+[
+"Tempo infinito",
+[
+[
+2974,
+5
+]
+]
+],
+[
+"SELECT passa de fase",
+[
+[
+3031,
+1
+]
+]
+]
+]
+},
+"Tricky Kick (USA)": {
+"crc": "48E6FD34",
+"tamanho": 262144,
+"espaco": [
+2857,
+13
+],
+"vetor": 57512,
+"trapacas": [
+[
+"Tempo infinito",
+[
+[
+2974,
+5
+]
+]
+],
+[
+"Libera fases especiais",
+[
+[
+2982,
+1
+]
+]
+],
+[
+"Libera fases normais",
+[
+[
+3030,
+1
+]
+]
+],
+[
+"SELECT passa de fase",
+[
+[
+3031,
+1
+]
+]
+]
+]
+},
+"Veigues - Tactical Gladiator (USA)": {
+"crc": "99D14FB7",
+"tamanho": 393216,
+"espaco": [
+7783,
+373
+],
+"vetor": 60308,
+"trapacas": [
+[
+"VNR infinito",
+[
+[
+181,
+255
+],
+[
+182,
+255
+]
+]
+],
+[
+"Escudo (SLD) infinito",
+[
+[
+184,
+255
+],
+[
+185,
+255
+]
+]
+]
+]
+},
+"Vigilante (USA)": {
+"crc": "79D49A0D",
+"tamanho": 393216,
+"espaco": [
+7265,
+512
+],
+"vetor": 59066,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+1877,
+3
+]
+]
+],
+[
+"Nunchaku sempre",
+[
+[
+1879,
+1
+]
+]
+],
+[
+"Chefe morre com 1 golpe",
+[
+[
+2012,
+0
+]
+]
+]
+]
+},
+"Violent Soldier (Japan) (En)": {
+"crc": "1BC36B36",
+"tamanho": 393216,
+"espaco": [
+7514,
+512
+],
+"vetor": 57536,
+"trapacas": [
+[
+"Melhorias no máximo",
+[
+[
+6647,
+2
+]
+]
+],
+[
+"Vidas infinitas",
+[
+[
+6643,
+10
+]
+]
+],
+[
+"Velocidade no máximo",
+[
+[
+6646,
+3
+]
+]
+],
+[
+"Invencível",
+[
+[
+2472,
+0
+]
+]
+]
+]
+},
+"Volfied (Japan) (En)": {
+"crc": "AD226F30",
+"tamanho": 393216,
+"espaco": [
+7928,
+228
+],
+"vetor": 57552,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+6263,
+6
+]
+]
+]
+]
+},
+"W Ring - The Double Rings (Japan) (En)": {
+"crc": "BE990010",
+"tamanho": 393216,
+"espaco": [
+8146,
+10
+],
+"vetor": 57444,
+"trapacas": [
+[
+"Vidas infinitas",
+[
+[
+5630,
+9
+]
+]
+]
+]
+},
+"Zipang (Japan) (En)": {
+"crc": "67AAB7A1",
+"tamanho": 262144,
+"espaco": [
+7992,
+164
+],
+"vetor": 57510,
+"trapacas": [
+[
+"Vida infinita",
+[
+[
+159,
+153
+]
+]
+],
+[
+"Invencível",
+[
+[
+1540,
+0
+]
+]
+],
+[
+"Elefantes infinitos",
+[
+[
+171,
+9
+]
+]
+]
+]
+}
+}
