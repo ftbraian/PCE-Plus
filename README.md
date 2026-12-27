@@ -64,7 +64,16 @@ Ligue o console e, no menu original, aperte **I**. Compare o que aparece:
 | Outra versão do v1, ou outro clone | ⚠️ Ninguém testou ainda. Veja [como fazer o teste](https://ftbraian.github.io/PCE-Plus/ajuda/) |
 | Turbo EverDrive V2, PRO ou CORE | ❌ Não compatível: são cartuchos diferentes por dentro |
 
-O cartucho testado tem a placa preta escrita "Turbo EverDrive". A cor da placa ajuda, mas o que vale é a versão mostrada na tela.
+Pela aparência, dá para ter uma pista:
+
+| Cartucho | Situação |
+|---|---|
+| Placa preta com "TURBO-ED", etiqueta "Turbo EverDrive" | ✅ Testado por nós |
+| Placa preta com "TURBO-ED", etiqueta "Turbo 500 in 1" | ✅ Funciona, segundo usuários |
+| Placa preta com "TURBO-ED", etiqueta "GT" | ⚠️ Ainda sem relato |
+| Placa verde com "TURBO-ED v2.5" | ❌ É o V2: não deve funcionar |
+
+A aparência só ajuda a reconhecer. O que vale é a versão mostrada na tela.
 
 Testou em outra versão? [Conte para nós](https://github.com/ftbraian/PCE-Plus/issues), dizendo o que aparece nessa tela e se um jogo abriu.
 

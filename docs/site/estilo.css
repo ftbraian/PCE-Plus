@@ -130,3 +130,6 @@ dialog { border: 3px solid #000; border-radius: 16px; padding: 26px; width: min(
 @media (max-width: 900px) { .uso { grid-template-columns: minmax(0, 1fr); gap: 28px; } }
 .topo nav a { white-space: nowrap; } @media (min-width: 701px) and (max-width: 900px) { .topo nav { gap: 4px 15px; font-size: .95rem; } }
 .abre .texto > .conta { margin: 18px 0 0; font-size: 1rem; } .conta b { background: #000; color: #fff; padding: 3px 9px; border-radius: 6px; margin-right: 4px; }
+.cartuchos { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; } .foto img { max-width: 100%; height: auto; object-fit: contain; }
+.dica { margin: 26px 0 0; padding: 16px 20px; background: #fff; border: 3px solid #000; border-left: 10px solid var(--vivo); border-radius: 12px; max-width: none; }
+@media (max-width: 1100px) { .cartuchos { grid-template-columns: repeat(2, minmax(0, 1fr)); } } @media (max-width: 640px) { .cartuchos { grid-template-columns: minmax(0, 480px); } }
