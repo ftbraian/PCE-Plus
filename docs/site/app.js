@@ -141,13 +141,23 @@
   async function dadosDoCartao() {                                                // o arquivo dos favoritos: cria so se nao existir
     var d = await Cartao.le(cartao, PASTA + 'DADOS.DAT'); if (d && d.length && !Nucleo.dadosBom(d)) throw new Error('o arquivo DADOS.DAT do cartão não é o que o menu usa'); return d && d.length ? d : null;
   }
+  // Contador de instalacoes: so soma 1, sem dizer nada do cartao nem da pessoa. Conta cada vez que o menu e gravado, so no site publicado; se falhar, nada muda.
+  var CONTA = 'contaTeste' in window ? window.contaTeste : location.hostname === 'ftbraian.github.io' ? 'https://abacus.jasoncameron.dev/' : '', CHAVE = 'ftbraian-pce-plus/instalacoes', MINIMO = 50, nova = false;
+  function pedeConta(que) { return fetch(CONTA + que + '/' + CHAVE, { credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }); }
+  function contaInstalacao() {
+    if (!CONTA || !nova) return;
+    nova = false; pedeConta('hit').catch(function () { });
+  }
+  function mostraConta() {
+    if (CONTA) pedeConta('get').then(function (j) { if (j && j.value >= MINIMO) { $('#conta-numero').textContent = Number(j.value).toLocaleString('pt-BR'); $('#conta').hidden = false; } }).catch(function () { });
+  }
   function gravaMenu(v, botao) {
     return trabalha(botao, 'Copiando...', async function () {
       var r = await fetch('versoes/PCEPLUS-v' + v.v + '.pce').catch(function () { throw new Error('SITE'); }), b = new Uint8Array(await r.arrayBuffer()), antes = menu; if (!r.ok || Nucleo.hex8(Nucleo.crc(b)) !== v.crc) throw new Error('SITE');
       if (!await dadosDoCartao()) await Cartao.escreve(cartao, PASTA + 'DADOS.DAT', Nucleo.dadosVazio());
       if (antes) await Cartao.escreve(cartao, PASTA + 'MENU-ANTERIOR.BAK', antes.bytes);
       await Cartao.escreve(cartao, MENU, b); await qualMenu();
-      feito.menu = antes ? 'Menu: ' + (antes.v ? 'da v' + antes.v : 'do anterior') + ' para a v' + v.v : 'Menu: PCE-PLUS v' + v.v + (cartao.direto ? ' copiado para o cartão' : ' preparado'); baixou = false; return true;
+      feito.menu = antes ? 'Menu: ' + (antes.v ? 'da v' + antes.v : 'do anterior') + ' para a v' + v.v : 'Menu: PCE-PLUS v' + v.v + (cartao.direto ? ' copiado para o cartão' : ' preparado'); baixou = false; nova = true; if (cartao.direto) contaInstalacao(); return true;
     }).then(function (ok) { if (ok) { recado(cartao.direto ? 'Menu copiado e conferido. Agora, as capas.' : 'Menu preparado. Você baixa tudo no fim. Agora, as capas.'); vai('capas'); } });
   }
   $('#gravar-menu').onclick = function () { gravaMenu(versoes.versoes[0], this); };
@@ -268,10 +278,10 @@
     trabalha(this, 'Preparando...', async function () {
       var tem = Array.from(cartao.arquivos.keys()).some(function (k) { return k.indexOf('pceplus/') === 0; });   // quem ja tem a pasta recebe os arquivos soltos: trocar a pasta apagaria os save states
       var b = await Cartao.zip(cartao, function (n) { return n.indexOf(PASTA) === 0 ? (tem ? '2 - copie para dentro da pasta PCEPLUS/' + n.slice(PASTA.length) : '1 - copie para o cartao, fora das pastas/' + n) : '1 - copie para o cartao, fora das pastas/' + n; });
-      var a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'PCE-PLUS para o cartao.zip'; a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 60000); baixou = true; return true;
+      var a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'PCE-PLUS para o cartao.zip'; a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 60000); baixou = true; contaInstalacao(); return true;
     });
   };
   $('#concluir').onclick = function () { location.hash = ''; };
   if (!Cartao.direto) $('#navegador').hidden = false;
-  estado('antes'); rota();
+  estado('antes'); rota(); mostraConta();
 })();

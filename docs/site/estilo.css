@@ -129,3 +129,4 @@ dialog { border: 3px solid #000; border-radius: 16px; padding: 26px; width: min(
 .uso { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: start; margin-top: 28px; } .limite { border-left: 10px solid var(--vivo); } .limite p { margin-top: 12px; }
 @media (max-width: 900px) { .uso { grid-template-columns: minmax(0, 1fr); gap: 28px; } }
 .topo nav a { white-space: nowrap; } @media (min-width: 701px) and (max-width: 900px) { .topo nav { gap: 4px 15px; font-size: .95rem; } }
+.abre .texto > .conta { margin: 18px 0 0; font-size: 1rem; } .conta b { background: #000; color: #fff; padding: 3px 9px; border-radius: 6px; margin-right: 4px; }
