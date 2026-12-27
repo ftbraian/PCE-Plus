@@ -74,7 +74,7 @@
   function aviso(t, ruim, seguir) { var a = $('#abrir-aviso'); a.hidden = !t; a.classList.toggle('ruim', !!ruim); $('#abrir-texto').textContent = t || ''; $('#abrir-mesmo').hidden = !seguir; if (t) a.scrollIntoView({ block: 'nearest' }); }
   async function abrir() {
     if (ocupado) return; aviso('');
-    if (!Cartao.direto) { if (!('webkitdirectory' in document.createElement('input')) || /Android|iPhone|iPad/.test(navigator.userAgent)) return aviso('Para mexer no microSD, abra esta página num computador, de preferência no Chrome ou no Edge.', true); $('#pasta').value = ''; $('#pasta').click(); return; }
+    if (!Cartao.direto) { if (!('webkitdirectory' in document.createElement('input')) || /Android|iPhone|iPad/.test(navigator.userAgent)) { $('#navegador').hidden = true; return aviso('Este navegador não consegue gravar no microSD. No Android, tente o Chrome atualizado. No iPhone, use um computador.', true); } $('#pasta').value = ''; $('#pasta').click(); return; }
     var h; try { h = await window.showDirectoryPicker({ id: 'pceplus', mode: 'readwrite' }); } catch (e) { if (e.name !== 'AbortError') aviso(explica(e), true); return; }
     await comeca(function () { return Cartao.abre(h, function (n) { aviso('Abrindo o cartão: ' + jogosN(n) + '...'); }); });
   }
