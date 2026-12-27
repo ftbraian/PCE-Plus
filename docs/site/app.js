@@ -142,14 +142,14 @@
     var d = await Cartao.le(cartao, PASTA + 'DADOS.DAT'); if (d && d.length && !Nucleo.dadosBom(d)) throw new Error('o arquivo DADOS.DAT do cartão não é o que o menu usa'); return d && d.length ? d : null;
   }
   // Contador de instalacoes: so soma 1, sem dizer nada do cartao nem da pessoa. Conta cada vez que o menu e gravado, so no site publicado; se falhar, nada muda.
-  var CONTA = 'contaTeste' in window ? window.contaTeste : location.hostname === 'ftbraian.github.io' ? 'https://abacus.jasoncameron.dev/' : '', CHAVE = 'ftbraian-pce-plus/instalacoes', MINIMO = 50, nova = false;
+  var CONTA = 'contaTeste' in window ? window.contaTeste : location.hostname === 'ftbraian.github.io' ? 'https://abacus.jasoncameron.dev/' : '', CHAVE = 'ftbraian-pce-plus/instalacoes', nova = false;
   function pedeConta(que) { return fetch(CONTA + que + '/' + CHAVE, { credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }); }
   function contaInstalacao() {
     if (!CONTA || !nova) return;
     nova = false; pedeConta('hit').catch(function () { });
   }
   function mostraConta() {
-    if (CONTA) pedeConta('get').then(function (j) { if (j && j.value >= MINIMO) { $('#conta-numero').textContent = Number(j.value).toLocaleString('pt-BR'); $('#conta').hidden = false; } }).catch(function () { });
+    if (CONTA) pedeConta('get').then(function (j) { if (j && j.value > 0) { $('#conta-numero').textContent = Number(j.value).toLocaleString('pt-BR'); $('#conta-texto').textContent = j.value === 1 ? 'instalação feita' : 'instalações feitas'; $('#conta').hidden = false; } }).catch(function () { });
   }
   function gravaMenu(v, botao) {
     return trabalha(botao, 'Copiando...', async function () {
