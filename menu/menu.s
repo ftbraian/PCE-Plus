@@ -8,6 +8,23 @@
 ; O menu original so le certo o primeiro pedaco de um arquivo partido no cartao. Por isso o banco 0 se basta:
 ; confere os outros (sano) e, se vierem errados, regrava este programa seguindo a FAT (arruma).
 ; Depois que comeca a apagar, so roda codigo da RAM.
+; CASA (montar.py) = bloco onde este programa mora: 3, a area de jogos (aberto como jogo), ou 2, a area livre da memoria interna.
+; Na casa 2 ele nunca se apaga: ao sair de um jogo, basta voltar ao bloco 2. As travas de gravacao sao as mesmas (so blocos 3 em diante).
+; No mapa, a metade baixa e o bloco que roda (sempre a casa) e a alta, o bloco visto na janela.
+M_CASA  = CASA*16+CASA
+M_1     = $10+CASA
+M_3     = $30+CASA
+M_4     = $40+CASA
+M_5     = $50+CASA
+M_6     = $60+CASA
+M_7     = $70+CASA
+        .if     CASA = 2
+M_PRI   = M_3
+COPB    = 1                     ; bancos guardados para a volta do jogo: so o da rotina
+        .else
+M_PRI   = M_4
+COPB    = 6
+        .endif
 
 VDC_AR  = $0000
 VDC_DL  = $0002
@@ -467,7 +484,7 @@ guamen: lda     <esp
         jsr     setor64                 ; vale tambem para a rotina, gravada no fim (estgra)
         bcs     .e
         inc     <banco
-        lda     #$33
+        lda     #M_CASA
         sta     <codigo
         lda     #$40
         sta     <num
@@ -493,7 +510,7 @@ libera: lda     #$A5
         stz     R_CFG
         lda     #1                      ; cartao solto, lento (bit 1 ligado = rapido)
         sta     R_SPICFG
-        lda     #$33
+        lda     #M_CASA
         sta     R_MAP
         ldx     #4                      ; algo encobre a assinatura?
 .l:     lda     $E000,x
@@ -510,11 +527,11 @@ libera: lda     #$A5
 ; Z=1 se os blocos estao onde esperamos. So le. Sempre devolve o mapa $33.
 confere:lda     #$40
         tam     #3
-        lda     #$13                    ; bloco 1 tem de ser o menu
+        lda     #M_1                    ; bloco 1 tem de ser o menu
         sta     R_MAP
         jsr     trbo
         bne     .x
-        lda     #$33                    ; bloco 3 tem de ser este programa
+        lda     #M_CASA                    ; bloco 3 tem de ser este programa
         sta     R_MAP
         clx
 .a:     lda     $6000,x
@@ -523,26 +540,32 @@ confere:lda     #$40
         inx
         cpx     #16
         bne     .a
-        lda     #$43                    ; nenhum bloco a apagar pode ser o menu
+        lda     #M_PRI                  ; nenhum bloco a apagar pode ser o menu
 .b:     sta     R_MAP
         pha
         jsr     trbo
         beq     .ruim
+        .if     CASA = 2                ; aqui os blocos 3 e 4 se apagam sempre
+        pla
+        pha
+        cmp     #M_3
+        beq     .b2
+        .endif
         lda     <gr
         beq     .fim
-        pla
+.b2:    pla
         clc
         adc     #$10
-        cmp     #$83
+        cmp     #$80+CASA
         bne     .b
         pha
 .fim:   pla
-        lda     #$33
+        lda     #M_CASA
         sta     R_MAP
         lda     #0
         rts
 .ruim:  pla
-.x:     lda     #$33
+.x:     lda     #M_CASA
         sta     R_MAP
         lda     #1
         rts
@@ -562,7 +585,7 @@ mapbank:lda     <esp
         cmp     #32
         bcc     .normal
         sbc     #32
-        ldx     #$43
+        ldx     #M_4
         bra     .put
 .normal:lda     <banco+1                ; bloco = 3 + banco/64
         sta     <t0
@@ -578,7 +601,7 @@ mapbank:lda     <esp
         asl     a
         asl     a
         asl     a
-        ora     #3
+        ora     #CASA
         tax
         lda     <banco
 .put:   stx     <curmap
@@ -592,17 +615,17 @@ mapbank:lda     <esp
         rts
 
 ; so deixa passar os blocos da area de jogos
-mapaok: cmp     #$33
+mapaok: cmp     #M_3
         beq     .ok
-        cmp     #$43
+        cmp     #M_4
         beq     .ok
         ldx     <gr
         beq     .nao
-        cmp     #$53
+        cmp     #M_5
         beq     .ok
-        cmp     #$63
+        cmp     #M_6
         beq     .ok
-        cmp     #$73
+        cmp     #M_7
         beq     .ok
 .nao:   lda     #'M'
         jmp     erro
@@ -874,7 +897,7 @@ estgra: ldx     #3
 
 ; copia os seis bancos vistos a partir de <num, com o mapa <codigo, para <banco em diante, na area de jogos. C=1 se falhou
 ; O banco 0 so se le inteiro pelo $40: visto como banco 0, os registradores abertos escondem os 256 primeiros bytes
-copia:  lda     #6
+copia:  lda     #COPB
         sta     <li
 .b:     stz     <ptr
         lda     #$60
@@ -911,6 +934,37 @@ copia:  lda     #6
         clc
 .x:     rts
 ; chamada de dentro do jogo, com A = banco da copia: poe este programa de volta no bloco 3 e o liga
+        .if     CASA = 2
+; na casa 2 nao ha o que regravar: confere e volta. Roda na RAM, com o jogo ainda no bloco 3
+volram: phx
+        stz     <gr
+        jsr     libera
+        plx
+        cmp     #0
+        bne     .e
+        cpx     #2                      ; mensagem de falha no idioma da pessoa
+        bne     .pt
+        lda     #$45
+        tam     #3
+        tii     tx_err-$6000,s_err,TXERR
+.pt:    jsr     confere
+        bne     .e
+        ldx     #3
+.v:     lda     s_fat,x
+        sta     VOLT,x
+        dex
+        bpl     .v
+        jsr     partev
+        lda     #2
+        sta     R_MAP
+        sta     R_CFG
+        cla
+        sta     R_KEY1
+        tam     #7
+        jmp     [$FFFE]
+.e:     lda     #'V'
+        jmp     erro
+        .else
 volram: sta     <num
         cpx     #2                      ; mensagem de falha no idioma da pessoa: esta na copia, no banco dos textos em ingles
         bne     .pt
@@ -951,6 +1005,7 @@ volram: sta     <num
         jmp     menuj
 .e:     lda     #'V'
         jmp     erro
+        .endif
 ; escolhe na lista o item que comeca no cluster <k0. C=1: nao ha
 acit:   stz     <pagina
         stz     <sel
@@ -1280,7 +1335,7 @@ menujf:
 
 ; ------------------------------------------------ falha depois de comecar a gravar: A = letra
 erro:   sta     <codigo
-        lda     #$33
+        lda     #M_CASA
         sta     R_MAP
         DIZ     19,1,C_N,s_err
         lda     <codigo
@@ -5423,7 +5478,25 @@ estacha:ldx     #3
 ; "Save state" na linha do tamanho, na ficha do jogo
 estver: jsr     estacha
         lda     ESTS
-        beq     .p
+        bne     .tem
+        lda     #low(C_P)               ; sem save state: o aviso ocupa a linha toda, no lugar do tamanho
+        ldx     #high(C_P)
+        jsr     conja
+        lda     #25
+        ldx     NOME+30
+        beq     .n
+        inc     a
+.n:     ldx     #1
+        ldy     #30
+        pha
+        jsr     brancos
+        pla
+        ldx     #1
+        jsr     setpos
+        lda     #low(s_est_0)
+        ldx     #high(s_est_0)
+        jmp     puts
+.tem:
         lda     #2                      ; ha ponto guardado numa das duas copias?
         jsr     .um
         beq     .g
@@ -5455,8 +5528,8 @@ estver: jsr     estacha
         lda     ESTS
         asl     a
         tay
-        lda     t_est,y
-        ldx     t_est+1,y
+        lda     t_est-2,y
+        ldx     t_est-1,y
         jmp     puts
 .um:    sta     <skip
         stz     <skip+1
@@ -5477,7 +5550,7 @@ estver: jsr     estacha
         bpl     .c
         lda     #0
 .x:     rts
-t_est:  dw      s_est_0,s_est_1,s_est_2
+t_est:  dw      s_est_1,s_est_2         ; ESTS 1 e 2
 s_est1: db      "EST1"
 
 ; um passo por quadro, so quando nenhum botao mudou: a lista nunca espera pela capa

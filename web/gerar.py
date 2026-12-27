@@ -47,7 +47,7 @@ grava('fichas.json', {'fichas': L, 'crc': f2(C), 'nome': f2(N), 'nomes': nomes})
 t = [x['path'] for x in json.load(open(P / 'capas/acervo.json'))['tree']]; g = lambda p: [x[len(p):] for x in t if x.startswith(p)]
 grava('acervo.json', {'capas': g('Named_Boxarts/'), 'fotos': g('Named_Snaps/'), 'outro': [[k, v] for k, v in mod('nomes', 'capas/nomes.py').__dict__['OUTRO']]})
 # versoes do menu que usam estes arquivos; a primeira e a atual
-VS = [('1.00', 'Primeira versão pública, com tudo o que as anteriores trouxeram.'), ('0.23', 'Cor nova: um vermelho mais fiel nos temas PCE Plus e Noite.'), ('0.22', 'Tela “Como usar”, com seis páginas de ajuda.'), ('0.21', 'Sons no menu e correção do jogo Tower of Druaga.'), ('0.20', 'Escolha entre português e inglês.')]; S = []
+VS = [('1.01', 'A ficha avisa quando o jogo não tem save state nem menu dentro do jogo.'), ('1.00', 'Primeira versão pública, com tudo o que as anteriores trouxeram.'), ('0.23', 'Cor nova: um vermelho mais fiel nos temas PCE Plus e Noite.'), ('0.22', 'Tela “Como usar”, com seis páginas de ajuda.'), ('0.21', 'Sons no menu e correção do jogo Tower of Druaga.'), ('0.20', 'Escolha entre português e inglês.')]; S = []
 for v, t in VS: b = (P / f'saida/PCEPLUS-v{v}.pce').read_bytes(); (P / f'docs/versoes/PCEPLUS-v{v}.pce').write_bytes(b); S.append({'v': v, 'novo': t, 'crc': '%08X' % zlib.crc32(b), 'tamanho': len(b)})
 ant = {'%08X' % zlib.crc32(p.read_bytes()): p.stem.split('-v')[1] for p in (P / 'saida').glob('PCEPLUS-v*.pce')}
 grava('versoes.json', {'versoes': S, 'antigas': ant})

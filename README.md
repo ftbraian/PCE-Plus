@@ -185,7 +185,7 @@ Os três últimos arquivos são seus: não apague e não troque por outros. O me
 
 ## Limitações
 - O menu original sempre aparece primeiro.
-- O save state e o menu dentro do jogo só funcionam nas versões da lista.
+- O save state e o menu dentro do jogo só funcionam nas versões da lista. Nas outras, a ficha avisa: *Sem save state e menu no jogo*.
 - Nos outros jogos, para trocar de jogo é preciso reiniciar o console e abrir o PCE-PLUS de novo.
 - Não serve para jogos de CD.
 - O cartão precisa estar no formato FAT32.

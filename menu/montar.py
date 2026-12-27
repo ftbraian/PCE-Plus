@@ -1,5 +1,6 @@
-"""Monta o menu. Uso: python3 menu/montar.py <pceas> <font8x8_basic.h> <saida.pce>"""
-import sys, re, subprocess, pathlib, hashlib, tempfile, shutil
+"""Monta o menu. Uso: python3 menu/montar.py <pceas> <font8x8_basic.h> <saida.pce>
+CASA=2 monta o que mora na area livre da memoria interna (bloco 2); sem isso, o normal, aberto como jogo (bloco 3)."""
+import os, sys, re, subprocess, pathlib, hashlib, tempfile, shutil
 sys.dont_write_bytecode = True
 import graficos
 pceas, fonte, saida = sys.argv[1:4]; aqui = pathlib.Path(__file__).resolve().parent
@@ -9,8 +10,10 @@ with tempfile.TemporaryDirectory() as d:
     def txt(m):                                                    # TXT "texto": acentos viram os codigos das letras extras
         return m[1] + 'db      ' + ','.join(str(cod.get(c, ord(c))) for c in m[2]) + ',0'
     s = re.sub(r'(?m)^(\w*:?\s*)TXT\s+"([^"]*)"', txt, s)
+    txtos = (aqui / 'textos.txt').read_text(encoding='utf-8')
+    if os.environ.get('CASA') == '2': assert txtos.count('v1.01') == 2; txtos = txtos.replace('v1.01', os.environ.get('VERSAO', 'v1.0i'))   # 'i' de interno: teste, nao e versao publicada
     T = {}; txerr = 0                                              # textos.txt -> um banco por idioma, com cada texto no mesmo endereco
-    for l in (aqui / 'textos.txt').read_text(encoding='utf-8').splitlines():
+    for l in txtos.splitlines():
         if not l.strip() or l[0] == '#': continue
         q, *v = l.split('|'); assert len(v) == 2, l; q = q.strip(); fixo = q[0] == '='; seco = q[:2] == '=.'; q = q.lstrip('=.'); assert q not in T and (not fixo or len(v[0]) == len(v[1])) and max(map(len, v)) <= 30, l
         n = max(map(len, v)) + (not seco); T[q] = [bytes(cod.get(c, ord(c)) for c in t).ljust(n, b'\0') for t in v]; txerr += n if q[:3] == 'tx_' else 0
@@ -19,7 +22,7 @@ with tempfile.TemporaryDirectory() as d:
         o = ''.join(f"{rot(q)}\tdb\t{','.join(map(str, t[i]))}\n" for q, t in T.items()); R = (d / f'rodapes{e}.bin').read_bytes()
         for k, q in enumerate(('g_rodl', 'g_rodb', 'g_rodo', 'g_rods', 'g_rodt', 'g_rodf')): (d / f'{q}{e}.bin').write_bytes(R[k * 128:][:128]); o += f'{rot(q)}\t.incbin "{q}{e}.bin"\n'
         o += f'{rot("g_rodd")}\t.incbin "rodd{e}.bin"\n'; (d / arq).write_text(o)
-    cab = f"L_RET = {cod['…']}\nL_PASTA = {cod[chr(2)]}\nL_ESQ = {cod['‹']}\nL_DIR = {cod['›']}\nL_FAV = {cod[chr(3)]}\nG_BL1 = {g['nb1'] * 32}\nG_BL2 = {(g['nblocos'] - g['nb1']) * 32}\nG_ROD = {g['nrod'] * 32}\nV_ROD = {(0x100 - g['nrod']) * 16}\nTXERR = {txerr}\n"
+    cab = f"CASA = {int(os.environ.get('CASA', 3))}\nL_RET = {cod['…']}\nL_PASTA = {cod[chr(2)]}\nL_ESQ = {cod['‹']}\nL_DIR = {cod['›']}\nL_FAV = {cod[chr(3)]}\nG_BL1 = {g['nb1'] * 32}\nG_BL2 = {(g['nblocos'] - g['nb1']) * 32}\nG_ROD = {g['nrod'] * 32}\nV_ROD = {(0x100 - g['nrod']) * 16}\nTXERR = {txerr}\n"
     assert max(ord(c) for c in s) < 128 or not re.search(r'(?m)^[^;\n]*[^\x00-\x7f]', s)
     (d / 'menu.s').write_text(cab + s, encoding='utf-8')
     assert g['base'] == 64 and g['nb1'] < g['nblocos'] <= g['nb1'] + 32 and g['nletras'] <= 112

@@ -28,7 +28,7 @@ e_tver  |Este jogo é de outra versão.|This is a different version.
 e_tnao  |O jogo abre sem as trapaças.|The game opens without cheats.
 e_car2  |Não consegui ler o cartão.|Could not read the card.
 s_est   | Save state: | Save state: 
-=s_est_0|não tem   |none      
+s_est_0 |Sem save state e menu no jogo|No save state or in-game menu
 =s_est_1|sim, vazio|yes, empty
 =s_est_2|guardado  |saved     
 s_lendo |Lendo o cartão...|Reading card...
@@ -126,7 +126,7 @@ sob2_5  |Do mesmo criador|From the same creator
 sob2_6  |Menu do Mega X7, Mega Drive|Mega X7 menu, for Mega Drive
 sob2_7  |github.com/ftbraian/MegaX7Plus|github.com/ftbraian/MegaX7Plus
 sob2_8  |Capas e dados: libretro|Covers and data: libretro
-s_ver   |PCE-PLUS v1.00|PCE-PLUS v1.00
+s_ver   |PCE-PLUS v1.01|PCE-PLUS v1.01
 o_0     |Favoritos|Favorites
 o_1     |Jogos recentes|Recent games
 o_2     |Abrir o último|Open the last one
