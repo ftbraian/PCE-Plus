@@ -9,9 +9,9 @@ O PCE-PLUS é um projeto independente, feito por fã: não é um produto do fabr
 ![Demonstração do menu](docs/img/leiame/demo.gif)
 
 > [!WARNING]
-> **Confira o seu cartucho antes.** O PCE-PLUS foi testado por nós em um cartucho com *OS Version 4, Firm. Version 1, 31.07.2012*, e usuários relatam que funciona em outros dois modelos. Veja [a lista e como conferir o seu](#o-meu-cartucho-serve). Projeto não oficial, sem garantia: faça uma cópia do microSD inteiro antes.
+> **Confira o seu cartucho antes.** O PCE-PLUS foi testado por nós em dois cartuchos com *OS Version 4, Firm. Version 1, 31.07.2012*, e usuários relatam que funciona em outros dois modelos. Veja [a lista e como conferir o seu](#o-meu-cartucho-serve). Projeto não oficial, sem garantia: faça uma cópia do microSD inteiro antes.
 
-**Nada é instalado no cartucho.** O PCE-PLUS fica no microSD e abre como se fosse um jogo. O menu original continua lá, intacto.
+**Funciona pelo microSD, e pode abrir sozinho ao ligar.** O PCE-PLUS fica no cartão e abre como se fosse um jogo. Se você quiser, instale também no cartucho, e ele [abre assim que você liga o console](#abrir-ao-ligar). O menu original não é apagado.
 
 **Este repositório não contém jogos nem o sistema do fabricante.** Você usa os jogos que já estão no seu cartão.
 
@@ -20,6 +20,7 @@ O PCE-PLUS é um projeto independente, feito por fã: não é um produto do fabr
 - [O meu cartucho serve?](#o-meu-cartucho-serve)
 - [Instalar pelo navegador](#instalar-pelo-navegador)
 - [Como usar no console](#como-usar-no-console)
+- [Abrir ao ligar](#abrir-ao-ligar)
 - [Botões](#botões)
 - [Save state](#save-state) · [Trapaças](#trapaças) · [Capas e fichas](#capas-e-fichas)
 - [O que fica no cartão](#o-que-fica-no-cartão)
@@ -93,7 +94,8 @@ Você precisa de um computador com leitor de cartão e do Chrome ou do Edge. Um 
    - **Menu:** confirmar que já copiou o cartão e copiar o menu. Também serve para atualizar quando sair uma versão nova ou trocar de versão.
    - **Capas:** preparar capas, fichas, trapaças e save state dos seus jogos. Dá para trocar a capa por outra do acervo ou por uma imagem sua.
    - **Tema:** escolher as cores e ligar ou desligar os sons.
-5. Ejete o cartão no computador antes de tirar e veja [como usar no console](#como-usar-no-console).
+5. Na tela **Pronto**, se quiser que ele [abra ao ligar](#abrir-ao-ligar), copie também o instalador.
+6. Ejete o cartão no computador antes de tirar e veja [como usar no console](#como-usar-no-console).
 
 **Já usa o PCE-PLUS?** Os seus favoritos e save states são mantidos ao atualizar.
 
@@ -116,12 +118,37 @@ Assim o menu abre os jogos, mas fica sem capas, fichas, trapaças e save state, 
 
 ## Como usar no console
 
+Sem instalar no cartucho, é assim:
+
 1. **Ligue o console.** Aparece o menu original do cartucho, como sempre.
 2. **Escolha `!MENU PCEPLUS`**, logo depois das pastas, e aperte **RUN**.
 3. **Pronto.** Daí em diante, você escolhe e abre os jogos pelo PCE-PLUS.
 
 > [!IMPORTANT]
-> **É preciso fazer isso toda vez que ligar o console.** É um limite do cartucho: o menu original fica em uma memória interna e sempre abre primeiro. O PCE-PLUS não mexe nela, para não pôr o cartucho em risco.
+> **Sem instalar, é preciso fazer isso toda vez que ligar o console.** O menu original fica em uma memória interna e abre primeiro. Para o PCE-PLUS abrir sozinho, veja [Abrir ao ligar](#abrir-ao-ligar).
+
+## Abrir ao ligar
+
+É opcional. O site copia o `!INSTALAR.PCE` para o cartão, e você instala pelo console. Depois disso, o PCE-PLUS abre assim que você liga.
+
+> [!WARNING]
+> **Isto grava na memória interna do cartucho, e não há garantia.** Testamos em dois cartuchos, os dois com *OS Version 4, Firm. Version 1, 31.07.2012*. O menu original não é apagado. Se o cartucho for diferente, o instalador avisa e não grava nada.
+
+1. **Teste a saída de segurança.** Com o console desligado, segure **I + II** e ligue. Tem de abrir um menu com faixas verdes. **Não abriu? Não instale.**
+2. Desligue e ligue de novo. No menu original, abra o **!INSTALAR**. Só continue se as três primeiras linhas mostrarem **CERTO**.
+3. Segure **I** por 3 segundos e espere **PRONTO**. Não desligue enquanto ele grava ou confere.
+4. Solte e segure **I** de novo por 3 segundos. "Abrir ao ligar" muda para **SIM**.
+5. Desligue e ligue o console.
+
+O passo a passo com imagens está [no site](https://ftbraian.github.io/PCE-Plus/#abrir-ao-ligar).
+
+| Ao ligar o console | O que abre |
+|---|---|
+| sem apertar nada | PCE-PLUS |
+| segurando **II** | menu original |
+| segurando **I + II** | menu de fábrica, com faixas verdes |
+
+**Para desfazer**, abra o **!INSTALAR** e segure **II** por 3 segundos. **Saiu uma versão nova?** O cartucho não se atualiza sozinho: veja [como atualizar](https://ftbraian.github.io/PCE-Plus/#atualizar).
 
 ## Botões
 
@@ -175,6 +202,7 @@ Quando não há dados da versão exata, a ficha usa os do jogo de mesmo nome. Po
 | Arquivo | O que guarda |
 |---|---|
 | `!MENU PCEPLUS.PCE` | o menu, fora das pastas |
+| `!INSTALAR.PCE` | o instalador, se você escolheu copiar |
 | `PCEPLUS/CAPAS.DAT`, `FICHAS.DAT` e `FOTOS.DAT` | capas, dados e fotos dos jogos |
 | `PCEPLUS/TRAPACAS.DAT` | trapaças |
 | `PCEPLUS/ESTADOS.DAT` | quais jogos aceitam save state |
@@ -184,7 +212,7 @@ Quando não há dados da versão exata, a ficha usa os do jogo de mesmo nome. Po
 Os três últimos arquivos são seus: não apague e não troque por outros. O menu só grava neles, nunca nos seus jogos.
 
 ## Limitações
-- O menu original sempre aparece primeiro.
+- Sem [instalar no cartucho](#abrir-ao-ligar), o menu original sempre aparece primeiro.
 - O save state e o menu dentro do jogo só funcionam nas versões da lista. Nas outras, a ficha avisa: *Sem save state e menu no jogo*.
 - Nos outros jogos, para trocar de jogo é preciso reiniciar o console e abrir o PCE-PLUS de novo.
 - Não serve para jogos de CD.
@@ -199,6 +227,7 @@ Mais dúvidas? Veja as **[perguntas frequentes](https://ftbraian.github.io/PCE-P
 | Lista, capas, ficha, busca, favoritos e recentes | ✅ | ✅ |
 | Trapaças, temas, sons, idiomas e *Como usar* | ✅ | ✅ |
 | Menu dentro do jogo | ✅ | ✅ |
+| Abrir ao ligar: instalar, atualizar e desfazer | ✅ | ✅ em dois cartuchos |
 | Save state | ✅ as 591 versões | ✅ em parte dos jogos |
 
 | Site | Cartão simulado | Cartão de verdade |
@@ -219,6 +248,7 @@ O que descobrimos do cartucho está em [docs/sistema.md](docs/sistema.md).
 | Pasta | Conteúdo |
 |---|---|
 | `menu/` | o menu, em assembly do HuC6280, e os textos nos dois idiomas |
+| `instala/`, `desvio/` | o instalador e o desvio que faz o PCE-PLUS abrir ao ligar |
 | `estado/` | a rotina do save state, a lista de jogos provados e os testes de cada um |
 | `capas/`, `fichas/`, `trapacas/`, `dados/` | geram os arquivos da pasta `PCEPLUS` |
 | `simulador/` | simulador do cartucho e do microSD, em C, e os testes do menu |
@@ -245,7 +275,7 @@ A maior parte dos testes usa jogos, que não são distribuídos aqui. O uso de c
 
 ## Achou um problema?
 
-[Abra uma *issue*](https://github.com/ftbraian/PCE-Plus/issues) com a versão do PCE-PLUS (**SELECT** > *Sobre*), a versão mostrada no menu original e o que apareceu na tela. Por favor, não anexe jogos nem o sistema do cartucho.
+Use **[Reportar um problema](https://ftbraian.github.io/PCE-Plus/ajuda/#reportar)**: o site mostra o que costuma resolver e monta a mensagem para você. Ou [abra uma *issue*](https://github.com/ftbraian/PCE-Plus/issues) com a versão do PCE-PLUS (**SELECT** > *Sobre*), a versão mostrada no menu original e o que apareceu na tela. Por favor, não anexe jogos nem o sistema do cartucho.
 
 ## Créditos e licença
 - Criação e testes no console: [ftbraian](https://github.com/ftbraian), que também fez o [MEGA X7 Plus](https://github.com/ftbraian/MegaX7Plus), para Mega Drive

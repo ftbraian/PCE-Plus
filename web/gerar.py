@@ -50,4 +50,7 @@ grava('acervo.json', {'capas': g('Named_Boxarts/'), 'fotos': g('Named_Snaps/'), 
 VS = [('1.01', 'A ficha avisa quando o jogo não tem save state nem menu dentro do jogo.'), ('1.00', 'Primeira versão pública, com tudo o que as anteriores trouxeram.'), ('0.23', 'Cor nova: um vermelho mais fiel nos temas PCE Plus e Noite.'), ('0.22', 'Tela “Como usar”, com seis páginas de ajuda.'), ('0.21', 'Sons no menu e correção do jogo Tower of Druaga.'), ('0.20', 'Escolha entre português e inglês.')]; S = []
 for v, t in VS: b = (P / f'saida/PCEPLUS-v{v}.pce').read_bytes(); (P / f'docs/versoes/PCEPLUS-v{v}.pce').write_bytes(b); S.append({'v': v, 'novo': t, 'crc': '%08X' % zlib.crc32(b), 'tamanho': len(b)})
 ant = {'%08X' % zlib.crc32(p.read_bytes()): p.stem.split('-v')[1] for p in (P / 'saida').glob('PCEPLUS-v*.pce')}
-grava('versoes.json', {'versoes': S, 'antigas': ant})
+ins = (P / 'saida/INSTALAR-4.pce').read_bytes(); assert b'v1.01' in ins; (P / 'docs/versoes/INSTALAR-v1.01.pce').write_bytes(ins)   # leva o menu para dentro do cartucho
+grava('versoes.json', {'versoes': S, 'antigas': ant, 'instalador': {'v': '1.01', 'arquivo': 'versoes/INSTALAR-v1.01.pce', 'crc': '%08X' % zlib.crc32(ins)}})
+for f in ('index.html', 'ajuda/index.html'):                          # a versao no topo das paginas
+    p = P / 'docs' / f; h, n = re.subn(r'(<a class="versao"[^>]*>)v[0-9.]+<', r'\g<1>v' + VS[0][0] + '<', p.read_text(encoding='utf-8')); assert n == 1; p.write_text(h, encoding='utf-8')

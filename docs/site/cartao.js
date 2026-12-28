@@ -9,7 +9,7 @@ var Cartao = (function () {
     if (partes.some(function (p) { return PULA.test(p); })) return;
     if (partes.length === 1 || partes[0].toLowerCase() === 'pceplus') c.arquivos.set(cam, item);
     if (/^(tbed\/|os\.pce$)/.test(cam)) c.sinais.v2 = true;
-    if (/\.pce$/i.test(n) && !/^!menu pceplus/i.test(n) && partes[0].toLowerCase() !== 'pceplus' && partes[0].toLowerCase() !== 'tbed') c.jogos.push({ nome: n, pasta: partes.slice(0, -1).join('/'), cam: partes.join('/'), item: item });
+    if (/\.pce$/i.test(n) && !/^!(menu pceplus|instalar\.pce$)/i.test(n) && partes[0].toLowerCase() !== 'pceplus' && partes[0].toLowerCase() !== 'tbed') c.jogos.push({ nome: n, pasta: partes.slice(0, -1).join('/'), cam: partes.join('/'), item: item });
   }
   function ordena(c) { c.jogos.sort(function (a, b) { return a.cam < b.cam ? -1 : a.cam > b.cam ? 1 : 0; }); return c; }
   async function abre(h, conta) {

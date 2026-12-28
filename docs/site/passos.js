@@ -12,3 +12,8 @@
   });
   volta.onclick = function () { if (em) passo(em - 1); }; segue.onclick = function () { if (em < abas.length - 1) passo(em + 1); };
 })();
+// link para algo dentro de um bloco recolhido: abre o bloco
+(function () {
+  function abre() { var e = location.hash.length > 1 && document.getElementById(location.hash.slice(1)), d = e && e.closest('details'); if (d && !document.body.classList.contains('no-cartao')) { d.open = true; d.scrollIntoView(); } }
+  addEventListener('hashchange', abre); document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a[href^="#"]')) setTimeout(abre, 0); }); abre();
+})();

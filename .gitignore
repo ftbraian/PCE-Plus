@@ -21,3 +21,4 @@ __pycache__/
 *.zip
 *.img
 !/docs/versoes/PCEPLUS-v*.pce
+!/docs/versoes/INSTALAR-v*.pce

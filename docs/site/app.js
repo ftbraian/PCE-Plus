@@ -5,7 +5,7 @@
   function $$(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
   function mil(n) { return String(n).replace(/\B(?=(\d{3})+$)/g, '.'); }
   function jogosN(n) { return mil(n) + (n === 1 ? ' jogo' : ' jogos'); }
-  var MENU = '!MENU PCEPLUS.PCE', PASTA = 'PCEPLUS/';
+  var MENU = '!MENU PCEPLUS.PCE', PASTA = 'PCEPLUS/', INSTALA = '!INSTALAR.PCE';
 
   /* ---- funcoes: a pessoa escolhe e a tela mostra ---- */
   var abas = $$('.escolha [role=tab][data-clipe]');
@@ -93,10 +93,11 @@
     cartao = c; esperaSeguir = null; feito = {}; baixou = false; lido = false; mexeu = false; trocadas(false); aviso(''); recado('');
     var capas = Nucleo.leCapas(await Cartao.le(c, PASTA + 'CAPAS.DAT')), fotos = Nucleo.leCapas(await Cartao.le(c, PASTA + 'FOTOS.DAT'));
     c.jogos.forEach(function (j) { var k = Nucleo.codigo(j.nome); j.capa = capas.get(k) || null; j.foto = fotos.get(k) || null; });
-    await qualMenu(); var d = await Cartao.le(c, PASTA + 'DADOS.DAT'), a = Nucleo.dadosBom(d) ? Nucleo.ajustes(d) : { tema: 0, sons: true };
+    await qualMenu(); await qualInstalador(); tinha = inst; var d = await Cartao.le(c, PASTA + 'DADOS.DAT'), a = Nucleo.dadosBom(d) ? Nucleo.ajustes(d) : { tema: 0, sons: true };
     $$('input[name=tema]')[a.tema].checked = true; $('#sons').checked = a.sons;
-    $('#copia').checked = false;
-    $('#nome-cartao').textContent = c.nome; $('#total').textContent = jogosN(c.jogos.length); mostraMenu(); estado('antes'); limite = 60; grade(); vai('menu'); rota();
+    $('#copia').checked = false; if (window.comInstalador) $('#ligar-risco').checked = false;
+    $('#nome-cartao').textContent = c.nome; $('#total').textContent = jogosN(c.jogos.length); mostraMenu(); estado('antes'); limite = 60; grade();
+    vai('menu'); rota();
   }
   $$('[data-abrir]').forEach(function (b) { b.onclick = function () { abrir(); }; });
   $('#outro').onclick = function (e) { e.preventDefault(); if (ocupado) return; if (location.hash.indexOf('#cartao') === 0) location.hash = ''; setTimeout(abrir, 0); };
@@ -107,7 +108,7 @@
     var n = telas.indexOf(location.hash.replace('#cartao-', '')), dentro = !!cartao && location.hash.indexOf('#cartao-') === 0 && n >= 0, estava = document.body.classList.contains('no-cartao');
     if (!cartao && location.hash.indexOf('#cartao-') === 0) { history.replaceState(null, '', location.pathname); aviso('Abra o microSD para continuar.'); }
     document.body.classList.toggle('no-cartao', dentro); $('#inicio').hidden = dentro; $('#cartao').hidden = !dentro;
-    if (!dentro) { if (estava) { var alvo = location.hash.length > 1 && document.getElementById(location.hash.slice(1)); if (alvo) alvo.scrollIntoView(); else scrollTo(0, 0); } return; }
+    if (!dentro) { if (estava) { $$('.volta-pronto').forEach(function (e) { e.hidden = location.hash.length < 2; }); var alvo = location.hash.length > 1 && document.getElementById(location.hash.slice(1)); if (alvo) { alvo.scrollIntoView({ behavior: 'instant' }); setTimeout(function () { alvo.scrollIntoView({ behavior: 'instant' }); }, 250); } else scrollTo(0, 0); } return; }
     $$('.passo').forEach(function (p, i) { p.hidden = i !== n; });
     $$('.passos a').forEach(function (a, i) { if (i === n) a.setAttribute('aria-current', 'step'); else a.removeAttribute('aria-current'); a.classList.toggle('ok', i < 3 && !!feito[telas[i]]); });
     if (n === 3) resumo();
@@ -115,6 +116,7 @@
     scrollTo(0, 0);
   }
   $$('[data-vai]').forEach(function (b) { b.addEventListener('click', function () { if (!ocupado) { recado(''); vai(b.dataset.vai); } }); });
+  $$('.passos a').forEach(function (a) { a.addEventListener('click', function () { if (!ocupado) recado(''); }); });
   function vai(t) { location.hash = '#cartao-' + t; }
   addEventListener('hashchange', rota);
 
@@ -123,18 +125,24 @@
     var b = await Cartao.le(cartao, MENU); menu = null; if (!b) return; var c = Nucleo.hex8(Nucleo.crc(b)), v = versoes.versoes.filter(function (x) { return x.crc === c; })[0];
     menu = { v: v ? v.v : versoes.antigas[c] || '', bytes: b };
   }
+  var tinha = '';                                                                 // como o instalador estava ao abrir o cartao: quem ja tinha ve o caminho de atualizar
+  var inst = '';                                                                  // instalador no cartao: '' nenhum, 'novo' ou 'velho'
+  async function qualInstalador() { if (!window.comInstalador) return; var b = await Cartao.le(cartao, INSTALA); inst = !b ? '' : Nucleo.hex8(Nucleo.crc(b)) === versoes.instalador.crc ? 'novo' : 'velho'; }
+  async function buscaInstalador() { var i = versoes.instalador, r = await fetch(i.arquivo).catch(function () { throw new Error('SITE'); }), b = new Uint8Array(await r.arrayBuffer()); if (!r.ok || Nucleo.hex8(Nucleo.crc(b)) !== i.crc) throw new Error('SITE'); return b; }
+  async function gravaInstalador(b) { await Cartao.escreve(cartao, INSTALA, b); await qualInstalador(); feito.ligar = 'Instalador' + (tinha ? ' atualizado para a v' + versoes.instalador.v : ' v' + versoes.instalador.v + (cartao.direto ? ' copiado para o cartão' : ' preparado')); baixou = false; }
   function velho(v) { var p = v.split('.'); return +p[0] === 0 && +p[1] < 19; }                             // ate a v0.18 o arquivo dos save states era outro
   function mostraMenu() {
-    if (!cartao) return; var at = versoes.versoes[0], novo = !menu, em = menu && menu.v === at.v, conhece = menu && menu.v;
+    if (!cartao) return; var at = versoes.versoes[0], novo = !menu, em = menu && menu.v === at.v, conhece = menu && menu.v, junto = inst === 'velho' && !cartao.sinais.v2;
     $('#qual').textContent = jogosN(cartao.jogos.length) + ', ' + (novo ? 'ainda sem o PCE-PLUS' : conhece ? 'com o PCE-PLUS v' + menu.v : 'com um PCE-PLUS que não reconheci');
     $('#menu-novo').hidden = !novo; $('#menu-tem').hidden = novo;
     if (!novo) {
-      $('#menu-titulo').textContent = em ? 'O menu está em dia' : conhece ? 'Há uma versão nova do menu' : 'Não reconheci este menu';
-      $('#menu-texto').textContent = (em ? 'O cartão já tem a v' + at.v + ', a mais nova. Siga para as capas.' : conhece ? 'Você tem a v' + menu.v + '. A mais nova é a v' + at.v + '. Novidade: ' + at.novo : 'O arquivo ' + MENU + ' é diferente dos que este site conhece. Pode ser uma cópia incompleta. Dá para trocar pela v' + at.v + '.') + ' Seus favoritos e save states continuam como estão.';
+      $('#menu-titulo').textContent = em && junto ? 'Falta atualizar o instalador' : em ? 'O menu está em dia' : conhece ? 'Há uma versão nova do menu' : 'Não reconheci este menu';
+      $('#menu-texto').textContent = (em && junto ? 'O menu do cartão já é a v' + at.v + ', a mais nova. O instalador do cartão é antigo.' : em ? 'O cartão já tem a v' + at.v + ', a mais nova. Você pode continuar para as capas.' : conhece ? 'Você tem a v' + menu.v + '. A mais nova é a v' + at.v + '. Novidade: ' + at.novo : 'O arquivo ' + MENU + ' é diferente dos que este site conhece. Pode ser uma cópia incompleta. Dá para trocar pela v' + at.v + '.') + ' Seus favoritos e save states continuam como estão.';
     }
+    if (window.comInstalador) { $('#aviso-inst').hidden = novo || !junto; $('#so-ligar').hidden = !em || junto || !!cartao.sinais.v2; }
     var certo = !novo || $('#copia').checked, g = $('#gravar-menu'), p = $('#passar-menu');
-    if (!ocupado) { g.disabled = !certo; g.textContent = novo ? 'Copiar o menu para o cartão' : 'Atualizar para a v' + at.v; } g.hidden = !!em;
-    p.className = em ? 'botao' : 'liso'; p.textContent = em ? 'Continuar' : 'Continuar sem mudar'; $('#falta').hidden = !novo || !!certo; $('#aviso-v2').hidden = !cartao.sinais.v2 || !novo;
+    if (!ocupado) { g.disabled = !certo; g.textContent = novo ? 'Copiar o menu para o cartão' : em ? 'Atualizar o instalador' : junto ? 'Atualizar o menu e o instalador' : 'Atualizar para a v' + at.v; } g.hidden = !!em && !junto;
+    p.className = em && !junto ? 'botao' : 'liso'; p.textContent = em && !junto ? 'Continuar' : 'Continuar sem mudar'; $('#falta').hidden = !novo || !!certo; $('#aviso-v2').hidden = !cartao.sinais.v2 || !novo;
     var o = $('#outras-lista'); o.textContent = ''; $('#outras').hidden = novo;
     versoes.versoes.forEach(function (v) { if (menu && v.v === menu.v || v === at) return; var b = document.createElement('button'); b.type = 'button'; b.className = 'leve'; b.textContent = 'Trocar para a v' + v.v; b.onclick = function () { gravaMenu(v, b); }; o.appendChild(b); });
   }
@@ -153,15 +161,21 @@
     if (CONTA) pedeConta('get').then(function (j) { if (j) { $('#conta-numero').textContent = (ANTES + Number(j.value)).toLocaleString('pt-BR'); $('#conta').hidden = false; } }).catch(function () { });
   }
   function gravaMenu(v, botao) {
+    var antes = menu;
     return trabalha(botao, 'Copiando...', async function () {
-      var r = await fetch('versoes/PCEPLUS-v' + v.v + '.pce').catch(function () { throw new Error('SITE'); }), b = new Uint8Array(await r.arrayBuffer()), antes = menu; if (!r.ok || Nucleo.hex8(Nucleo.crc(b)) !== v.crc) throw new Error('SITE');
+      var r = await fetch('versoes/PCEPLUS-v' + v.v + '.pce').catch(function () { throw new Error('SITE'); }), b = new Uint8Array(await r.arrayBuffer()); if (!r.ok || Nucleo.hex8(Nucleo.crc(b)) !== v.crc) throw new Error('SITE');
+      var bi = v === versoes.versoes[0] && inst === 'velho' && !cartao.sinais.v2 ? await buscaInstalador() : null;                 // quem ja usa o instalador atualiza os dois juntos
       if (!await dadosDoCartao()) await Cartao.escreve(cartao, PASTA + 'DADOS.DAT', Nucleo.dadosVazio());
       if (antes) await Cartao.escreve(cartao, PASTA + 'MENU-ANTERIOR.BAK', antes.bytes);
       await Cartao.escreve(cartao, MENU, b); await qualMenu();
-      feito.menu = antes ? 'Menu: ' + (antes.v ? 'da v' + antes.v : 'do anterior') + ' para a v' + v.v : 'Menu: PCE-PLUS v' + v.v + (cartao.direto ? ' copiado para o cartão' : ' preparado'); baixou = false; nova = true; if (cartao.direto) contaInstalacao(); return true;
-    }).then(function (ok) { if (ok) { recado(cartao.direto ? 'Menu copiado e conferido. Agora, as capas.' : 'Menu preparado. Você baixa tudo no fim. Agora, as capas.'); vai('capas'); } });
+      feito.menu = antes ? 'Menu: ' + (antes.v ? 'da v' + antes.v : 'do anterior') + ' para a v' + v.v : 'Menu: PCE-PLUS v' + v.v + (cartao.direto ? ' copiado para o cartão' : ' preparado'); baixou = false; nova = true; if (cartao.direto) contaInstalacao();
+      if (bi) await gravaInstalador(bi); return true;
+    }).then(function (ok) { if (ok) { recado(cartao.direto ? (feito.ligar ? 'Menu e instalador copiados e conferidos. Agora, as capas.' : antes && +(antes.v || '0').split('.')[0] >= 1 && cartao.arquivos.has('pceplus/capas.dat') ? 'Menu atualizado e conferido. Suas capas continuam no cartão. Se não pôs jogos novos, continue sem preparar.' : 'Menu copiado e conferido. Agora, as capas.') : 'Menu preparado. Você baixa tudo no fim. Agora, as capas.'); vai('capas'); } });
   }
-  $('#gravar-menu').onclick = function () { gravaMenu(versoes.versoes[0], this); };
+  $('#gravar-menu').onclick = function () {
+    if (menu && menu.v === versoes.versoes[0].v) return trabalha(this, 'Copiando...', async function () { await gravaInstalador(await buscaInstalador()); return true; }).then(function (ok) { if (ok) vaiOferta(); });
+    gravaMenu(versoes.versoes[0], this);
+  };
   $$('#menu-novo input').forEach(function (i) { i.onchange = mostraMenu; });
 
   /* ---- passo 2: capas, fichas, trapacas e save state ---- */
@@ -269,11 +283,40 @@
       feito.tema = 'Tema: ' + $('input[name=tema]:checked').value + ', com os sons ' + (s ? 'ligados' : 'desligados'); baixou = false; return true;
     }).then(function (ok) { if (ok) vai('pronto'); });
   };
+  /* ---- abrir ao ligar: so copia o instalador para o cartao; quem grava no cartucho e a pessoa, no console ---- */
+  function vaiOferta() { vai('pronto'); rota(); setTimeout(function () { $('#oferta').scrollIntoView(); $('#oferta-titulo').focus({ preventScroll: true }); }, 60); }
+  function mostraLigar() {                                                         // a caixa do abrir ao ligar, antes de concluir
+    var em = menu && menu.v === versoes.versoes[0].v, v2 = !!cartao.sinais.v2, mostra = em && !v2, tem = inst === 'novo', copiou = tem && !!feito.ligar, emdia = tem && !copiou, zip = !cartao.direto, b = zip && cartao.saidas.size > 0;
+    var marcou = $('#ligar-risco').checked || !!tinha, atualizou = copiou && !!tinha, decide = mostra && !tem, passos = mostra && copiou, P = '#', Q = tinha ? 'atualizar' : 'ligar-passos';
+    $('#oferta').hidden = !mostra; $('#oferta-escolha').hidden = tem || !!tinha; $('#ligar-nao').hidden = tem || !!tinha; $('#gravar-ligar').hidden = tem; $('#ligar-falta').hidden = tem || marcou;
+    $('#oferta-titulo').textContent = atualizou ? b ? 'Depois de copiar, atualize o cartucho' : 'Falta atualizar o cartucho' : emdia ? 'O instalador do cartão está em dia' : tem ? 'O instalador está ' + (zip ? 'nos arquivos' : 'no cartão') : inst ? 'Atualizar o instalador do cartão?' : 'Último passo: abrir ao ligar';
+    $('#oferta-texto').textContent = atualizou ? b ? 'O instalador novo vai junto nos arquivos. Primeiro, baixe e copie tudo para o cartão, como explicado abaixo. Depois, siga as instruções no console.' : 'O PCE-PLUS que abre ao ligar fica no cartucho, e não muda sozinho. Atualize pelo console:'
+      : emdia ? 'Se você já instalou esta versão no cartucho, não falta nada.' : tem ? b ? 'Primeiro, baixe os arquivos e copie para o cartão, como explicado abaixo. Depois, siga as instruções no console.' : 'Falta instalar pelo console. Abra as instruções e deixe à vista, ou tire uma foto delas.'
+      : inst ? 'Ele é antigo. O PCE-PLUS do cartucho é atualizado à parte, com o instalador novo.' : 'Instale o PCE-PLUS no cartucho, e ele abre assim que você liga o console. ' + (zip ? 'O instalador vai junto nos arquivos que você baixa' : 'O site copia o instalador agora') + ', e você instala pelo console. Esta parte é nova e só foi testada em dois cartuchos.';
+    // quem so copiou o instalador nunca pode pular o teste de seguranca (I + II): por isso os dois caminhos sempre aparecem
+    $('#nunca').hidden = !atualizou; $('#oferta-atualiza').hidden = !atualizou || b;
+    $('#oferta-link').href = P + (emdia ? 'ligar-passos' : Q); $('#oferta-link').textContent = emdia ? 'Ainda não instalei: ver os passos' : tinha ? 'Veja as instruções de atualização' : 'Veja as instruções de instalação'; $('#oferta-link').className = tem ? 'leve' : ''; $('#oferta-link2').hidden = !emdia;
+    document.querySelectorAll('.com-inst').forEach(function (e) { e.hidden = !passos; e.querySelector('a').href = P + Q; });
+    if (!ocupado) { $('#gravar-ligar').disabled = !marcou; $('#gravar-ligar').textContent = inst ? 'Atualizar o instalador' : zip ? 'Incluir o instalador' : 'Copiar o instalador'; } $('#ligar-falta').textContent = 'Marque a opção acima para ' + (zip ? 'incluir.' : 'copiar.');
+    $('#agora').textContent = decide && !tinha ? 'Para usar sem instalar' : 'Agora'; $('#sem-zip').hidden = b || mostra && atualizou; $('#sem-inst').hidden = !!inst; $('#ligue').hidden = passos; $('#sempre').hidden = !!inst;
+    var f = $('#ficou'); f.hidden = mostra || v2 || !menu; f.textContent = (inst ? 'O menu do cartão não é o mais novo, e o do cartucho não muda sozinho. Para atualizar, volte ao ' : 'Para ele abrir ao ligar, atualize antes o menu. Volte ao '); var a = document.createElement('a'); a.href = '#cartao-menu'; a.textContent = 'passo 1'; f.append(a, '.');
+    $('#concluir').textContent = decide ? tinha ? 'Concluir sem atualizar' : 'Concluir sem instalar' : 'Concluir'; $('#concluir').className = decide || b ? 'liso' : 'botao';
+    $('#baixar-zip').className = decide ? 'leve' : 'botao'; $('#baixar-zip').textContent = decide ? tinha ? 'Baixar sem o instalador novo' : 'Baixar sem o instalador' : 'Baixar os arquivos';
+  }
+  if (window.comInstalador) {
+    $('#ligar-risco').onchange = mostraLigar; $('#so-ligar').onclick = vaiOferta;
+    $('#gravar-ligar').onclick = function () {
+      trabalha(this, 'Copiando...', async function () {
+        await gravaInstalador(await buscaInstalador()); return true;
+      }).then(function (ok) { if (ok) { resumo(); $('#oferta-titulo').focus({ preventScroll: true }); $('#oferta').scrollIntoView({ block: 'nearest' }); } else mostraLigar(); });
+    };
+  }
   function resumo() {
-    var u = $('#resumo'), l = [feito.menu, feito.capas, feito.tema].filter(Boolean), z = !cartao.direto && cartao.saidas.size > 0; u.textContent = ''; recado('');
+    var u = $('#resumo'), l = [feito.menu, feito.capas, feito.tema, feito.ligar].filter(Boolean), z = !cartao.direto && cartao.saidas.size > 0; u.textContent = ''; recado('');
     $('#pronto-titulo').textContent = !l.length ? 'Nada foi mudado no cartão' : z ? 'Falta baixar e copiar' : 'Pronto, o cartão está atualizado';
     (l.length ? l : ['Você passou pelos passos sem gravar. Volte a um deles quando quiser.']).forEach(function (t) { var li = document.createElement('li'); li.textContent = t; u.appendChild(li); });
-    $('#sem-gravar').hidden = !mexeu; $('#com-zip').hidden = !z; $('#sem-zip').hidden = z; $('#concluir').className = z ? 'liso' : 'botao';
+    $('#sem-gravar').hidden = !mexeu; $('#com-zip').hidden = !z; $('#sem-zip').hidden = z; $('#sempre').hidden = !!feito.ligar;
+    $('#concluir').className = z ? 'liso' : 'botao'; if (window.comInstalador) mostraLigar();
   }
   $('#baixar-zip').onclick = function () {
     trabalha(this, 'Preparando...', async function () {

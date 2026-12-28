@@ -12,7 +12,8 @@
 <a class="pula" href="#conteudo">Ir para o conteúdo</a>
 <header class="topo">
   <a class="logo" href="#"><img src="site/logo.svg" width="730" height="140" alt="PCE-PLUS, início"></a>
-  <nav aria-label="Principal"><a href="#serve">Meu cartucho serve?</a><a href="#funcoes">Funções</a><a href="#instalar">Como instalar</a><a href="ajuda/index.html">Ajuda</a><a href="https://github.com/ftbraian/PCE-Plus">GitHub</a></nav>
+  <nav aria-label="Principal"><a href="#funcoes">Funções</a><a href="#serve">Meu cartucho serve?</a><a href="#instalar">Como instalar</a><a class="so-instalador" href="#abrir-ao-ligar" hidden>Abrir ao ligar</a><a href="ajuda/index.html">Ajuda</a></nav>
+  <a class="versao" href="#versoes" title="Versão atual do menu">v1.01</a>
 </header>
 
 <main id="conteudo">
@@ -24,7 +25,7 @@
       <div class="acoes"><button type="button" class="botao" data-abrir>Abrir o microSD</button><a href="#serve">Ver se o meu cartucho serve</a></div>
       <div id="abrir-aviso" class="aviso" role="status" hidden><span id="abrir-texto"></span> <button type="button" class="liso" id="abrir-mesmo" hidden>Continuar com esta pasta mesmo assim</button></div><input type="file" id="pasta" webkitdirectory multiple hidden>
       <p class="nota" id="navegador" hidden>Este navegador não grava direto no cartão: no fim, você baixa os arquivos e copia. Com o Chrome ou o Edge, no computador, o site grava sozinho.</p>
-      <p class="nota">Nada é instalado no cartucho. O menu original continua lá e volta quando você reinicia o console.</p>
+      <p class="nota"><span class="sem-instalador">O PCE-PLUS fica no microSD. O menu original continua no cartucho.</span><span class="so-instalador" hidden>Ele funciona pelo microSD. Para abrir assim que você liga o console, instale também no cartucho.</span></p>
       <p class="conta" id="conta" hidden><b id="conta-numero"></b> instalações feitas</p>
     </div>
     <div class="jogo cena"><div class="tocador" data-clipe="hero"><div class="tela"><img class="px" src="img/lista1.png" width="256" height="240" alt="O PCE-PLUS em uso: capas, ficha, trapaças, save state, menu do jogo e troca de tema"></div><svg class="console" viewBox="0 0 496 150" aria-hidden="true">
@@ -40,53 +41,6 @@
       <path class="cs-linha" d="M236 106h128M236 114h128M236 122h128M236 130h128"/>
     </svg></div><p class="nota demo">Jogos e capas pertencem aos seus donos.</p></div>
   </div>
-
-  <section id="serve" class="cinza">
-    <h2>Meu cartucho serve?</h2>
-    <p class="chega">O que decide é a <b>versão do sistema original</b>, que aparece na tela da TV. Dois cartuchos iguais por fora podem ser diferentes por dentro.</p>
-    <div class="confere">
-      <ol class="numeros">
-        <li><div>Ligue o console com o seu cartucho.</div></li>
-        <li><div>No menu original, aperte <b>I</b>. Aparece a tela de informações.</div></li>
-        <li><div>Compare com o quadro. <b>Tudo igual?</b> É a versão em que o PCE-PLUS foi testado.</div></li>
-        <li><div><b>Algo diferente?</b> Ninguém testou ainda. Você pode <a href="#teste">fazer o teste</a>.</div></li>
-      </ol>
-      <figure class="infos"><figcaption>Versão testada e aprovada</figcaption><dl><div><dt>OS Version</dt><dd>4</dd></div><div><dt>Firm. Version</dt><dd>1</dd></div><div><dt>Assembly Date</dt><dd>31.07.2012</dd></div></dl><p>Testada num console de verdade.</p></figure>
-    </div>
-    <h3 class="grupo">Estes funcionam</h3>
-    <div class="cartuchos">
-      <article class="cartucho sim"><div class="selo"><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10l5 5 9-11" fill="none" stroke="#fff" stroke-width="3.6"/></svg>Testado e funciona</div><div class="foto"><img src="img/cartucho-placa-preta.png" width="356" height="498" loading="lazy" alt="Cartucho de placa preta com etiqueta Turbo EverDrive em letras douradas"></div><div class="txt"><h3>Placa preta, “Turbo EverDrive”</h3><p>Com <b>OS Version 4</b> e <b>Firm. Version 1</b>.</p></div></article>
-      <article class="cartucho sim"><div class="selo"><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10l5 5 9-11" fill="none" stroke="#fff" stroke-width="3.6"/></svg>Usuários confirmam</div><div class="foto"><img src="img/cartucho-turbo-500.png" width="374" height="600" loading="lazy" alt="Cartucho de placa preta com etiqueta Turbo 500 in 1 e TURBO-ED escrito na placa"></div><div class="txt"><h3>Placa preta, “Turbo 500 in 1”</h3><p>Quem tem contou que funciona. Nós não testamos este modelo.</p></div></article>
-      <article class="cartucho sim"><div class="selo"><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10l5 5 9-11" fill="none" stroke="#fff" stroke-width="3.6"/></svg>Usuários confirmam</div><div class="foto"><img src="img/cartucho-turbo-v19.png" width="346" height="512" loading="lazy" alt="Cartucho de placa preta com capa transparente, TURBO em letras douradas e TURBO V1.9 escrito na placa"></div><div class="txt"><h3>Capa transparente, “TURBO” dourado</h3><p>Na placa está escrito <b>TURBO V1.8</b> ou <b>V1.9</b>. Nós não testamos este modelo.</p></div></article>
-    </div>
-    <h3 class="grupo">Antes de usar estes, leia</h3>
-    <div class="cartuchos outros">
-      <article class="cartucho"><div class="selo"><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 7a4 4 0 1 1 5.3 3.8C10.2 11.2 10 12 10 13M10 15.5v2.7" fill="none" stroke="#fff" stroke-width="2.8"/></svg>Ainda não testado</div><div class="foto"><img src="img/cartucho-gt.png" width="323" height="464" loading="lazy" alt="Cartucho de placa preta com etiqueta GT em letras laranja"></div><div class="txt"><h3>Placa preta, “GT”</h3><p>Dá para experimentar. Confira a versão na tela e <a href="#teste">siga o teste</a>.</p></div></article>
-      <article class="cartucho nao"><div class="selo"><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="#fff" stroke-width="3.4"/></svg>Não deve funcionar</div><div class="foto"><img src="img/cartucho-v2-verde.png" width="314" height="500" loading="lazy" alt="Cartucho de placa verde, com TURBO-ED v2.5 escrito na placa"></div><div class="txt"><h3>Placa verde, “TURBO-ED v2.5”</h3><p>O sistema dele é o <b>Turbo EverDrive V2</b>. Por dentro é outro cartucho. O PRO e o CORE também não devem funcionar.</p></div></article>
-    </div>
-    <div class="placa"><h3>O que está escrito na placa?</h3>
-      <dl><div class="bom"><dt><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.6"/></svg>TURBO-ED</dt><dd>em placa preta: bom sinal</dd></div><div class="bom"><dt><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.6"/></svg>TURBO V1.8 ou V1.9</dt><dd>bom sinal</dd></div><div><dt><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="3.4"/></svg>TURBO-ED v2.5</dt><dd>em placa verde: não deve funcionar</dd></div></dl>
-      <p>A placa e a foto só ajudam a reconhecer. <b>O que vale é a versão que aparece na tela.</b></p></div>
-
-    <div class="teste" id="teste">
-      <h3>Minha versão é outra. Como faço o teste?</h3>
-      <p>Você põe só um arquivo no cartão e vê se ele abre. Se não abrir, é só apagar.</p>
-      <div class="dois">
-        <ol class="numeros">
-          <li><div>Copie o microSD inteiro para o computador.</div></li>
-          <li><div>Ponha só o arquivo <code>!MENU PCEPLUS.PCE</code> no cartão, fora das pastas.<br><a class="liso" href="versoes/PCEPLUS-v1.01.pce" download="!MENU PCEPLUS.PCE">Baixar só o menu para o teste</a></div></li>
-          <li><div>Ligue o console. No menu original, escolha <b>!MENU PCEPLUS</b> e aperte <b>RUN</b>.</div></li>
-          <li><div>Veja se a lista de jogos aparece. Se aparecer, abra um jogo.</div></li>
-        </ol>
-        <div class="saidas">
-          <div class="saida"><h3>A lista e o jogo abriram</h3><p>Funciona no seu. <a href="ajuda/index.html#conte-para-nos">Conte para nós</a> qual é a versão, para ajudar outras pessoas.</p></div>
-          <div class="saida ruim"><h3>Tela preta ou um aviso</h3><p>Desligue, apague o arquivo do cartão e siga usando o menu original.</p></div>
-          <p>Antes de abrir o primeiro jogo, o PCE-PLUS confere o cartucho. Se não for o que ele espera, mostra “Cartucho fora do esperado.” e “Nada foi gravado.” e para ali.</p>
-          <p class="nota">Em outras versões, o teste é por sua conta: a conferência ajuda, mas não garante. Se a tela mostrar “Turbo EverDrive V2”, é outro cartucho e o teste não vale a pena.</p>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <section id="funcoes" class="preta">
     <div class="destaque">
@@ -123,9 +77,54 @@
     <p class="nota">Jogos, capas e fotos pertencem aos seus donos e aparecem só para mostrar o menu.</p>
   </section>
 
-  <section id="instalar" class="cinza">
+  <section id="serve" class="cinza">
+    <h2>Meu cartucho serve?</h2>
+    <p class="chega">O que decide é a <b>versão do sistema original</b>, que aparece na tela da TV. Dois cartuchos iguais por fora podem ser diferentes por dentro.</p>
+    <div class="confere">
+      <ol class="numeros">
+        <li><div>Ligue o console com o seu cartucho.</div></li>
+        <li><div>No menu original, aperte <b>I</b>. Aparece a tela de informações.</div></li>
+        <li><div>Compare com o quadro. <b>Tudo igual?</b> É a versão em que o PCE-PLUS foi testado.</div></li>
+        <li><div><b>Algo diferente?</b> Ninguém testou ainda. Você pode <a href="#teste">fazer o teste</a>.</div></li>
+      </ol>
+      <figure class="infos"><figcaption>Versão testada e aprovada</figcaption><dl><div><dt>OS Version</dt><dd>4</dd></div><div><dt>Firm. Version</dt><dd>1</dd></div><div><dt>Assembly Date</dt><dd>31.07.2012</dd></div></dl><p>Testada num console de verdade.</p></figure>
+    </div>
+    <h3 class="grupo">Estes funcionam</h3>
+    <div class="cartuchos">
+      <article class="cartucho sim"><div class="selo"><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10l5 5 9-11" fill="none" stroke="#fff" stroke-width="3.6"/></svg>Testado e funciona</div><div class="foto"><img src="img/cartucho-placa-preta.png" width="356" height="498" loading="lazy" alt="Cartucho de placa preta com etiqueta Turbo EverDrive em letras douradas"></div><div class="txt"><h3>Placa preta, “Turbo EverDrive”</h3><p>Com <b>OS Version 4</b> e <b>Firm. Version 1</b>.</p></div></article>
+      <article class="cartucho sim"><div class="selo"><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10l5 5 9-11" fill="none" stroke="#fff" stroke-width="3.6"/></svg>Usuários confirmam</div><div class="foto"><img src="img/cartucho-turbo-500.png" width="374" height="600" loading="lazy" alt="Cartucho de placa preta com etiqueta Turbo 500 in 1 e TURBO-ED escrito na placa"></div><div class="txt"><h3>Placa preta, “Turbo 500 in 1”</h3><p>Quem tem contou que funciona. Nós não testamos este modelo.</p></div></article>
+      <article class="cartucho sim"><div class="selo"><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10l5 5 9-11" fill="none" stroke="#fff" stroke-width="3.6"/></svg>Usuários confirmam</div><div class="foto"><img src="img/cartucho-turbo-v19.png" width="346" height="512" loading="lazy" alt="Cartucho de placa preta com capa transparente, TURBO em letras douradas e TURBO V1.9 escrito na placa"></div><div class="txt"><h3>Capa transparente, “TURBO” dourado</h3><p>Na placa está escrito <b>TURBO V1.8</b> ou <b>V1.9</b>. Nós não testamos este modelo.</p></div></article>
+    </div>
+    <h3 class="grupo">Antes de usar estes, leia</h3>
+    <div class="cartuchos outros">
+      <article class="cartucho"><div class="selo"><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 7a4 4 0 1 1 5.3 3.8C10.2 11.2 10 12 10 13M10 15.5v2.7" fill="none" stroke="#fff" stroke-width="2.8"/></svg>Ainda não testado</div><div class="foto"><img src="img/cartucho-gt.png" width="323" height="464" loading="lazy" alt="Cartucho de placa preta com etiqueta GT em letras laranja"></div><div class="txt"><h3>Placa preta, “GT”</h3><p>Dá para experimentar. Confira a versão na tela e <a href="#teste">siga o teste</a>.</p></div></article>
+      <article class="cartucho nao"><div class="selo"><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="#fff" stroke-width="3.4"/></svg>Não deve funcionar</div><div class="foto"><img src="img/cartucho-v2-verde.png" width="314" height="500" loading="lazy" alt="Cartucho de placa verde, com TURBO-ED v2.5 escrito na placa"></div><div class="txt"><h3>Placa verde, “TURBO-ED v2.5”</h3><p>O sistema dele é o <b>Turbo EverDrive V2</b>. Por dentro é outro cartucho. O PRO e o CORE também não devem funcionar.</p></div></article>
+    </div>
+    <p class="vale">A foto e a placa só ajudam a reconhecer. O que vale é a versão que aparece na tela.</p>
+    <details class="placa"><summary>O que está escrito na placa?</summary>
+      <dl><div class="bom"><dt><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.6"/></svg>TURBO-ED</dt><dd>em placa preta: bom sinal</dd></div><div class="bom"><dt><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10l5 5 9-11" fill="none" stroke="currentColor" stroke-width="3.6"/></svg>TURBO V1.8 ou V1.9</dt><dd>bom sinal</dd></div><div><dt><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="3.4"/></svg>TURBO-ED v2.5</dt><dd>em placa verde: não deve funcionar</dd></div></dl></details>
+    <details class="teste" id="teste"><summary>Minha versão é outra. Posso testar?</summary>
+      <p>Sim. Você põe só um arquivo no cartão e vê se ele abre. Se não abrir, é só apagar.</p>
+      <div class="dois">
+        <ol class="numeros">
+          <li><div>Copie o microSD inteiro para o computador.</div></li>
+          <li><div>Ponha só o arquivo <code>!MENU PCEPLUS.PCE</code> no cartão, fora das pastas.<br><a class="liso" href="versoes/PCEPLUS-v1.01.pce" download="!MENU PCEPLUS.PCE">Baixar só o menu para o teste</a></div></li>
+          <li><div>Ligue o console. No menu original, escolha <b>!MENU PCEPLUS</b> e aperte <b>RUN</b>.</div></li>
+          <li><div>Veja se a lista de jogos aparece. Se aparecer, abra um jogo.</div></li>
+        </ol>
+        <div class="saidas">
+          <div class="saida"><h3>A lista e o jogo abriram</h3><p>Funciona no seu. <a href="ajuda/index.html#reportar-cartucho">Conte para nós</a> qual é a versão, para ajudar outras pessoas.</p></div>
+          <div class="saida ruim"><h3>Tela preta ou um aviso</h3><p>Desligue, apague o arquivo do cartão e siga usando o menu original.</p></div>
+          <p>Antes de abrir o primeiro jogo, o PCE-PLUS confere o cartucho. Se não for o que ele espera, mostra “Cartucho fora do esperado.” e “Nada foi gravado.” e para ali.</p>
+          <p class="nota">Em outras versões, o teste é por sua conta: a conferência ajuda, mas não garante. Se a tela mostrar “Turbo EverDrive V2”, é outro cartucho e o teste não vale a pena.</p>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <section id="instalar">
     <h2>Como instalar, passo a passo</h2>
-    <p class="chega">Escolha um passo para ver a tela e o que fazer se aparecer alguma mensagem.</p>
+    <p class="chega">Estes passos põem o PCE-PLUS no microSD. Escolha um passo para ver a tela e o que fazer se aparecer alguma mensagem.</p>
     <div class="varias guia">
       <div class="escolha" role="tablist" aria-label="Passos da instalação" aria-orientation="vertical">
         <button type="button" role="tab" id="in1" aria-controls="ip1" aria-selected="true"><i>1</i><span><b class="t">Copie o cartão para o computador</b>Encaixe o microSD e copie tudo o que há nele para uma pasta.</span></button>
@@ -134,7 +133,7 @@
         <button type="button" role="tab" id="in4" aria-controls="ip4" aria-selected="false" tabindex="-1"><i>4</i><span><b class="t">Copie o menu</b>Marque que já copiou o cartão e clique em <b>Copiar o menu para o cartão</b>.</span></button>
         <button type="button" role="tab" id="in5" aria-controls="ip5" aria-selected="false" tabindex="-1"><i>5</i><span><b class="t">Prepare os jogos</b>Clique em <b>Preparar os jogos</b> e espere. Depois, clique em <b>Gravar no cartão</b>.</span></button>
         <button type="button" role="tab" id="in6" aria-controls="ip6" aria-selected="false" tabindex="-1"><i>6</i><span><b class="t">Escolha o tema</b>Escolha as cores e os sons e clique em <b>Gravar tema e sons</b>.</span></button>
-        <button type="button" role="tab" id="in7" aria-controls="ip7" aria-selected="false" tabindex="-1"><i>7</i><span><b class="t">Ejete e ligue o console</b>Ejete o cartão no computador antes de tirar. Depois, ponha no cartucho.</span></button>
+        <button type="button" role="tab" id="in7" aria-controls="ip7" aria-selected="false" tabindex="-1"><i>7</i><span><b class="t"><span class="sem-instalador">Ejete e ligue o console</span><span class="so-instalador" hidden>Copie o instalador e ejete</span></b><span class="sem-instalador">Ejete o cartão no computador antes de tirar. Depois, ponha no cartucho.</span><span class="so-instalador" hidden>Na tela <b>Pronto</b>, marque a opção e clique em <b>Copiar o instalador</b>. Se não quiser instalar, pule. Depois, ejete o cartão e ponha no cartucho.</span></span></button>
       </div>
       <div class="painel">
         <div class="ip" id="ip1" role="tabpanel" aria-labelledby="in1"><p class="qual-passo">Passo 1 de 7: Copie o cartão para o computador</p><p class="faz">Encaixe o microSD e copie tudo o que há nele para uma pasta.</p><div class="visor"><div class="janela"><p class="barra-j">Seu computador</p><div class="pastas"><div><svg viewBox="0 0 64 72" width="76" height="86" aria-hidden="true"><path d="M8 4h34l14 14v50H8z" fill="#000"/><path d="M16 10v12M24 10v12M32 10v12" stroke="#fff" stroke-width="4"/><path d="M16 40h32v20H16z" fill="#ec222d"/></svg><b>microSD</b></div><svg viewBox="0 0 60 30" width="84" height="42" aria-hidden="true"><path d="M2 15h48M38 4l13 11-13 11" fill="none" stroke="#ec222d" stroke-width="6"/></svg><div><svg viewBox="0 0 72 60" width="92" height="77" aria-hidden="true"><path d="M4 8h24l7 8h33v40H4z" fill="#000"/><path d="M4 24h64" stroke="#fff" stroke-width="3"/></svg><b>Cópia do cartão</b></div></div></div></div><h3>Mensagens e dúvidas</h3><dl><div><dt>Por que copiar?</dt><dd>Se algo der errado, é só copiar tudo de volta.</dd></div><div><dt>O computador quer formatar o cartão</dt><dd>Não formate: isso apaga tudo. Tire o cartão, encaixe de novo e tente outro leitor.</dd></div></dl></div>
@@ -143,31 +142,68 @@
         <div class="ip" id="ip4" role="tabpanel" aria-labelledby="in4" hidden><p class="qual-passo">Passo 4 de 7: Copie o menu</p><p class="faz">Marque que já copiou o cartão e clique em <b>Copiar o menu para o cartão</b>.</p><div class="visor"><img src="img/instalar/menu.png" width="1064" height="868" loading="lazy" alt="Tela do passo 1, com o botão Copiar o menu para o cartão destacado"></div><h3>Mensagens e dúvidas</h3><dl><div><dt>O botão está apagado</dt><dd>Falta marcar que você já copiou o cartão para o computador.</dd></div><div><dt>“Há uma versão nova do menu”</dt><dd>O cartão já tem o PCE-PLUS. Clique em <b>Atualizar</b>: favoritos e save states continuam lá.</dd></div><div><dt>Não sei se o meu cartucho serve</dt><dd>Veja a <a href="#serve">lista dos já testados</a>. O PCE-PLUS não troca o menu do cartucho.</dd></div><div><dt>“Este cartão parece ser de um Turbo EverDrive V2”</dt><dd>Pare e confira <a href="#serve">se o seu cartucho serve</a>.</dd></div><div><dt>“O cartão não aceita gravação agora”</dt><dd>Veja a trava do adaptador e feche outros programas que usem o cartão.</dd></div></dl></div>
         <div class="ip" id="ip5" role="tabpanel" aria-labelledby="in5" hidden><p class="qual-passo">Passo 5 de 7: Prepare os jogos</p><p class="faz">Clique em <b>Preparar os jogos</b> e espere. Depois, clique em <b>Gravar no cartão</b>.</p><div class="visor"><img src="img/instalar/capas.png" width="1064" height="868" loading="lazy" alt="Tela do passo 2, com o botão Gravar no cartão destacado"></div><h3>Mensagens e dúvidas</h3><dl><div><dt>Está demorando</dt><dd>É normal com muitos jogos. Deixe a página aberta. Se parar, o que já veio fica guardado.</dd></div><div><dt>“A internet falhou”</dt><dd>Clique em <b>Continuar a busca</b> ou grave assim mesmo e volte outro dia.</dd></div><div><dt>“O cartão está cheio”</dt><dd>Libere uns 200 MB e tente de novo. O que já estava nele continua lá.</dd></div><div><dt>“O cartão não respondeu”</dt><dd>Veja se ele continua encaixado e abra-o de novo no site.</dd></div></dl></div>
         <div class="ip" id="ip6" role="tabpanel" aria-labelledby="in6" hidden><p class="qual-passo">Passo 6 de 7: Escolha o tema</p><p class="faz">Escolha as cores e os sons e clique em <b>Gravar tema e sons</b>.</p><div class="visor"><img src="img/instalar/tema.png" width="1064" height="868" loading="lazy" alt="Tela do passo 3, com os três temas e o botão Gravar tema e sons destacado"></div><h3>Mensagens e dúvidas</h3><dl><div><dt>Posso mudar depois?</dt><dd>Sim, aqui ou no console: aperte <b>SELECT</b> na lista de jogos.</dd></div></dl></div>
-        <div class="ip" id="ip7" role="tabpanel" aria-labelledby="in7" hidden><p class="qual-passo">Passo 7 de 7: Ejete e ligue o console</p><p class="faz">Ejete o cartão no computador antes de tirar. Depois, ponha no cartucho.</p><div class="visor"><img src="img/instalar/pronto.png" width="1064" height="868" loading="lazy" alt="Tela final, com o resumo e o que fazer agora"></div><h3>Mensagens e dúvidas</h3><dl><div><dt>“Falta baixar e copiar”</dt><dd>Seu navegador não grava direto. Clique em <b>Baixar os arquivos</b> e siga a explicação da tela.</dd></div><div><dt>“Pronto, o cartão está atualizado”</dt><dd>Terminou. Veja abaixo <a href="#no-console">como abrir no console</a>.</dd></div><div><dt>Tela preta no console</dt><dd>Desligue e ligue. Se repetir, veja a <a href="ajuda/index.html#tela-preta">ajuda</a>.</dd></div></dl></div>
+        <div class="ip" id="ip7" role="tabpanel" aria-labelledby="in7" hidden><p class="qual-passo">Passo 7 de 7: <span class="sem-instalador">Ejete e ligue o console</span><span class="so-instalador" hidden>Copie o instalador e ejete</span></p><p class="faz"><span class="sem-instalador">Ejete o cartão no computador antes de tirar. Depois, ponha no cartucho.</span><span class="so-instalador" hidden>Na tela <b>Pronto</b>, marque a opção e clique em <b>Copiar o instalador</b>. Se não quiser instalar, pule. Depois, ejete o cartão e ponha no cartucho.</span></p><div class="visor"><img src="img/instalar/pronto.png" width="1064" height="868" loading="lazy" alt="Tela final, com o resumo e a caixa que copia o instalador"></div><h3>Mensagens e dúvidas</h3><dl><div class="so-instalador" hidden><dt>Para ele abrir sozinho ao ligar</dt><dd>A caixa do instalador fica logo abaixo do resumo. Veja o risco e como funciona em <a href="#abrir-ao-ligar">Abrir ao ligar</a>. Se preferir, use sem instalar.</dd></div><div><dt>“Falta baixar e copiar”</dt><dd>Seu navegador não grava direto. Clique em <b>Baixar os arquivos</b> e siga a explicação da tela.</dd></div><div><dt>“Pronto, o cartão está atualizado”</dt><dd><span class="sem-instalador">Terminou. Veja abaixo <a href="#no-console">como abrir no console</a>.</span><span class="so-instalador" hidden>O cartão está pronto. Se copiou o instalador, siga os <a href="#ligar-passos">passos no console</a>. Se não, veja <a href="#no-console">como abrir pelo microSD</a>.</span></dd></div><div><dt>Tela preta no console</dt><dd>Desligue e ligue. Se repetir, veja a <a href="ajuda/index.html#tela-preta">ajuda</a>.</dd></div></dl></div>
         <div class="acoes"><button type="button" class="leve" id="ip-volta" disabled>Passo anterior</button><button type="button" class="leve" id="ip-segue">Próximo passo</button></div>
       </div>
     </div>
-    <p class="aviso lembra"><b>O menu original sempre aparece primeiro.</b> É um limite do cartucho: o menu dele fica numa memória interna, que o PCE-PLUS não altera. Toda vez que ligar o console, abra o <b>!MENU PCEPLUS</b> por ele.</p>
-  </section>
-
-  <section id="no-console">
-    <h2>E no console, como eu uso?</h2>
-    <p class="chega">O PCE-PLUS fica no microSD e abre como se fosse um jogo.</p>
-    <div class="uso">
-      <ol class="numeros"><li><div><b>Ligue o console.</b> Aparece o menu original do cartucho, como sempre.</div></li><li><div><b>Escolha !MENU PCEPLUS</b>, logo depois das pastas, e aperte <b>RUN</b>.</div></li><li><div><b>Pronto.</b> Daí em diante, você escolhe e abre os jogos pelo PCE-PLUS.</div></li></ol>
-      <div class="infos limite"><h3>É preciso fazer isso toda vez que ligar</h3><p>É um limite do cartucho. O menu original fica numa memória interna e sempre abre primeiro. O PCE-PLUS não mexe nela, para não pôr o cartucho em risco.</p><p>Para trocar de jogo sem desligar, aperte <b>SELECT + lado</b> e escolha <b>Sair para o menu</b>, nos jogos com save state. Nos outros, reinicie o console e abra o PCE-PLUS de novo.</p></div>
+    <div id="no-console">
+      <h3 class="grupo"><span class="sem-instalador">Agora, no console</span><span class="so-instalador" hidden>Se você não instalar no cartucho</span></h3>
+      <div class="uso">
+        <ol class="numeros"><li><div><b>Ligue o console.</b> Aparece o menu original do cartucho.</div></li><li><div><b>Escolha !MENU PCEPLUS</b>, logo depois das pastas, e aperte <b>RUN</b>.</div></li><li><div><b>Pronto.</b> Escolha e abra os jogos pelo PCE-PLUS.</div></li></ol>
+        <div class="infos limite"><h3><span class="sem-instalador">É assim toda vez que você liga</span><span class="so-instalador" hidden>Sem instalar, é assim toda vez</span></h3><p>O menu original aparece primeiro.<span class="so-instalador" hidden> Para ele abrir sozinho, veja <a href="#abrir-ao-ligar">Abrir ao ligar</a>.</span></p><p>Para trocar de jogo sem desligar, aperte <b>SELECT + lado</b> e escolha <b>Sair para o menu</b>, nos jogos com save state. Nos outros, reinicie o console.</p></div>
+      </div>
     </div>
   </section>
 
-  <section id="versoes" class="cinza">
-    <h2>Versões do menu</h2>
-    <dl class="versoes"><dt>v1.01</dt><dd>A ficha avisa quando o jogo não tem save state nem menu dentro do jogo.</dd><dt>v1.00</dt><dd>Primeira versão pública, com tudo o que as anteriores trouxeram.</dd><dt>v0.23</dt><dd>Cor nova: um vermelho mais fiel nos temas PCE Plus e Noite.</dd><dt>v0.22</dt><dd>Tela “Como usar”, com seis páginas de ajuda.</dd><dt>v0.21</dt><dd>Sons no menu e correção do jogo Tower of Druaga.</dd><dt>v0.20</dt><dd>Escolha entre português e inglês.</dd></dl>
+  <section id="abrir-ao-ligar" class="cinza so-instalador" hidden>
+    <h2>Último passo: abrir ao ligar</h2>
+    <p class="chega">Instale o PCE-PLUS no cartucho, e ele abre assim que você liga o console. O site copia o instalador para o microSD, e você instala pelo console. <b>Esta parte é nova e só foi testada em dois cartuchos.</b></p>
+    <div class="uso">
+      <div class="infos limite"><h3>O risco</h3><p>Isto grava na memória interna do cartucho. Testamos em dois cartuchos, os dois com OS Version 4, Firm. Version 1 e 31.07.2012. O menu original não é apagado, mas não há garantia: você decide.</p></div>
+      <div class="infos limite"><h3>Dá para desligar depois</h3><p>Para abrir o menu original uma vez, ligue o console segurando o botão <b>II</b>. Para ele deixar de abrir sozinho, abra o <b>!INSTALAR</b> e segure o botão <b>II</b> por 3 segundos: “Abrir ao ligar” muda para <b>NAO</b>.</p><p>Favoritos e save states ficam no microSD e não mudam.</p></div>
+    </div>
+    <p class="aviso lembra"><b>Prefere não instalar?</b> Não precisa. O PCE-PLUS funciona só pelo microSD: ao ligar, aparece o menu original, e você abre o <b>!MENU PCEPLUS</b> por ele.</p>
+    <p class="ja-uso"><b>De onde vem o instalador?</b> Clique em <b>Abrir o microSD</b>, no alto da página, e siga os passos. Ele é copiado no fim, na tela <b>Pronto</b>, mesmo se você já usa o PCE-PLUS.</p>
+    <p><b>Já instalou no cartucho e saiu uma versão nova?</b> Veja <a href="#atualizar">como atualizar</a>.</p>
+    <h3 class="grupo" id="ligar-passos">Depois, no console</h3>
+    <p class="volta-pronto" hidden><a href="#cartao-pronto">Voltar à tela Pronto</a></p>
+    <p class="aviso lembra"><b>Não desligue o console</b> enquanto aparecer “Gravando” ou “Conferindo”.</p>
+    <ol class="numeros passos-tv">
+        <li><div><b>Teste a saída de segurança.</b> Com o console desligado, segure os botões <b>I</b> e <b>II</b> do controle ao mesmo tempo. Sem soltar, ligue o console. Tem de abrir um menu com faixas verdes: é por ele que você volta se algo der errado. <b>Não abriu? Pare aqui e não instale.</b> Continue usando pelo microSD: <a href="#no-console">veja como abrir sem instalar</a>.</div></li>
+        <li><div class="com-tela"><p>Desligue o console e ligue de novo, sem apertar nada. No menu original, escolha <b>!INSTALAR</b> com o direcional e aperte o botão <b>RUN</b>. Espere o instalador conferir o cartucho. Só continue se aparecer <b>CERTO</b> nas três primeiras linhas.</p><img src="img/ligar/antes.png" width="768" height="720" loading="lazy" alt="Tela do instalador com as três primeiras linhas em CERTO"></div></li>
+        <li><div class="com-tela"><p>Segure o botão <b>I</b> do controle por 3 segundos, até a gravação começar. Espere sem desligar o console. Quando aparecer <b>PRONTO</b>, o PCE-PLUS já está no cartucho, mas <b>ainda não acabou</b>: a linha “Abrir ao ligar” continua em <b>NAO</b>. Siga para o passo 4.</p><img src="img/ligar/instalado.png" width="768" height="720" loading="lazy" alt="Tela do instalador com PRONTO, mas Abrir ao ligar ainda em NAO"></div></li>
+        <li><div class="com-tela"><p>Solte o botão <b>I</b>. Depois, segure o botão <b>I</b> de novo por 3 segundos e espere. A linha “Abrir ao ligar” muda para <b>SIM</b>. Agora, sim, está instalado.</p><img src="img/ligar/ligado.png" width="768" height="720" loading="lazy" alt="Tela do instalador com PRONTO e Abrir ao ligar em SIM"></div></li>
+        <li><div>Desligue o console e ligue de novo, sem apertar nenhum botão. O PCE-PLUS abre sozinho.</div></li>
+    </ol>
+    <p><b>Faltou luz ou desligou no meio?</b> Ligue segurando o botão <b>II</b>. No menu original, abra o <b>!INSTALAR</b> e comece de novo.</p>
+    <p><b>Apareceu outra mensagem?</b> Tire uma foto da tela e veja: <a href="ajuda/index.html#ligar-diferente">Este cartucho e diferente</a>, <a href="ajuda/index.html#ligar-parou">PAROU: erro</a>, <a href="ajuda/index.html#ligar-tela-preta">tela preta ao ligar</a> ou <a href="ajuda/index.html#ligar-tela-vermelha">tela toda vermelha</a>.</p>
   </section>
 
-  <section class="duvidas" id="ajuda">
+  <section id="atualizar" class="so-instalador" hidden>
+    <h2>Já instalou? Como atualizar</h2>
+    <p class="volta-pronto" hidden><a href="#cartao-pronto">Voltar à tela Pronto</a></p>
+    <p class="chega">O PCE-PLUS que abre ao ligar fica no cartucho, e não muda quando você atualiza o cartão. Quando sair uma versão nova, atualize os dois.</p>
+    <p class="aviso lembra"><b>Só copiou o instalador e nunca instalou?</b> Siga os <a href="#ligar-passos">passos da primeira vez</a>. Eles começam pelo teste de segurança.</p>
+    <div class="partes"><div><h3>1. No computador</h3><p>Abra o microSD aqui no site e clique em <b>Atualizar o menu e o instalador</b>. Siga até a tela <b>Pronto</b> e ejete o cartão.</p><button type="button" class="botao" data-abrir>Abrir o microSD</button></div>
+    <div><h3>2. No console</h3><ol class="numeros">
+        <li><div>Ligue o console. O PCE-PLUS abre. Na lista, escolha <b>!INSTALAR</b> e aperte o botão <b>I</b> para abrir a ficha. Em <b>Jogar</b>, aperte o botão <b>I</b> de novo.</div></li>
+        <li><div>Segure o botão <b>I</b> do controle por 3 segundos, até a gravação começar. Espere aparecer <b>PRONTO</b>, sem desligar o console. Confira se a linha “Abrir ao ligar” está em <b>SIM</b>.</div></li>
+        <li><div>Desligue o console e ligue de novo. Na lista, aperte <b>SELECT</b> para abrir o Menu e escolha <b>Sobre</b>. Confira se a versão é a nova.</div></li>
+    </ol></div></div>
+    <p><b>O PCE-PLUS não abriu ao ligar?</b> Abra o <b>!INSTALAR</b> pelo menu original e siga do segundo passo no console. Se “Abrir ao ligar” estiver em <b>NAO</b> no fim, solte e segure o botão <b>I</b> por mais 3 segundos.</p>
+    <p><b>Faltou luz ou desligou no meio?</b> Ligue segurando o botão <b>II</b>. No menu original, abra o <b>!INSTALAR</b> e comece de novo.</p>
+  </section>
+
+  <section class="duvidas cinza" id="ajuda">
     <h2>Dúvidas?</h2>
-    <ul><li><a href="ajuda/index.html#serve-no-meu">Serve no meu cartucho?</a></li><li><a href="ajuda/index.html#pode-estragar">Pode estragar o cartucho?</a></li><li><a href="ajuda/index.html#botoes">Quais são os botões?</a></li><li><a href="ajuda/index.html#menu-original">Como volto ao menu original?</a></li><li><a href="ajuda/index.html#sem-save-state">Por que um jogo não tem save state?</a></li><li><a href="ajuda/index.html#tela-preta">Apareceu uma tela preta. E agora?</a></li></ul>
+    <ul><li><a href="ajuda/index.html#como-atualizar">Saiu uma versão nova. Como atualizo?</a></li><li><a href="ajuda/index.html#pode-estragar">Pode estragar o cartucho?</a></li><li><a href="ajuda/index.html#botoes">Quais são os botões?</a></li><li><a href="ajuda/index.html#menu-original">Como volto ao menu original?</a></li><li><a href="ajuda/index.html#sem-save-state">Por que um jogo não tem save state?</a></li><li><a href="ajuda/index.html#tela-preta">Apareceu uma tela preta. E agora?</a></li></ul>
     <a class="leve" href="ajuda/index.html">Ver todas as perguntas</a>
+  </section>
+
+  <section id="versoes">
+    <h2>Versões do menu</h2>
+    <dl class="versoes"><dt>v1.01</dt><dd>A ficha avisa quando o jogo não tem save state nem menu dentro do jogo.</dd><dt>v1.00</dt><dd>Primeira versão pública, com tudo o que as anteriores trouxeram.</dd></dl>
+    <details class="dobra"><summary>Versões anteriores</summary><dl class="versoes"><dt>v0.23</dt><dd>Cor nova: um vermelho mais fiel nos temas PCE Plus e Noite.</dd><dt>v0.22</dt><dd>Tela “Como usar”, com seis páginas de ajuda.</dd><dt>v0.21</dt><dd>Sons no menu e correção do jogo Tower of Druaga.</dd><dt>v0.20</dt><dd>Escolha entre português e inglês.</dd></dl></details>
   </section>
 </div>
 
@@ -177,15 +213,15 @@
   <p id="recado" role="status" hidden></p>
 
   <div class="passo" hidden><div class="duas"><div class="texto">
-    <div id="menu-tem"><h1 tabindex="-1" id="menu-titulo"></h1><p class="chega" id="menu-texto"></p></div>
-    <div id="menu-novo"><h1 tabindex="-1">Copiar o menu para o cartão</h1><p class="chega">O PCE-PLUS vai para o microSD como se fosse um jogo. Nada é instalado no cartucho.</p>
+    <div id="menu-tem"><h1 tabindex="-1" id="menu-titulo"></h1><p class="chega" id="menu-texto"></p><p class="aviso so-instalador" id="aviso-inst" hidden><b>Este cartão tem o instalador.</b> O PCE-PLUS que abre ao ligar fica no cartucho e é atualizado à parte: o site copia o instalador novo, e no fim mostra o que fazer no console.</p></div>
+    <div id="menu-novo"><h1 tabindex="-1">Copiar o menu para o cartão</h1><p class="chega">O PCE-PLUS vai para o microSD como se fosse um jogo. Este passo não grava nada no cartucho.</p>
       <div>
       <p class="aviso" id="aviso-v2" hidden>Este cartão parece ser de um Turbo EverDrive <b>V2</b>. Por dentro é outro cartucho, e o PCE-PLUS não foi feito para ele.</p>
       <p class="cart-link">Não sabe se o seu cartucho serve? <a href="#serve" target="_blank">Veja os cartuchos já testados</a></p>
       <div class="quadro"><label class="marca"><input type="checkbox" id="copia"><span><b>Já copiei o microSD inteiro para o computador.</b> É o que garante voltar atrás.</span></label></div></div></div>
-    <div class="acoes"><button type="button" class="botao" id="gravar-menu"></button><button type="button" class="liso" id="passar-menu" data-vai="capas">Continuar sem mudar</button></div>
+    <div class="acoes"><button type="button" class="botao" id="gravar-menu"></button><button type="button" class="liso" id="passar-menu" data-vai="capas">Continuar sem mudar</button><button type="button" class="liso so-instalador" id="so-ligar" hidden>Só quero o Abrir ao ligar</button></div>
     <p class="nota" id="falta">Marque que já copiou o cartão para continuar.</p>
-    <details class="outras" id="outras"><summary>Outras versões do menu</summary><p>Você pode voltar a uma versão anterior. Seus favoritos e save states continuam no cartão.</p><div class="acoes" id="outras-lista"></div></details>
+    <details class="outras" id="outras"><summary>Outras versões do menu</summary><p>Você pode voltar a uma versão anterior. Seus favoritos e save states continuam no cartão.<span class="so-instalador" hidden> Isto troca só o menu do cartão, não o que está no cartucho.</span></p><div class="acoes" id="outras-lista"></div></details>
   </div><div class="tocador"><div class="tela"><img class="px" src="img/como1.png" width="256" height="240" alt="Tela Como usar, com os botões do menu"></div></div></div></div>
 
   <div class="passo" hidden>
@@ -210,23 +246,34 @@
     <h1 tabindex="-1" id="pronto-titulo">Pronto</h1><br>
     <div class="quadro"><b>Resumo</b><ul id="resumo"></ul></div>
     <p class="aviso" id="sem-gravar" hidden>Você trocou capas e ainda não gravou. <a href="#cartao-capas">Voltar às capas</a></p>
+    <div class="quadro so-instalador" id="oferta" hidden><svg class="liga" width="60" height="60" viewBox="0 0 60 60" aria-hidden="true"><path d="M19 15a20 20 0 1 0 22 0M30 6v23" fill="none" stroke="currentColor" stroke-width="7"/></svg><h2 id="oferta-titulo" tabindex="-1"></h2><p id="oferta-texto"></p>
+      <p id="nunca" hidden><b>Ainda não instalou no cartucho?</b> Não siga estes passos: comece pelos <a href="#ligar-passos">passos da primeira vez</a>.</p>
+      <ol class="numeros" id="oferta-atualiza" hidden><li id="atualiza-ejete"><div>Ejete o cartão no computador antes de tirar e ponha no cartucho.</div></li><li><div>Ligue o console e, na lista do PCE-PLUS, abra o <b>!INSTALAR</b>.</div></li><li><div>Segure o botão <b>I</b> do controle por 3 segundos e espere <b>PRONTO</b>, sem desligar.</div></li><li><div>Confira se “Abrir ao ligar” está em <b>SIM</b>. Desligue e ligue o console.</div></li></ol>
+      <div id="oferta-escolha"><p>Antes de gravar, o instalador confere o cartucho. Se for diferente, ele avisa e não grava nada.</p><label class="marca"><input type="checkbox" id="ligar-risco"><span><b>Entendi que isto grava na memória interna do cartucho</b> e que não há garantia.</span></label></div>
+      <div class="acoes"><button type="button" class="botao" id="gravar-ligar"></button><a id="oferta-link" href="#ligar-passos"></a><a id="oferta-link2" href="#atualizar" hidden>Já instalei uma versão antiga: atualizar</a></div>
+      <p class="nota" id="ligar-falta"></p>
+      <p id="ligar-nao"><b>Prefere não instalar?</b> Não precisa. O PCE-PLUS já funciona pelo microSD: siga abaixo.</p></div>
     <div id="com-zip" hidden><div class="acoes"><button type="button" class="botao" id="baixar-zip">Baixar os arquivos</button></div>
-    <ol class="numeros"><li><div>Abra o arquivo baixado. Dentro há uma ou duas pastas numeradas.</div></li><li><div>Copie o que está <b>dentro</b> de cada pasta para o lugar que o nome dela diz. Se o computador perguntar, substitua os arquivos.</div></li><li><div><b>Não troque a pasta PCEPLUS inteira</b> por outra: é nela que ficam seus favoritos e save states.</div></li><li><div>Ejete o cartão antes de tirar.</div></li></ol></div><div id="sem-zip">
-    <h2 class="menor">Agora</h2>
-    <ol class="numeros"><li><div>Ejete o cartão no computador antes de tirar.</div></li><li><div>Ponha o cartão no cartucho e ligue o console.</div></li><li><div>No menu original, escolha <b>!MENU PCEPLUS</b>, logo depois das pastas, e aperte <b>RUN</b>.</div></li></ol></div>
-    <p class="aviso" id="sempre"><b>O menu original sempre aparece primeiro.</b> É um limite do cartucho: o menu dele fica numa memória interna, que o PCE-PLUS não altera. Toda vez que ligar o console, abra o <b>!MENU PCEPLUS</b> por ele.</p><br>
+    <ol class="numeros"><li><div>Abra o arquivo baixado. Dentro há uma ou duas pastas numeradas.</div></li><li><div>Copie o que está <b>dentro</b> de cada pasta para o lugar que o nome dela diz. Se o computador perguntar, substitua os arquivos.</div></li><li><div><b>Não troque a pasta PCEPLUS inteira</b> por outra: é nela que ficam seus favoritos e save states.</div></li><li><div>Ejete o cartão antes de tirar.</div></li><li class="so-instalador com-inst" hidden><div>Ponha o cartão no cartucho. Antes de ligar o console, abra as <a href="#ligar-passos">instruções do instalador</a>.</div></li></ol></div><div id="sem-zip">
+    <h2 class="menor" id="agora">Agora</h2>
+    <ol class="numeros"><li><div>Ejete o cartão no computador antes de tirar.</div></li><li><div>Ponha o cartão no cartucho<span id="ligue"> e ligue o console</span>.</div></li><li id="sem-inst"><div>No menu original, escolha <b>!MENU PCEPLUS</b>, logo depois das pastas, e aperte <b>RUN</b>.</div></li><li class="so-instalador com-inst" hidden><div>Antes de ligar o console, abra as <a href="#ligar-passos">instruções do instalador</a>.</div></li></ol></div>
+    <p class="aviso so-instalador" id="ficou" hidden></p>
+    <p class="aviso" id="sempre"><b>Ao ligar, aparece o menu original.</b> É normal. Abra o <b>!MENU PCEPLUS</b> por ele toda vez que ligar o console.</p>
     <button type="button" class="botao" id="concluir">Concluir</button>
   </div><div class="tocador"><div class="tela"><img class="px" src="img/lista1.png" width="256" height="240" alt="Primeira tela do PCE-PLUS"></div></div></div></div>
+
 </div>
 </main>
 
-<footer><p>PCE-PLUS é um projeto de fã, gratuito, criado por ftbraian, sem garantia e sem ligação com os fabricantes do console ou dos cartuchos. Este site não distribui jogos. Jogos, capas e fotos pertencem aos seus donos. O projeto está no <a href="https://github.com/ftbraian/PCE-Plus">GitHub</a>. Capas e dados: libretro. Dados das fichas e trapaças: <a href="https://github.com/libretro/libretro-database">libretro-database</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br">CC BY-SA 4.0</a>.</p></footer>
+<footer><p class="links"><a href="ajuda/index.html">Ajuda</a><a href="ajuda/index.html#reportar">Reportar um problema</a><a href="https://github.com/ftbraian/PCE-Plus">GitHub</a></p><p>PCE-PLUS é um projeto de fã, gratuito, criado por ftbraian, sem garantia e sem ligação com os fabricantes do console ou dos cartuchos. Este site não distribui jogos. Jogos, capas e fotos pertencem aos seus donos. Capas e dados: libretro. Dados das fichas e trapaças: <a href="https://github.com/libretro/libretro-database">libretro-database</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br">CC BY-SA 4.0</a>.</p></footer>
 
 <dialog id="troca" aria-labelledby="troca-nome"><h2 id="troca-nome" class="menor"></h2>
   <p class="nota" id="troca-estado"></p>
   <div class="troca"><div><div class="arte" id="troca-agora"></div><p class="nota" id="troca-aviso" role="status"></p></div><div><label for="troca-busca"><b>Outras capas do acervo</b></label><input type="search" id="troca-busca"><div id="troca-lista"></div><p class="nota" id="troca-vazio"></p><button type="button" class="liso" id="troca-arquivo">Usar uma imagem do computador</button><input type="file" id="imagem" accept="image/*" hidden></div></div>
   <div class="acoes"><button type="button" class="botao" id="usar">Usar esta capa</button><button type="button" class="liso" id="cancelar">Cancelar</button></div></dialog>
 
+<script src="site/ligar.js"></script>
+<script src="site/topo.js"></script>
 <script src="img/demo/demo.js"></script>
 <script src="site/tocador.js"></script>
 <script src="site/capa.js"></script>
