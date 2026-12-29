@@ -96,7 +96,7 @@
     await qualMenu(); await qualInstalador(); tinha = inst; var d = await Cartao.le(c, PASTA + 'DADOS.DAT'), a = Nucleo.dadosBom(d) ? Nucleo.ajustes(d) : { tema: 0, sons: true };
     $$('input[name=tema]')[a.tema].checked = true; $('#sons').checked = a.sons;
     $('#copia').checked = false; if (window.comInstalador) $('#ligar-risco').checked = false;
-    $('#nome-cartao').textContent = c.nome; $('#total').textContent = jogosN(c.jogos.length); mostraMenu(); estado('antes'); limite = 60; grade();
+    $('#nome-cartao').textContent = c.nome; $('#total').textContent = jogosN(c.jogos.length); $('#de-novo').hidden = !c.arquivos.has('pceplus/estados.dat'); mostraMenu(); estado('antes'); limite = 60; grade();
     vai('menu'); rota();
   }
   $$('[data-abrir]').forEach(function (b) { b.onclick = function () { abrir(); }; });
@@ -170,7 +170,7 @@
       await Cartao.escreve(cartao, MENU, b); await qualMenu();
       feito.menu = antes ? 'Menu: ' + (antes.v ? 'da v' + antes.v : 'do anterior') + ' para a v' + v.v : 'Menu: PCE-PLUS v' + v.v + (cartao.direto ? ' copiado para o cartão' : ' preparado'); baixou = false; nova = true; if (cartao.direto) contaInstalacao();
       if (bi) await gravaInstalador(bi); return true;
-    }).then(function (ok) { if (ok) { recado(cartao.direto ? (feito.ligar ? 'Menu e instalador copiados e conferidos. Agora, as capas.' : antes && +(antes.v || '0').split('.')[0] >= 1 && cartao.arquivos.has('pceplus/capas.dat') ? 'Menu atualizado e conferido. Suas capas continuam no cartão. Se não pôs jogos novos, continue sem preparar.' : 'Menu copiado e conferido. Agora, as capas.') : 'Menu preparado. Você baixa tudo no fim. Agora, as capas.'); vai('capas'); } });
+    }).then(function (ok) { if (ok) { recado(cartao.direto ? ((feito.ligar ? 'Menu e instalador copiados e conferidos. ' : 'Menu copiado e conferido. ') + (antes && cartao.arquivos.has('pceplus/estados.dat') ? 'Agora, prepare os jogos.' : 'Agora, as capas.')) : 'Menu preparado. Você baixa tudo no fim. Agora, as capas.'); vai('capas'); } });
   }
   $('#gravar-menu').onclick = function () {
     if (menu && menu.v === versoes.versoes[0].v) return trabalha(this, 'Copiando...', async function () { await gravaInstalador(await buscaInstalador()); return true; }).then(function (ok) { if (ok) vaiOferta(); });
@@ -188,7 +188,7 @@
   async function leJogos() {
     var l = cartao.jogos, t0 = performance.now(), i = 0;
     for (; i < l.length && !parar; i++) {
-      var j = l[i]; if (!j.crc) { var f = await Cartao.arquivo(j.item), k = 'j1/' + j.cam + '|' + f.size + '|' + f.lastModified, m = await pega(k); if (!m) { m = Nucleo.mede(new Uint8Array(await f.arrayBuffer())); guarda(k, m); } j.crc = m.crc; j.tam = m.tam; j.soma = m.soma; }
+      var j = l[i]; if (!j.crc) { var f = await Cartao.arquivo(j.item), k = 'j2/' + j.cam + '|' + f.size + '|' + f.lastModified, m = await pega(k); if (!m) { m = Nucleo.mede(new Uint8Array(await f.arrayBuffer())); guarda(k, m); } j.crc = m.crc; j.tam = m.tam; j.soma = m.soma; j.video = m.video; }
       if (i % 5 === 0) anda('Lendo os jogos', i, l.length, t0);
     }
     lido = i === l.length;

@@ -473,11 +473,8 @@ nada:   rti
 ; guarda este programa no bloco 4, depois da rotina do save state: e o que volta quando a pessoa sai do jogo
 guamen: lda     <esp
         pha
-        lda     #64
-        ldx     <esp
-        beq     .n
-        lda     #112
-.n:     sta     <banco
+        jsr     lugest
+        sta     <banco
         stz     <banco+1
         stz     <esp
         jsr     mapbank
@@ -816,11 +813,8 @@ estgra: ldx     #3
         bpl     .z
         lda     ESTP+8
         sta     <left
-        lda     #64
-        ldx     <esp
-        beq     .n0
-        lda     #112
-.n0:    sta     <banco
+        jsr     lugest
+        sta     <banco
         stz     <banco+1
         stz     <esp
         stz     <ptr
@@ -895,6 +889,15 @@ estgra: ldx     #3
         bcs     .e1
         rts
 
+; A = banco da rotina: logo depois do fim do jogo (384 KB: 112; 768 KB: 96; os outros: 64)
+lugest: lda     <nbank
+        cmp     #96
+        beq     .x
+        lda     #64
+        ldx     <esp
+        beq     .x
+        lda     #112
+.x:     rts
 ; copia os seis bancos vistos a partir de <num, com o mapa <codigo, para <banco em diante, na area de jogos. C=1 se falhou
 ; O banco 0 so se le inteiro pelo $40: visto como banco 0, os registradores abertos escondem os 256 primeiros bytes
 copia:  lda     #COPB
@@ -5360,6 +5363,14 @@ estacha:ldx     #3
         jsr     esttro
         plp
         bne     .x0
+        lda     SECTOR+17               ; vaga $FFFF: jogo que so este menu em diante sabe guardar; a de verdade esta em 24
+        inc     a
+        bne     .v1
+        lda     SECTOR+24
+        sta     SECTOR+16
+        lda     SECTOR+25
+        sta     SECTOR+17
+.v1:
         CP4     SECTOR+20,ESTD
         lda     SECTOR+18
         sta     ESTZ

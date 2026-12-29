@@ -126,7 +126,7 @@ sob2_5  |Do mesmo criador|From the same creator
 sob2_6  |Menu do Mega X7, Mega Drive|Mega X7 menu, for Mega Drive
 sob2_7  |github.com/ftbraian/MegaX7Plus|github.com/ftbraian/MegaX7Plus
 sob2_8  |Capas e dados: libretro|Covers and data: libretro
-s_ver   |PCE-PLUS v1.01|PCE-PLUS v1.01
+s_ver   |PCE-PLUS v1.02|PCE-PLUS v1.02
 o_0     |Favoritos|Favorites
 o_1     |Jogos recentes|Recent games
 o_2     |Abrir o último|Open the last one

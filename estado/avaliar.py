@@ -1,7 +1,7 @@
 """Prova o save state em cada jogo conhecido de ate 512 KB. Uso: avaliar.py <sim-estado> <pceas> <pasta dos jogos> <no-intro.dat> <pasta de trabalho> <saida.json> [k/n]
 Para cada jogo: acha o espaco do desvio, deduz os registradores de video em partidas ao acaso, compara o jogo com e sem o desvio e faz idas e voltas (guarda, desliga, liga, joga outra coisa, volta)."""
 import sys, os, re, json, random, struct, subprocess, pathlib, zlib, time, concurrent.futures as cf
-sys.dont_write_bytecode = True; aqui = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(aqui)); import gerar as E
+sys.dont_write_bytecode = True; aqui = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(aqui)); import gerar as E, entrada as N
 REG = bytes([0xAD, 0, 0x10, 0x29, 0x40, 0xF0, 0x0C, 0xA9, 0x90, 0x53, 4, 0x4C, 0, 0x40, 0x20, 0x4E, 0x45, 0x43, 0x20]); LBA = 1000; K = (6, 40, 150, 400); SEG = 160
 def flash(d):
     f = bytearray(b'\xff' * (4 << 20)); d = bytearray(d); i = d[:8192 + 18].find(REG)
@@ -9,7 +9,7 @@ def flash(d):
     if len(d) == 384 << 10: f[0x180000:0x1c0000] = d[:0x40000]; f[0x200000:0x220000] = d[0x40000:]
     else: f[0x180000:0x180000 + len(d)] = d
     return f
-def banco(d): return 0x70 if len(d) == 384 << 10 else 0x40            # 384 KB: o fim do jogo ocupa os primeiros bancos do bloco 4
+def banco(d): return {384 << 10: 0x70, 768 << 10: 0x60}.get(len(d), 0x40)   # 384 KB: o fim do jogo ocupa os primeiros bancos do bloco 4; 768 KB: a primeira metade dele
 def desvio(b): return bytes((0x48, 0x43, 4, 0x48, 0xa9, b, 0x53, 4, 0x20, 0, 0x40, 0x68, 0x53, 4, 0x68))   # pha tma#2 pha lda#b tam#2 jsr$4000 pla tam#2 pla
 def curto(b, v=0): return bytes((0x48, 0x43, 4, 0x48, 0xa9, b, 0x53, 4, 0x4c, 3, 0x40))   # 11 bytes; a rotina monta a saida na pilha
 def pecas(d, lido, b):                                                # desvio curto: [(lugar, bytes)...]; a primeira e a entrada
@@ -41,12 +41,12 @@ def espaco(d, lido):
             i = j
         else: i += 1
     return max(A) if A else None
-def liga(d, off, R, mot, ident, pc=None, calma=0):                                       # flash com o jogo, o desvio e a rotina, como o menu grava
+def liga(d, off, R, mot, ident, pc=None, calma=0, ent=0):                                       # flash com o jogo, o desvio e a rotina, como o menu grava
     f = flash(d); b = banco(d); v = d[0x1ff8:0x1ffa]; g = desvio(b) + b'\x4c' + v; f[0x180000 + off:0x180000 + off + 18] = g; f[0x181ff8:0x181ffa] = struct.pack('<H', 0xe000 + off)
     if pc:
         f[0x180000 + off:0x180000 + off + 18] = d[off:off + 18]; f[0x181ff8:0x181ffa] = struct.pack('<H', 0xe000 + pc[0][0])
         for p, x in pc: f[0x180000 + p:0x180000 + p + len(x)] = x
-    m = bytearray(mot); calma and E.calma(m); m[0x3a:0x3c] = v; m[0x20] = 128; m[0x24] = 1; m[0x25:0x29] = struct.pack('>I', LBA); m[0x29:0x2d] = struct.pack('>I', LBA + 1); m[0x30:0x34] = ident; c = E.codigo(R); m[0xa00:0xa00 + len(c)] = c; E.tela(m, R)
+    m = bytearray(mot); calma and E.calma(m); m[0x3a:0x3c] = v; m[0x20] = 128; m[0x24] = 1; m[0x25:0x29] = struct.pack('>I', LBA); m[0x29:0x2d] = struct.pack('>I', LBA + 1); m[0x30:0x34] = ident; c = E.codigo(R); m[0xa00:0xa00 + len(c)] = c; E.tela(m, R); ent and N.poe(m, len(c), d, struct.unpack('<H', v)[0])
     m[0xc00:0xc0c] = b''.join(struct.pack('<I', LBA + 128 * k) for k in range(3)); o = 0x200000 + (b - 0x40) * 8192; f[o:o + len(m)] = m; return f
 def comeco(r):
     e = []; q = 240
@@ -77,19 +77,22 @@ def jogo(a):
         sp = sp0 if sp0 and sp0[1] >= 18 and not any(lido[sp0[0]:sp0[0] + 18]) else None
         if ja:
             sp = ja['espaco']
+            if 'entrada' in ja: r0['entrada'] = 1
             if 'pecas' in ja: r0['pecas'] = ja['pecas']; pc = [(p, bytes.fromhex(b)) for p, b in ja['pecas']]
         if not sp:
             x = espaco(d, lido)
             if not x:
                 pc = pecas(d, lido, banco(d))
-                if not pc: return {**r0, 'mal': 'sem espaco para o desvio'}
+                if not pc:                                                # nada livre: ocupa o comeco da rotina de video do jogo (entrada.py)
+                    if vet < 0xe000 or not N.leva(d, vet): return {**r0, 'mal': 'sem espaco para o desvio'}
+                    pc = [(vet & 0x1fff, curto(banco(d)))]; r0['entrada'] = 1
                 r0['pecas'] = [(p, b.hex()) for p, b in pc]; x = (0, pc[0][0])
             sp = [x[1], min(x[0], 512)]
         R, falta = (ja['regras'], ja['falta']) if ja else E.regras(am); tam = len(E.codigo(R)); r0.update(espaco=sp, vetor=vet, regras=R, falta=falta, codigo=tam)
-        if tam > 512: return {**r0, 'mal': 'regras grandes demais'}
+        if tam + (len(N.saida(d, vet)) if 'entrada' in r0 else 0) > 512: return {**r0, 'mal': 'regras grandes demais'}
         r = random.Random(50); ev = comeco(r) + acaso(r, 1200, 3000); Q = [900, 1500, 2100, 2700, 3000]; _, A = roda('s', ev, Q, 3001)
         for calma in (0, 1):
-            open(g + '.b', 'wb').write(liga(d, sp[0], R, mot, zlib.crc32(d).to_bytes(4, 'little'), pc, calma)); t, C = roda('c', ev, Q, 3001); dif = lambda u, v: round(sum(x != y for x, y in zip(u[::3], v[::3])) / (len(u) // 3), 4) if u and len(u) == len(v) else 1
+            open(g + '.b', 'wb').write(liga(d, sp[0], R, mot, zlib.crc32(d).to_bytes(4, 'little'), pc, calma, 'entrada' in r0)); t, C = roda('c', ev, Q, 3001); dif = lambda u, v: round(sum(x != y for x, y in zip(u[::3], v[::3])) / (len(u) // 3), 4) if u and len(u) == len(v) else 1
             r0['desvio'] = [dif(x, y) for x, y in zip(A, C)]; V = []
             for s in range(int(os.environ.get('VEZES', 8))):
                 r = random.Random(900 + s); q = r.randint(1300, 4200); q2 = r.choice([400, r.randint(700, 1200), r.randint(1300, 3000)]); f = open(g + '.i', 'wb'); f.seek(LBA * 512); f.write(E.SALVO[:352 * 512]); f.truncate(1 << 20); f.close()

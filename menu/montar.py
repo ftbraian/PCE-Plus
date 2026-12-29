@@ -11,7 +11,7 @@ with tempfile.TemporaryDirectory() as d:
         return m[1] + 'db      ' + ','.join(str(cod.get(c, ord(c))) for c in m[2]) + ',0'
     s = re.sub(r'(?m)^(\w*:?\s*)TXT\s+"([^"]*)"', txt, s)
     txtos = (aqui / 'textos.txt').read_text(encoding='utf-8')
-    if os.environ.get('CASA') == '2': assert txtos.count('v1.01') == 2; txtos = txtos.replace('v1.01', os.environ.get('VERSAO', 'v1.0i'))   # 'i' de interno: teste, nao e versao publicada
+    if os.environ.get('CASA') == '2': assert txtos.count('v1.02') == 2; txtos = txtos.replace('v1.02', os.environ.get('VERSAO', 'v1.0i'))   # 'i' de interno: teste, nao e versao publicada
     T = {}; txerr = 0                                              # textos.txt -> um banco por idioma, com cada texto no mesmo endereco
     for l in txtos.splitlines():
         if not l.strip() or l[0] == '#': continue

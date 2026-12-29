@@ -16,11 +16,12 @@ var Nucleo = (function () {
     for (var i = 0; i < t.length; i += 4) { var v = DE[t.charCodeAt(i)] << 18 | DE[t.charCodeAt(i + 1)] << 12 | DE[t.charCodeAt(i + 2)] << 6 | DE[t.charCodeAt(i + 3)]; if (k < n) o[k++] = v >> 16; if (k < n) o[k++] = v >> 8 & 255; if (k < n) o[k++] = v & 255; }
     return o;
   }
-  /* o que o site precisa saber de um jogo: CRC32 sem o cabecalho de copiadora, tamanho e somas dos 8 primeiros KB */
+  /* o que o site precisa saber de um jogo: CRC32 sem o cabecalho de copiadora, tamanho, somas dos 8 primeiros KB e o comeco da rotina de video */
   function mede(b) {
     b = b.subarray(b.length % 8192); var x = 0, y = 0, n = Math.min(8192, b.length);
     for (var i = 0; i < n; i++) { x = x + b[i] & 65535; y = y + x & 65535; }
-    return { crc: hex8(crc(b)), tam: b.length, soma: hex8((y << 16 | x) >>> 0) };
+    var v = n === 8192 ? (b[0x1ff8] | b[0x1ff9] << 8) & 0x1fff : 0;
+    return { crc: hex8(crc(b)), tam: b.length, soma: hex8((y << 16 | x) >>> 0), video: Array.from(b.subarray(v, Math.min(v + 24, n))) };
   }
   function codigo(nome) { return crc32(chave(nome)); }                          // nome do arquivo como o menu guarda (capa.js)
   function texto(s, o, t) { for (var i = 0; i < t.length; i++) s[o + i] = t.charCodeAt(i); }
@@ -38,18 +39,35 @@ var Nucleo = (function () {
 
   function quantos(jogos, itens) { var s = new Set(itens.map(function (x) { return x[0]; })); return jogos.filter(function (j) { return s.has(codigo(j.nome)); }).length; }
 
-  /* ESTADOS.DAT que ja esta no cartao: 'codigo|somas' -> vaga */
+  /* Jogo sem espaco livre para o desvio: ele ocupa o comeco da rotina de video, e as instrucoes que estavam ali rodam na saida da nossa rotina.
+     O pedaco de saida e feito aqui, com os bytes do arquivo da pessoa. Igual a estado/entrada.py, que explica e confere antes o que nao pode */
+  var TI = '- ix # - # z z z z - # - - a a a zr r iy iz # z zx zx z - ay - - a ax ax zr a ix - # z z z z - # - - a a a zr r iy iz - zx zx zx z - ay - - ax ax ax zr - ix - # r z z z - # - - a a a zr r iy iz # - zx zx z - ay - - - ax ax zr - ix - - z z z z - # - - a a a zr r iy iz b zx zx zx z - ay - - a ax ax zr r ix - x2 z z z z - # - - a a a zr r iy iz x3 zx zx zx z - ay - - a ax ax zr # ix # x2 z z z z - # - - a a a zr r iy iz x3 zx zx zx z - ay - - ax ax ax zr # ix - b z z z z - # - - a a a zr r iy iz b - zx zx z - ay - - - ax ax zr # ix - b z z z z - # - - a a a zr r iy iz b - zx zx z - ay - - - ax ax zr'.split(' ').slice(1), NI = { '-': 1, '#': 2, z: 2, zx: 2, ix: 2, iy: 2, iz: 2, r: 2, a: 3, ax: 3, ay: 3, zr: 3, b: 7, x2: 3, x3: 4 };
+  function entrada(r, tam, v, vet) {                                              // r: a rotina do jogo; tam: tamanho das regras; v: comeco da rotina de video; vet: endereco dela
+    var i = 0, c = [], R = [], k = 0, m = 0, j, b, n, w = function (x) { return [x & 255, x >> 8 & 255]; };
+    while (i < 11) {
+      b = v[i]; n = NI[TI[b]]; if (TI[b] === 'r' || TI[b] === 'zr') R.push([i + n - 1, vet + i + n + (v[i + n - 1] ^ 128) - 128]);
+      if (b === 0x48 || b === 0xda || b === 0x5a || b === 8) k++; if (b === 0x68 || b === 0xfa || b === 0x7a || b === 0x28) k--; m = Math.max(m, k);
+      for (j = 0; j < n; j++) c.push(v[i + j]); i += n;
+    }
+    c.push.apply(c, [0x4c].concat(w(vet + i))); R.forEach(function (x) { c[x[0]] = c.length - x[0] - 1; c.push.apply(c, [0x4c].concat(w(x[1]))); });
+    var t = [0xfa, 0x68, 0x53, 4, 0x68].concat(c), g = Math.max(0, m - 5), L = t.length, o = [0xda, 0xa9, 0x21, 0x48, 0x48], a = 0x21; for (j = 0; j < g; j++) o.push(0x48);
+    for (j = L - 1; j >= 0; j--) { if (t[j] !== a) o.push(0xa9, t[j]); o.push(0x48); a = t[j]; }
+    o = o.concat([0xba, 0x8a, 0x9d], w(0x2101 + g + L), [0x18, 0x69, g + L, 0xaa, 0x9a, 0x60]); if (0xa00 + tam + o.length > 0xc00) throw new Error('regras e saida nao cabem');
+    r.set(o, 0xa00 + tam); r.set(w(0x4a00 + tam), 7);
+  }
+
+  /* ESTADOS.DAT que ja esta no cartao: 'codigo|somas' -> vaga (jogo com mais de 512 KB: $FFFF, e a vaga de verdade mais adiante) */
   function leVagas(b) {
     var m = new Map(), i, j; if (!b || b.length < 1024 || b.length % 512) return m; for (i = 0; i < 15; i++) if (b[i] !== 'PCE-PLUS ESTADO'.charCodeAt(i)) return m;
     var d = new DataView(b.buffer, b.byteOffset, b.length), t = b[15] === 51 ? 5632 : 0, n = d.getUint16(18, true); if (!t || 512 + n * 8 > b.length) return m;
-    for (i = 0; i < n; i++) { var o = 512 + i * 8, k = d.getUint32(o, true), s = d.getUint16(o + 4, true) * 512; for (j = 0; j < b[o + 6]; j++, s += t) if (s + 32 <= b.length && d.getUint32(s, true) === k) m.set(k + '|' + hex8(d.getUint32(s + 12, true)), d.getUint16(s + 16, true)); }
+    for (i = 0; i < n; i++) { var o = 512 + i * 8, k = d.getUint32(o, true), s = d.getUint16(o + 4, true) * 512; for (j = 0; j < b[o + 6]; j++, s += t) if (s + 32 <= b.length && d.getUint32(s, true) === k) m.set(k + '|' + hex8(d.getUint32(s + 12, true)), d.getUint16(s + (d.getUint16(s + 16, true) === 65535 ? 24 : 16), true)); }
     return m;
   }
   /* ESTADOS.DAT. T = dados/estados.json */
-  function estados(jogos, T, antigo) {
-    var base = de64(T.rotina), itens = [];
-    function receita(c) { var h = de64(T.jogos[c]); return String(h.subarray(2, 8)) + '|' + String(h.subarray(28, 60)); }
-    function vaga(c) { var h = de64(T.jogos[c]); return h[12] | h[13] << 8; }
+  function estados(jogos, T0, antigo) {
+    var T = { jogos: Object.assign({}, T0.jogos) }, base = de64(T0.rotina), itens = [], EN = T0.entrada || {}; Object.keys(EN).forEach(function (c) { T.jogos[c] = EN[c][0]; });
+    function receita(c) { var h = de64(T.jogos[c]); return String(h.subarray(2, 8)) + '|' + String(h.subarray(28, 60)) + '|' + (c in EN); }
+    function vaga(c) { var h = de64(T.jogos[c]); var v = h[12] | h[13] << 8; return v === 65535 ? h[20] | h[21] << 8 : v; }
     function melhor(j, v, x) { var a = vaga(j.crc), b = vaga(v.crc); return b === x ? false : a === x || a < b; }
     var ja = leVagas(antigo);
     porCodigo(jogos).forEach(function (l, k) {
@@ -65,6 +83,7 @@ var Nucleo = (function () {
         if (!(j.crc in T.jogos) || conflito[j.soma]) return;
         var r = new Uint8Array(5632), h = de64(T.jogos[j.crc]), i = 60, d; new DataView(r.buffer).setUint32(0, k, true); r.set(h.subarray(0, 60), 4); r.set(base, 512);
         while (i < h.length) { d = h[i] | h[i + 1] << 8; var n = h[i + 2] | h[i + 3] << 8; r.set(h.subarray(i + 4, i + 4 + n), 512 + d); i += 4 + n; }
+        if (j.crc in EN) entrada(r.subarray(512), EN[j.crc][1], j.video, r[10] | r[11] << 8);
         corpo.push(r);
       });
       if (!corpo.length) return;

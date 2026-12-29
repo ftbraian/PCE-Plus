@@ -9,7 +9,7 @@
 "nome": "1941 - Counter Attack (J) (SGX) [a1]",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "FDE08D6D": {
 "nome": "1943 Kai (J) [a1]",
@@ -50,20 +50,17 @@
 "874B0E6E": {
 "nome": "Adventure Island (J) [h2] (Hack_qqture2005)",
 "tamanho": 262144,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "25BE2B81": {
 "nome": "Aero Blasters (J)",
 "tamanho": 524288,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "30784913": {
 "nome": "Aero Blasters (J)[t2](Hack_qqture2005)",
 "tamanho": 524288,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "84B7C7C8": {
 "nome": "Aero Blasters (Japan)",
@@ -96,8 +93,7 @@
 "933D5BCC": {
 "nome": "Air Zonk (U)",
 "tamanho": 524288,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "60EDF4E1": {
 "nome": "Alien Crush (J)",
@@ -392,13 +388,13 @@
 "nome": "Bomberman '94 (J)",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "5954B2C0": {
 "nome": "Bomberman '94 (J)[h1] (Hack_qqture2005)",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "9ABB4D1F": {
 "nome": "Bomberman (J)",
@@ -434,7 +430,7 @@
 "nome": "Bonk III - Bonk's Big Adventure (U)",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "599EAD9B": {
 "nome": "Bonk's Adventure (U)",
@@ -581,20 +577,17 @@
 "F91B055F": {
 "nome": "City Hunter (J)",
 "tamanho": 393216,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "0BD11C01": {
 "nome": "City Hunter (J) [h1](Hack_qqture2005)",
 "tamanho": 393216,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "E284C4B2": {
 "nome": "City Hunter (Japan)",
 "tamanho": 393216,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "99F7A572": {
 "nome": "Columns (J)",
@@ -654,14 +647,12 @@
 "DD4E2C29": {
 "nome": "Cyber Core (Japan)",
 "tamanho": 393216,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "4CFB6E3E": {
 "nome": "Cyber Core (U)",
 "tamanho": 393216,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "C1139BD3": {
 "nome": "Cyber Dodge (Japan)",
@@ -698,19 +689,17 @@
 "nome": "Daimakai Mura (J)(SGX)时间人数不减_muxly",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "9107BCC8": {
 "nome": "Daisenpuu (J)",
 "tamanho": 524288,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "E2B31A12": {
 "nome": "Daisenpuu (J)[t1](by_qqture2005)",
 "tamanho": 524288,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "B0BA689F": {
 "nome": "Darius Alpha (J)",
@@ -725,8 +714,7 @@
 "BEBFE042": {
 "nome": "Darius Plus (J) (SGX)",
 "tamanho": 786432,
-"situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"situacao": "sim"
 },
 "4AC97606": {
 "nome": "Darkwing Duck (U)",
@@ -762,20 +750,17 @@
 "16B40B44": {
 "nome": "Deep Blue (U)",
 "tamanho": 262144,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "053A0F83": {
 "nome": "Deep Blue - Kaitei Shinwa (J)",
 "tamanho": 262144,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "C719A85E": {
 "nome": "Deep Blue - Kaitei Shinwa (J)[h1](by_qqture2005)",
 "tamanho": 262144,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "5CF59D80": {
 "nome": "Detana!! TwinBee (J)",
@@ -895,20 +880,17 @@
 "85101C20": {
 "nome": "Download (J)",
 "tamanho": 524288,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "9CB7B6B1": {
 "nome": "Download (J) [t1](Hack_qqture2005)",
 "tamanho": 524288,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "4E0DE488": {
 "nome": "Download (Japan) (Alt 1)",
 "tamanho": 524288,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "442405D5": {
 "nome": "Dragon Egg! (J)",
@@ -1050,14 +1032,13 @@
 "B268F2A2": {
 "nome": "F1 Circus '92 - The Speed of Sound (J)",
 "tamanho": 786432,
-"situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"situacao": "sim"
 },
 "6A019ADB": {
 "nome": "F1 Circus '92 - The Speed of Sound (J) [o1]",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "E14DEE08": {
 "nome": "F1 Circus (J)",
@@ -1168,14 +1149,13 @@
 "90ED6575": {
 "nome": "Fire Pro Wrestling - Combination Tag (J)",
 "tamanho": 393216,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "534E8808": {
 "nome": "Fire Pro Wrestling 3 - Legend Bout (J)",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "85A1E7B6": {
 "nome": "Formation Soccer - Human Cup '90 (J)",
@@ -1305,8 +1285,7 @@
 "2DB4C1FD": {
 "nome": "Ghost Manor (U)",
 "tamanho": 524288,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "E749A22C": {
 "nome": "Gokuraku! Chuuka Taisen (J)",
@@ -1701,19 +1680,19 @@
 "nome": "Lady Sword (J)",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "3343B39A": {
 "nome": "Lady Sword (J) [h1](Hack_qqture2005)",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "EB833D15": {
 "nome": "Lady Sword (Japan) (Alt 1)",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "C28B0D8A": {
 "nome": "Legend of Hero Tonma (J)",
@@ -1805,8 +1784,7 @@
 "02B065B4": {
 "nome": "Mahjong Gakuen - Touma Soushirou Toujou (J) [h1] (Hack_qqture2005)",
 "tamanho": 524288,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "F5B90D55": {
 "nome": "Mahjong Gakuen - Toumasou Shirou Toujou (J)",
@@ -1821,8 +1799,7 @@
 "A827B84F": {
 "nome": "Mahjong Gakuen Mild - Touma Soushirou Toujou (J) [h1] (Hack_qqture2005)",
 "tamanho": 524288,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "3E4D432A": {
 "nome": "Mahjong Gakuen Mild - Touma Soushirou Toujou (Japan) (Alt 1)",
@@ -1954,14 +1931,12 @@
 "D9E1549A": {
 "nome": "Momotarou Densetsu II (J)",
 "tamanho": 786432,
-"situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"situacao": "sim"
 },
 "68C0F36A": {
 "nome": "Momotarou Densetsu II (J)[h1](by_qqture2005)",
 "tamanho": 786432,
-"situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"situacao": "sim"
 },
 "625221A6": {
 "nome": "Momotarou Densetsu Turbo (J)",
@@ -2121,20 +2096,17 @@
 "2B94AEDC": {
 "nome": "Neutopia II (J)",
 "tamanho": 786432,
-"situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"situacao": "sim"
 },
 "DA0A2986": {
 "nome": "Neutopia II (J) [h1][t2](by_qqture2005)",
 "tamanho": 786432,
-"situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"situacao": "sim"
 },
 "C4ED4307": {
 "nome": "Neutopia II (U)",
 "tamanho": 786432,
-"situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"situacao": "sim"
 },
 "756A1802": {
 "nome": "New Adventure Island (U)",
@@ -2345,13 +2317,13 @@
 "nome": "Parodius Da! - Shinwa kara Owarai he (J)",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "388CA340": {
 "nome": "Parodius Da! - Shinwa kara Owarai he (J)[t1](Hack_dragon2snow)",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "740491C2": {
 "nome": "PC Denjin - Punkic Cyborgs (J)",
@@ -2392,19 +2364,18 @@
 "nome": "PC Genjin 3 - Pithecanthropus Computerurus (J)",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "D400FC6D": {
 "nome": "PC Genjin 3 - Pithecanthropus Computerurus (J)[h1](by_qqture2005)",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "6F6ED301": {
 "nome": "PC Genjin 3 Special (J) [!]",
 "tamanho": 786432,
-"situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"situacao": "sim"
 },
 "0AA88F33": {
 "nome": "PC Pachi-Slot 777 (J)",
@@ -2461,8 +2432,7 @@
 "7D3E6F33": {
 "nome": "Power League '93 (J)",
 "tamanho": 786432,
-"situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"situacao": "sim"
 },
 "69180984": {
 "nome": "Power League (J)",
@@ -2492,14 +2462,13 @@
 "8B61E029": {
 "nome": "Power League V (J)",
 "tamanho": 786432,
-"situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"situacao": "sim"
 },
 "BB654D1C": {
 "nome": "Power League V (J) [o1]",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "29EEC024": {
 "nome": "Power Sports (J)",
@@ -2565,7 +2534,7 @@
 "nome": "Quiz Toukou Shashin (J)",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "CEC3D28A": {
 "nome": "R-Type (J)",
@@ -2655,32 +2624,27 @@
 "850829F2": {
 "nome": "Raiden (J)",
 "tamanho": 786432,
-"situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"situacao": "sim"
 },
 "F20A7283": {
 "nome": "Raiden (J)[t1](by_qqture2005)",
 "tamanho": 786432,
-"situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"situacao": "sim"
 },
 "BC59C31E": {
 "nome": "Raiden (U)",
 "tamanho": 786432,
-"situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"situacao": "sim"
 },
 "00C38E69": {
 "nome": "Rastan Saga II (J)",
 "tamanho": 393216,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "1C4456FC": {
 "nome": "Rastan Saga II (J)[t1](by_qqture2005)",
 "tamanho": 393216,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "6A3727E2": {
 "nome": "Reflectron (aetherbyte)",
@@ -2725,20 +2689,17 @@
 "FAECCE20": {
 "nome": "Salamander (J)",
 "tamanho": 262144,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "78304016": {
 "nome": "Salamander (J)[h2] (Hack_qqture2005)",
 "tamanho": 262144,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "89C046D1": {
 "nome": "Salamander (J)[h3] (Hack_qqture2005)",
 "tamanho": 262144,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "77A924B7": {
 "nome": "Samurai Ghost (U)",
@@ -2783,8 +2744,7 @@
 "469A0FDF": {
 "nome": "Shiryou Sensen (J)",
 "tamanho": 262144,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "2774462C": {
 "nome": "ShockMan (U)",
@@ -2998,49 +2958,49 @@
 "nome": "Street Fighter II' - Champion Edition (J)",
 "tamanho": 2621440,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "F05F8C5C": {
 "nome": "Street Fighter II' - Champion Edition (J) (AvengAngels)[h1]",
 "tamanho": 2621440,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "12AC2B49": {
 "nome": "Street Fighter II' - Champion Edition (J) [a1]",
 "tamanho": 2621440,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "FF24F2EE": {
 "nome": "Street Fighter II' - Champion Edition (J) [b1]",
 "tamanho": 2621440,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "1F818184": {
 "nome": "Street Fighter II' - Champion Edition (J) [b2]",
 "tamanho": 2621440,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "16674188": {
 "nome": "Street Fighter II' - Champion Edition (J) [b3]",
 "tamanho": 2621440,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "D6FC51CE": {
 "nome": "Strip Fighter II (J)",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "EDA089D9": {
 "nome": "Strip Fighter II (J) [h1] (Hack_qqture2005)",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "3347B4C8": {
 "nome": "Super Mario Bros (J) [p1]",
@@ -3072,14 +3032,13 @@
 "2BC023FC": {
 "nome": "Super Momotarou Dentetsu II (J)",
 "tamanho": 786432,
-"situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"situacao": "sim"
 },
 "1555697E": {
 "nome": "Super Momotarou Dentetsu II (J) [o1]",
 "tamanho": 1048576,
 "situacao": "nao",
-"explicacao": "jogo com mais de 512 KB (ainda não avaliado)"
+"explicacao": "jogo com mais de 768 KB (ainda não tem jeito)"
 },
 "5D0E3105": {
 "nome": "Super Star Soldier (J)",
@@ -3346,8 +3305,7 @@
 "EB045EDF": {
 "nome": "Turrican (U)",
 "tamanho": 262144,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "10B60601": {
 "nome": "TV Sports Basketball (J)",
@@ -3372,8 +3330,7 @@
 "E7529890": {
 "nome": "TV Sports Hockey (J)",
 "tamanho": 393216,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "97FE5BCF": {
 "nome": "TV Sports Hockey (U)",
@@ -3393,20 +3350,17 @@
 "A3303978": {
 "nome": "Valkyrie no Densetsu (J)",
 "tamanho": 524288,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "599AC711": {
 "nome": "Valkyrie no Densetsu (J)[t1](by_qqture2005)",
 "tamanho": 524288,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "1B778367": {
 "nome": "Valkyrie no Densetsu (Japan)",
 "tamanho": 524288,
-"situacao": "nao",
-"explicacao": "sem espaço no jogo para a nossa rotina"
+"situacao": "sim"
 },
 "CFF0558C": {
 "nome": "Veigues - Tactical Gladiator (J)[h1](by_qqture2005)",

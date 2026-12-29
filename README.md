@@ -35,7 +35,7 @@ O PCE-PLUS é um projeto independente, feito por fã: não é um produto do fabr
 |---|---|
 | ![Lista com capa](docs/img/leiame/lista.png) | **Capas dos jogos**<br>A capa do jogo escolhido aparece ao lado da lista, dentro de um cartão de jogo. O nome mais completo fica no rodapé. |
 | ![Ficha do jogo](docs/img/leiame/ficha.png) | **Ficha do jogo**<br>Aperte **I** em um jogo: foto da tela, ano, jogadores, gênero, produtora e editora. Dali você joga, liga trapaças e marca favorito. |
-| ![Jogo com save state](docs/img/leiame/save-state.png) | **Save state**<br>Guarde o jogo no meio da partida e volte depois, mesmo desligando o console. São 591 versões de jogos aceitas. |
+| ![Jogo com save state](docs/img/leiame/save-state.png) | **Save state**<br>Guarde o jogo no meio da partida e volte depois, mesmo desligando o console. São 637 versões de jogos aceitas. |
 | ![Menu dentro do jogo](docs/img/leiame/menu-do-jogo.png) | **Menu dentro do jogo**<br>**SELECT + lado** para o jogo e mostra: continuar, guardar, voltar ao save state ou sair para a lista. |
 | ![Trapaças](docs/img/leiame/trapacas.png) | **Trapaças**<br>Só as feitas para a versão exata do seu jogo. Valem para aquele jogo e são esquecidas ao abrir outro. |
 | ![Busca](docs/img/leiame/busca.png) | **Busca em todo o cartão**<br>Segure **SELECT** e escreva parte do nome. Os primeiros resultados aparecem enquanto você escreve. |
@@ -178,10 +178,12 @@ O passo a passo com imagens está [no site](https://ftbraian.github.io/PCE-Plus/
 - **Um ponto por jogo.** Guardar de novo troca o anterior.
 - A ficha do jogo diz se ele aceita: *não tem*, *sim, vazio* ou *guardado*.
 - A tela fica **verde** ao guardar. **Vermelha** quer dizer que não deu: tente em outro momento do jogo.
-- São **591 versões de jogos**, de até 512 KB, incluindo traduções e versões modificadas. Cada uma passou por testes no simulador antes de entrar na lista.
+- São **637 versões de jogos**, de até 768 KB, incluindo traduções e versões modificadas. Cada uma passou por testes no simulador antes de entrar na lista.
 - O jogo é reconhecido pelo conteúdo do arquivo. Mudar o nome não atrapalha.
 
-Alguns jogos ficaram de fora porque não têm espaço livre para o recurso ou porque não voltaram certo no teste. Os maiores que 512 KB ainda não foram avaliados.
+Alguns jogos ficaram de fora porque não voltaram certo no teste. Os maiores, de 1 MB ou mais, ocupam no cartucho o lugar de que o recurso precisa.
+
+Quem vem de uma versão anterior à v1.02 precisa **preparar os jogos de novo** no site, para os 46 jogos novos aceitarem save state. As capas, os favoritos e os save states continuam.
 
 ## Trapaças
 
@@ -228,7 +230,7 @@ Mais dúvidas? Veja as **[perguntas frequentes](https://ftbraian.github.io/PCE-P
 | Trapaças, temas, sons, idiomas e *Como usar* | ✅ | ✅ |
 | Menu dentro do jogo | ✅ | ✅ |
 | Abrir ao ligar: instalar, atualizar e desfazer | ✅ | ✅ em dois cartuchos |
-| Save state | ✅ as 591 versões | ✅ em parte dos jogos |
+| Save state | ✅ as 637 versões | ✅ em parte dos jogos |
 
 | Site | Cartão simulado | Cartão de verdade |
 |---|:---:|:---:|

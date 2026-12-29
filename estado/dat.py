@@ -21,7 +21,7 @@ def monta(ap, arquivos, mot, vagas, donos):
     for v in J.values():                                                                              # comeco igual e mesma receita: uma ficha (e uma vaga) serve as duas; vale a primeira pasta
         U = {}
         for c in list(v):
-            z = T.somas(v[c][0][:8192]); g = lambda c: c in A and [A[c].get(q) for q in ('espaco', 'vetor', 'pecas', 'calma')]
+            z = T.somas(v[c][0][:8192]); g = lambda c: c in A and [A[c].get(q) for q in ('espaco', 'vetor', 'pecas', 'calma', 'entrada')]
             if z in U: assert g(c) == g(U[z]) or len(v) == 1, ('versoes iguais no comeco e receita diferente', v[c][1]); del v[c]
             else: U[z] = c
     L = sorted(k for k, v in J.items() if any(c in A for c in v)); ni = max(1, -(-len(L) // 64)); idx = b''; corpo = b''; N = []
@@ -35,7 +35,9 @@ def monta(ap, arquivos, mot, vagas, donos):
             x = A[c]; dn = donos[c]; v = vagas.setdefault(dn, len(vagas)); assert v < VAGAS; m0 += 1; N.append(n)
             f = struct.pack('<IHHBBH', k, zlib.crc32(json.dumps(x['regras']).encode()) & 65535, x['espaco'][0], 0, 0, x['vetor']) + T.somas(d[:8192])
             m = bytearray(mot); x.get('calma') and E.calma(m); m[0x30:0x40] = struct.pack('<I', int(dn, 16)) + f[4:]; r = E.codigo(x['regras']); assert len(r) <= 512; m[0xa00:0xa00 + len(r)] = r; E.tela(m, x['regras'])
-            corpo += (f + struct.pack('<HHI', v, 18 if 'pecas' in x else x['espaco'][1], int(dn, 16))).ljust(32, b'\0') + pecas(x, d) + bytes(448) + m[:0xc00] + m[0xe00:]
+            if x.get('entrada'): import entrada as EN; EN.poe(m, len(r), d, x['vetor'])   # jogo sem espaco livre: ver entrada.py
+            gr = len(d) > 512 << 10                                              # jogo grande: o menu ate a v1.01 poria a rotina em cima dele; com a vaga $FFFF, ele diz que nao tem save state. A de verdade vai em 24
+            corpo += (f + struct.pack('<HHIH', 0xffff if gr else v, 18 if 'pecas' in x else x['espaco'][1], int(dn, 16), v if gr else 0)).ljust(32, b'\0') + pecas(x, d) + bytes(448) + m[:0xc00] + m[0xe00:]
         if m0 < len(J[k]): m0 += 1; corpo += bytes(512)                                                    # ha versao com este nome sem save state: a ultima ficha e vazia
         idx += struct.pack('<IHBB', k, s, m0, 0)
     return b'PCE-PLUS ESTADO3' + (bytes([ni, 0]) + struct.pack('<H', len(L))).ljust(496, b'\0') + idx.ljust(ni * 512, b'\xff') + corpo, N

@@ -13,7 +13,7 @@
 <header class="topo">
   <a class="logo" href="#"><img src="site/logo.svg" width="730" height="140" alt="PCE-PLUS, início"></a>
   <nav aria-label="Principal"><a href="#funcoes">Funções</a><a href="#serve">Meu cartucho serve?</a><a href="#instalar">Como instalar</a><a class="so-instalador" href="#abrir-ao-ligar" hidden>Abrir ao ligar</a><a href="ajuda/index.html">Ajuda</a></nav>
-  <a class="versao" href="#versoes" title="Versão atual do menu">v1.01</a>
+  <a class="versao" href="#versoes" title="Versão atual do menu">v1.02</a>
 </header>
 
 <main id="conteudo">
@@ -45,7 +45,7 @@
   <section id="funcoes" class="preta">
     <div class="destaque">
       <div><h2>Save state: pare onde quiser</h2><p class="chega">Guarde o jogo no meio da fase e volte outro dia, mesmo depois de desligar o console.</p>
-        <span class="num">591</span><p>jogos com save state, um ponto guardado em cada um.</p>
+        <span class="num">637</span><p>jogos com save state, um ponto guardado em cada um.</p>
         <ul><li><span class="combo">SELECT + cima</span> guarda</li><li><span class="combo">SELECT + baixo</span> volta ao ponto</li><li><span class="combo">SELECT + lado</span> abre o menu do jogo</li></ul></div>
       <div class="tocador" data-clipe="estado"><div class="tela"><img class="px" src="img/como3.png" width="256" height="240" loading="lazy" alt="Guardar o jogo e voltar ao ponto guardado"></div></div>
     </div>
@@ -108,7 +108,7 @@
       <div class="dois">
         <ol class="numeros">
           <li><div>Copie o microSD inteiro para o computador.</div></li>
-          <li><div>Ponha só o arquivo <code>!MENU PCEPLUS.PCE</code> no cartão, fora das pastas.<br><a class="liso" href="versoes/PCEPLUS-v1.01.pce" download="!MENU PCEPLUS.PCE">Baixar só o menu para o teste</a></div></li>
+          <li><div>Ponha só o arquivo <code>!MENU PCEPLUS.PCE</code> no cartão, fora das pastas.<br><a class="liso" href="versoes/PCEPLUS-v1.02.pce" download="!MENU PCEPLUS.PCE">Baixar só o menu para o teste</a></div></li>
           <li><div>Ligue o console. No menu original, escolha <b>!MENU PCEPLUS</b> e aperte <b>RUN</b>.</div></li>
           <li><div>Veja se a lista de jogos aparece. Se aparecer, abra um jogo.</div></li>
         </ol>
@@ -202,7 +202,7 @@
 
   <section id="versoes">
     <h2>Versões do menu</h2>
-    <dl class="versoes"><dt>v1.01</dt><dd>A ficha avisa quando o jogo não tem save state nem menu dentro do jogo.</dd><dt>v1.00</dt><dd>Primeira versão pública, com tudo o que as anteriores trouxeram.</dd></dl>
+    <dl class="versoes"><dt>v1.02</dt><dd>Save state e menu dentro do jogo em mais 46 jogos, como Raiden, Neutopia II e Salamander.</dd><dt>v1.01</dt><dd>A ficha avisa quando o jogo não tem save state nem menu dentro do jogo.</dd><dt>v1.00</dt><dd>Primeira versão pública, com tudo o que as anteriores trouxeram.</dd></dl>
     <details class="dobra"><summary>Versões anteriores</summary><dl class="versoes"><dt>v0.23</dt><dd>Cor nova: um vermelho mais fiel nos temas PCE Plus e Noite.</dd><dt>v0.22</dt><dd>Tela “Como usar”, com seis páginas de ajuda.</dd><dt>v0.21</dt><dd>Sons no menu e correção do jogo Tower of Druaga.</dd><dt>v0.20</dt><dd>Escolha entre português e inglês.</dd></dl></details>
   </section>
 </div>
@@ -226,7 +226,7 @@
 
   <div class="passo" hidden>
     <h1 tabindex="-1">Capas, fichas, trapaças e save state</h1>
-    <div data-estado="antes"><p class="chega">Encontrei <b id="total"></b> no cartão. O site reconhece cada um, prepara as fichas, as trapaças e o save state, e busca as capas num acervo público. Nenhum jogo sai do seu computador.</p><div class="acoes"><button type="button" class="botao" id="buscar">Preparar os jogos</button><button type="button" class="liso" data-vai="tema">Continuar sem preparar</button></div></div>
+    <div data-estado="antes"><p class="chega">Encontrei <b id="total"></b> no cartão. O site reconhece cada um, prepara as fichas, as trapaças e o save state, e busca as capas num acervo público. Nenhum jogo sai do seu computador.</p><p id="de-novo" class="chega" hidden><b>Já usava o PCE-PLUS antes da v1.02?</b> Prepare os jogos de novo: mais 46 aceitam save state. As capas, os favoritos e os save states que já estão no cartão continuam.</p><div class="acoes"><button type="button" class="botao" id="buscar">Preparar os jogos</button><button type="button" class="liso" data-vai="tema">Continuar sem preparar</button></div></div>
     <div data-estado="busca"><p class="chega">Deixe esta página aberta. Se você parar, o que já veio fica guardado.</p><progress id="barra" max="100" value="0" aria-label="Jogos conferidos"></progress><p class="linha"><span id="busca-conta"></span><span id="resta"></span></p><button type="button" class="leve" id="parar">Parar</button></div>
     <div data-estado="fim"><p class="chega" id="capas-fim" role="status"></p><div id="numeros" class="numeros-capas"></div><p class="aviso" id="aviso-velho" hidden>O menu do cartão é antigo e não entende o arquivo novo dos save states. Atualize o menu no passo 1 antes de gravar.</p><div class="acoes"><button type="button" class="botao" id="gravar-capas">Gravar no cartão</button><button type="button" class="liso" id="continuar-busca">Continuar a busca</button></div></div>
     <div class="grade-area" data-estado="antes fim"><h2 class="menor">Seus jogos</h2><p>Clique em um jogo para trocar a capa.</p>
