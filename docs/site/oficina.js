@@ -1,6 +1,7 @@
 /* Trabalhador: baixa a imagem do acervo e converte para as cores do console, sem travar a pagina. */
 importScripts('capa.js', 'nucleo.js');
-var REPO = 'NEC_-_PC_Engine_-_TurboGrafx_16', FONTES = ['https://raw.githubusercontent.com/libretro-thumbnails/' + REPO + '/master/', 'https://cdn.jsdelivr.net/gh/libretro-thumbnails/' + REPO + '@master/'];
+// EDICAO: a do acervo em que a lista de nomes (dados/acervo.json) foi feita. Nao usar 'master': em 28/12/2026 o acervo mudou o nome de mais de 100 imagens
+var EDICAO = '33cbdb64bd99347ea47a5390584214f18d772b1f', REPO = 'NEC_-_PC_Engine_-_TurboGrafx_16', FONTES = ['https://raw.githubusercontent.com/libretro-thumbnails/' + REPO + '/' + EDICAO + '/', 'https://cdn.jsdelivr.net/gh/libretro-thumbnails/' + REPO + '@' + EDICAO + '/'];
 function pega(pasta, nome, f) {
   var c = new AbortController(), t = setTimeout(function () { c.abort(); }, 45000);
   return fetch(FONTES[f] + pasta + '/' + encodeURIComponent(nome), { signal: c.signal, referrerPolicy: 'no-referrer', credentials: 'omit' }).then(function (r) {
