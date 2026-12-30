@@ -6,6 +6,10 @@ O PCE-PLUS é um projeto independente, feito por fã: não é um produto do fabr
 
 ### ➡️ [Abrir o site e instalar pelo navegador](https://ftbraian.github.io/PCE-Plus/)
 
+**In English:** PCE-PLUS is a new menu for Turbo EverDrive v1 clones, with box art, save states, cheats, search and favorites. [Open the site in English](https://ftbraian.github.io/PCE-Plus/en/). The menu itself also has an English option.
+
+**Todos os meus projetos:** [retroscene.com.br/@ftbraian](https://retroscene.com.br/@ftbraian)
+
 ![Demonstração do menu](docs/img/leiame/demo.gif)
 
 > [!WARNING]
@@ -254,7 +258,7 @@ O que descobrimos do cartucho está em [docs/sistema.md](docs/sistema.md).
 | `estado/` | a rotina do save state, a lista de jogos provados e os testes de cada um |
 | `capas/`, `fichas/`, `trapacas/`, `dados/` | geram os arquivos da pasta `PCEPLUS` |
 | `simulador/` | simulador do cartucho e do microSD, em C, e os testes do menu |
-| `docs/` | o site, sem servidor nem dependências, e as anotações |
+| `docs/` | o site, sem servidor nem dependências, e as anotações; `docs/en/` é a versão em inglês, criada por `web/ingles.py` |
 | `web/` | gera as tabelas do site e o testa em um navegador |
 | `teste-leitura/`, `teste-abrir/` | os primeiros programas de teste |
 
@@ -280,7 +284,7 @@ A maior parte dos testes usa jogos, que não são distribuídos aqui. O uso de c
 Use **[Reportar um problema](https://ftbraian.github.io/PCE-Plus/ajuda/#reportar)**: o site mostra o que costuma resolver e monta a mensagem para você. Ou [abra uma *issue*](https://github.com/ftbraian/PCE-Plus/issues) com a versão do PCE-PLUS (**SELECT** > *Sobre*), a versão mostrada no menu original e o que apareceu na tela. Por favor, não anexe jogos nem o sistema do cartucho.
 
 ## Créditos e licença
-- Criação e testes no console: [ftbraian](https://github.com/ftbraian), que também fez o [MEGA X7 Plus](https://github.com/ftbraian/MegaX7Plus), para Mega Drive
+- Criação e testes no console: [ftbraian](https://github.com/ftbraian), que também fez o [MEGA X7 Plus](https://github.com/ftbraian/MegaX7Plus), para Mega Drive. Todos os projetos publicados: [retroscene.com.br/@ftbraian](https://retroscene.com.br/@ftbraian)
 - Fichas e trapaças: adaptadas do [libretro-database](https://github.com/libretro/libretro-database), sob a mesma licença, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br), com filtros e textos traduzidos
 - Capas e fotos: acervo [libretro-thumbnails](https://github.com/libretro-thumbnails/NEC_-_PC_Engine_-_TurboGrafx_16)
 - Letras do menu: font8x8, de Daniel Hepper, domínio público

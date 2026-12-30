@@ -55,3 +55,4 @@ ins = (P / 'saida/INSTALAR-5.pce').read_bytes(); assert b'v1.02' in ins; (P / 'd
 grava('versoes.json', {'versoes': S, 'antigas': ant, 'instalador': {'v': '1.02', 'arquivo': 'versoes/INSTALAR-v1.02.pce', 'crc': '%08X' % zlib.crc32(ins)}})
 for f in ('index.html', 'ajuda/index.html'):                          # a versao no topo das paginas
     p = P / 'docs' / f; h, n = re.subn(r'(<a class="versao"[^>]*>)v[0-9.]+<', r'\g<1>v' + VS[0][0] + '<', p.read_text(encoding='utf-8')); assert n == 1; p.write_text(h, encoding='utf-8')
+mod('ingles', 'web/ingles.py').faz()                                      # o site em ingles sai do em portugues; novidade nova precisa de traducao em web/ingles.txt

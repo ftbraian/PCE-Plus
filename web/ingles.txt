@@ -1,0 +1,1511 @@
+# Traducoes do site, usadas por web/ingles.py. "= portugues" e, na linha seguinte, o ingles.
+= PCE-PLUS: um menu novo para o Turbo EverDrive
+PCE-PLUS: a new menu for the Turbo EverDrive
+= PCE-PLUS: menu em português para o clone do Turbo EverDrive, com capas, save state, trapaças, busca e favoritos.
+PCE-PLUS: a menu in English and Portuguese for Turbo EverDrive clones, with box art, save states, cheats, search and favorites.
+= Ir para o conteúdo
+Skip to content
+= PCE-PLUS, início
+PCE-PLUS, home
+= Principal
+Main
+= <1>Funções</1><2>Meu cartucho serve?</2><3>Como instalar</3><4>Abrir ao ligar</4><5>Ajuda</5>
+<1>Features</1><2>Will it work on mine?</2><3>How to install</3><4>Start at power-on</4><5>Help</5>
+= Versão atual do menu
+Current menu version
+= Um menu novo para o seu Turbo EverDrive
+A new menu for your Turbo EverDrive
+= Capas, save state, trapaças, busca e favoritos, em português. Você copia para o microSD pelo navegador, e ele abre como um jogo.
+Box art, save states, cheats, search and favorites, in English. You copy it to the microSD from your browser, and it opens like a game.
+= Abrir o microSD
+Open the microSD
+= Ver se o meu cartucho serve
+Check if my cartridge works
+= Continuar com esta pasta mesmo assim
+Use this folder anyway
+= Este navegador não grava direto no cartão: no fim, você baixa os arquivos e copia. Com o Chrome ou o Edge, no computador, o site grava sozinho.
+This browser can't write straight to the card: at the end, you download the files and copy them yourself. With Chrome or Edge on a computer, the site does it for you.
+= <1>O PCE-PLUS fica no microSD. O menu original continua no cartucho.</1><2>Ele funciona pelo microSD. Para abrir assim que você liga o console, instale também no cartucho.</2>
+<1>PCE-PLUS lives on the microSD. The original menu stays in the cartridge.</1><2>It runs from the microSD. To have it open as soon as you turn the console on, install it in the cartridge too.</2>
+= instalações feitas
+installs so far
+= O PCE-PLUS em uso: capas, ficha, trapaças, save state, menu do jogo e troca de tema
+PCE-PLUS in use: box art, game details, cheats, save state, in-game menu and theme change
+= Jogos e capas pertencem aos seus donos.
+Games and box art belong to their owners.
+= Save state: pare onde quiser
+Save states: stop anywhere
+= Guarde o jogo no meio da fase e volte outro dia, mesmo depois de desligar o console.
+Save in the middle of a stage and come back another day, even after turning the console off.
+= jogos com save state, um ponto guardado em cada um.
+games with save states, one saved point for each.
+= <1>SELECT + cima</1> guarda
+<1>SELECT + up</1> saves
+= <1>SELECT + baixo</1> volta ao ponto
+<1>SELECT + down</1> loads
+= <1>SELECT + lado</1> abre o menu do jogo
+<1>SELECT + left/right</1> opens the in-game menu
+= Guardar o jogo e voltar ao ponto guardado
+Saving a game and going back to the saved point
+= Trapaças certas para o seu jogo
+The right cheats for your game
+= Você liga na ficha do jogo, antes de começar.
+Turn them on in the game details, before you start.
+= Só aparecem as feitas para a versão exata do seu jogo.
+You only see cheats made for your exact version of the game.
+= Ligue uma ou várias e aperte <b>RUN</b> para jogar.
+Turn on one or more and press <b>RUN</b> to play.
+= Valem só para aquele jogo e são esquecidas ao abrir outro.
+They work for that game only and are forgotten when you open another one.
+= Lista de trapaças na ficha do jogo
+Cheat list in the game details
+= E tem mais
+And there's more
+= Escolha uma função para ver na tela.
+Pick a feature to see it on screen.
+= Funções do menu
+Menu features
+= Lista com a capa ao lado e a ficha do jogo
+Game list with box art beside it, and the game details
+= <b>Capas e ficha</b>A capa ao lado da lista. Na ficha, foto, ano, gênero e jogadores.
+<b>Box art and details</b>Box art next to the list. The details show a screenshot, year, genre and players.
+= Menu aberto durante o jogo
+Menu open during a game
+= <b>Menu dentro do jogo</b>SELECT + lado: continuar, guardar, voltar ao ponto ou sair para a lista.
+<b>In-game menu</b>SELECT + left/right: continue, save, load or go back to the list.
+= Teclado de busca com os jogos aparecendo
+Search keyboard with games showing up
+= <b>Busca</b>Procura em todo o cartão enquanto você escreve.
+<b>Search</b>Looks through the whole card as you type.
+= Marcar um jogo e abrir a lista de favoritos
+Marking a game and opening the favorites list
+= <b>Favoritos e recentes</b>128 favoritos e os 16 últimos jogos que você abriu.
+<b>Favorites and recent games</b>128 favorites and the last 16 games you opened.
+= Os três temas do menu
+The three menu themes
+= <b>Três temas</b>PCE Plus, Noite e Turbo. A escolha fica guardada.
+<b>Three themes</b>PCE Plus, Night and Turbo. Your choice is saved.
+= Menu em português e em inglês
+Menu in Portuguese and in English
+= <b>Português e inglês</b>Muda as telas, as fichas e as trapaças.
+<b>English and Portuguese</b>Changes the screens, the game details and the cheats.
+= <b>No próprio console:</b> sons que você pode desligar e a tela “Como usar”, com todos os botões.
+<b>On the console itself:</b> sounds you can turn off, and a “How to use” screen with every button.
+= Jogos, capas e fotos pertencem aos seus donos e aparecem só para mostrar o menu.
+Games, box art and screenshots belong to their owners and are shown only to present the menu.
+= Meu cartucho serve?
+Will it work on my cartridge?
+= O que decide é a <b>versão do sistema original</b>, que aparece na tela da TV. Dois cartuchos iguais por fora podem ser diferentes por dentro.
+What matters is the <b>version of the original system</b>, shown on your TV. Two cartridges that look the same can be different inside.
+= Ligue o console com o seu cartucho.
+Turn on the console with your cartridge.
+= No menu original, aperte <b>I</b>. Aparece a tela de informações.
+In the original menu, press <b>I</b>. The information screen opens.
+= Compare com o quadro. <b>Tudo igual?</b> É a versão em que o PCE-PLUS foi testado.
+Compare it with the box. <b>All the same?</b> That is the version PCE-PLUS was tested on.
+= <b>Algo diferente?</b> Ninguém testou ainda. Você pode <1>fazer o teste</1>.
+<b>Something different?</b> Nobody has tested it yet. You can <1>run the test</1>.
+= Versão testada e aprovada
+Tested and approved version
+= Testada num console de verdade.
+Tested on a real console.
+= Estes funcionam
+These work
+= Testado e funciona
+Tested and working
+= Cartucho de placa preta com etiqueta Turbo EverDrive em letras douradas
+Cartridge with a black board and a Turbo EverDrive label in gold letters
+= Placa preta, “Turbo EverDrive”
+Black board, “Turbo EverDrive”
+= Com <b>OS Version 4</b> e <b>Firm. Version 1</b>.
+With <b>OS Version 4</b> and <b>Firm. Version 1</b>.
+= Usuários confirmam
+Confirmed by users
+= Cartucho de placa preta com etiqueta Turbo 500 in 1 e TURBO-ED escrito na placa
+Cartridge with a black board, a Turbo 500 in 1 label and TURBO-ED printed on the board
+= Placa preta, “Turbo 500 in 1”
+Black board, “Turbo 500 in 1”
+= Quem tem contou que funciona. Nós não testamos este modelo.
+Owners told us it works. We have not tested this model ourselves.
+= Cartucho de placa preta com capa transparente, TURBO em letras douradas e TURBO V1.9 escrito na placa
+Cartridge with a black board, a clear shell, TURBO in gold letters and TURBO V1.9 printed on the board
+= Capa transparente, “TURBO” dourado
+Clear shell, gold “TURBO”
+= Na placa está escrito <b>TURBO V1.8</b> ou <b>V1.9</b>. Nós não testamos este modelo.
+The board says <b>TURBO V1.8</b> or <b>V1.9</b>. We have not tested this model ourselves.
+= Antes de usar estes, leia
+Read this before using these
+= Ainda não testado
+Not tested yet
+= Cartucho de placa preta com etiqueta GT em letras laranja
+Cartridge with a black board and a GT label in orange letters
+= Placa preta, “GT”
+Black board, “GT”
+= Dá para experimentar. Confira a versão na tela e <1>siga o teste</1>.
+You can try it. Check the version on screen and <1>follow the test</1>.
+= Não deve funcionar
+Should not work
+= Cartucho de placa verde, com TURBO-ED v2.5 escrito na placa
+Cartridge with a green board and TURBO-ED v2.5 printed on it
+= Placa verde, “TURBO-ED v2.5”
+Green board, “TURBO-ED v2.5”
+= O sistema dele é o <b>Turbo EverDrive V2</b>. Por dentro é outro cartucho. O PRO e o CORE também não devem funcionar.
+Its system is the <b>Turbo EverDrive V2</b>, a different cartridge inside. The PRO and the CORE should not work either.
+= A foto e a placa só ajudam a reconhecer. O que vale é a versão que aparece na tela.
+The photo and the board only help you recognize it. What counts is the version shown on screen.
+= O que está escrito na placa?
+What is printed on the board?
+= em placa preta: bom sinal
+on a black board: good sign
+= TURBO V1.8 ou V1.9
+TURBO V1.8 or V1.9
+= bom sinal
+good sign
+= em placa verde: não deve funcionar
+on a green board: should not work
+= Minha versão é outra. Posso testar?
+My version is different. Can I test it?
+= Sim. Você põe só um arquivo no cartão e vê se ele abre. Se não abrir, é só apagar.
+Yes. You put a single file on the card and see if it opens. If it doesn't, just delete it.
+= Copie o microSD inteiro para o computador.
+Copy the whole microSD to your computer.
+= Ponha só o arquivo <code>!MENU PCEPLUS.PCE</code> no cartão, fora das pastas.<br><1>Baixar só o menu para o teste</1>
+Put only the file <code>!MENU PCEPLUS.PCE</code> on the card, outside any folder.<br><1>Download just the menu for the test</1>
+= Ligue o console. No menu original, escolha <b>!MENU PCEPLUS</b> e aperte <b>RUN</b>.
+Turn on the console. In the original menu, choose <b>!MENU PCEPLUS</b> and press <b>RUN</b>.
+= Veja se a lista de jogos aparece. Se aparecer, abra um jogo.
+See if the game list appears. If it does, open a game.
+= A lista e o jogo abriram
+The list and the game opened
+= Funciona no seu. <1>Conte para nós</1> qual é a versão, para ajudar outras pessoas.
+It works on yours. <1>Tell us</1> which version you have, to help other people.
+= Tela preta ou um aviso
+Black screen or a warning
+= Desligue, apague o arquivo do cartão e siga usando o menu original.
+Turn it off, delete the file from the card and keep using the original menu.
+= Antes de abrir o primeiro jogo, o PCE-PLUS confere o cartucho. Se não for o que ele espera, mostra “Cartucho fora do esperado.” e “Nada foi gravado.” e para ali.
+Before opening the first game, PCE-PLUS checks the cartridge. If it isn't what it expects, it says the cartridge data is unexpected and that nothing was written, and stops there. In this test the menu starts in Portuguese (“Cartucho fora do esperado”).
+= Em outras versões, o teste é por sua conta: a conferência ajuda, mas não garante. Se a tela mostrar “Turbo EverDrive V2”, é outro cartucho e o teste não vale a pena.
+On other versions, you test at your own risk: the check helps, but it is no guarantee. If the screen says “Turbo EverDrive V2”, it is a different cartridge and the test isn't worth it.
+= Como instalar, passo a passo
+How to install, step by step
+= Estes passos põem o PCE-PLUS no microSD. Escolha um passo para ver a tela e o que fazer se aparecer alguma mensagem.
+These steps put PCE-PLUS on the microSD. Pick a step to see the screen and what to do if a message appears.
+= Passos da instalação
+Installation steps
+= <i>1</i><span><1>Copie o cartão para o computador</1>Encaixe o microSD e copie tudo o que há nele para uma pasta.</span>
+<i>1</i><span><1>Copy the card to your computer</1>Insert the microSD and copy everything on it to a folder.</span>
+= <i>2</i><span><1>Abra o microSD no site</1>No Chrome ou no Edge, clique em <b>Abrir o microSD</b> e escolha o cartão inteiro, não uma pasta dentro dele.</span>
+<i>2</i><span><1>Open the microSD on the site</1>In Chrome or Edge, click <b>Open the microSD</b> and choose the whole card, not a folder inside it.</span>
+= <i>3</i><span><1>Dê a permissão</1>O navegador pergunta se o site pode editar o cartão. Aceite.</span>
+<i>3</i><span><1>Give permission</1>The browser asks if the site may edit the card. Accept.</span>
+= <i>4</i><span><1>Copie o menu</1>Marque que já copiou o cartão e clique em <b>Copiar o menu para o cartão</b>.</span>
+<i>4</i><span><1>Copy the menu</1>Tick that you have already copied the card and click <b>Copy the menu to the card</b>.</span>
+= <i>5</i><span><1>Prepare os jogos</1>Clique em <b>Preparar os jogos</b> e espere. Depois, clique em <b>Gravar no cartão</b>.</span>
+<i>5</i><span><1>Prepare the games</1>Click <b>Prepare the games</b> and wait. Then click <b>Save to the card</b>.</span>
+= <i>6</i><span><1>Escolha o tema</1>Escolha as cores e os sons e clique em <b>Gravar tema e sons</b>.</span>
+<i>6</i><span><1>Choose the theme</1>Choose colors, sounds and language, and click <b>Save these settings</b>.</span>
+= <i>7</i><span><1><2>Ejete e ligue o console</2><3>Copie o instalador e ejete</3></1><4>Ejete o cartão no computador antes de tirar. Depois, ponha no cartucho.</4><5>Na tela <b>Pronto</b>, marque a opção e clique em <b>Copiar o instalador</b>. Se não quiser instalar, pule. Depois, ejete o cartão e ponha no cartucho.</5></span>
+<i>7</i><span><1><2>Eject and turn on the console</2><3>Copy the installer and eject</3></1><4>Eject the card on the computer before removing it. Then put it in the cartridge.</4><5>On the <b>Done</b> screen, tick the box and click <b>Copy the installer</b>. If you don't want to install, skip it. Then eject the card and put it in the cartridge.</5></span>
+= Passo 1 de 7: Copie o cartão para o computador
+Step 1 of 7: Copy the card to your computer
+= Encaixe o microSD e copie tudo o que há nele para uma pasta.
+Insert the microSD and copy everything on it to a folder.
+= Seu computador
+Your computer
+= Cópia do cartão
+Copy of the card
+= Mensagens e dúvidas
+Messages and questions
+= Por que copiar?
+Why copy it?
+= Se algo der errado, é só copiar tudo de volta.
+If something goes wrong, just copy everything back.
+= O computador quer formatar o cartão
+The computer wants to format the card
+= Não formate: isso apaga tudo. Tire o cartão, encaixe de novo e tente outro leitor.
+Don't format it: that erases everything. Remove the card, insert it again and try another reader.
+= Passo 2 de 7: Abra o microSD no site
+Step 2 of 7: Open the microSD on the site
+= No Chrome ou no Edge, clique em <b>Abrir o microSD</b> e escolha o cartão inteiro, não uma pasta dentro dele.
+In Chrome or Edge, click <b>Open the microSD</b> and choose the whole card, not a folder inside it.
+= Página inicial com o botão Abrir o microSD destacado
+Home page with the Open the microSD button highlighted
+= “Não achei nenhum jogo”
+“I found no games”
+= Você escolheu uma pasta ou outro disco. Clique em <b>Abrir o microSD</b> de novo e escolha o cartão.
+You chose a folder or another disk. Click <b>Open the microSD</b> again and choose the card.
+= “Este navegador não grava direto no cartão”
+“This browser can't write straight to the card”
+= Dá para seguir. No fim, você baixa os arquivos e copia para o cartão.
+You can go on. At the end, you download the files and copy them to the card.
+= Posso usar o celular?
+Can I use my phone?
+= No Android, sim: um usuário instalou pelo Chrome, com o microSD num adaptador USB. No iPhone, use um computador.
+On Android, yes: a user installed it with Chrome and the microSD in a USB adapter. On iPhone, use a computer.
+= Passo 3 de 7: Dê a permissão
+Step 3 of 7: Give permission
+= O navegador pergunta se o site pode editar o cartão. Aceite.
+The browser asks if the site may edit the card. Accept.
+= Janela do navegador
+Browser window
+= Permitir que este site edite os arquivos de “PC ENGINE”?
+Let this site edit files in “PC ENGINE”?
+= O site vai poder ver e gravar arquivos nesta pasta.
+The site will be able to see and save files in this folder.
+= <span>Cancelar</span><1>Editar arquivos</1>
+<span>Cancel</span><1>Edit files</1>
+= Desenho para exemplo. O texto muda conforme o navegador.
+Example drawing. The text changes from browser to browser.
+= “O navegador não deu permissão para gravar”
+“The browser did not allow saving”
+= Clique no botão de novo e escolha <b>Editar arquivos</b> ou <b>Permitir</b>.
+Click the button again and choose <b>Edit files</b> or <b>Allow</b>.
+= O Mac pergunta sobre um “volume removível”
+The Mac asks about a “removable volume”
+= É o microSD. Permita o acesso.
+That is the microSD. Allow access.
+= É seguro?
+Is it safe?
+= Sim. O site grava só o menu e a pasta PCEPLUS. Nenhum arquivo sai do computador.
+Yes. The site only writes the menu and the PCEPLUS folder. No file leaves your computer.
+= Passo 4 de 7: Copie o menu
+Step 4 of 7: Copy the menu
+= Marque que já copiou o cartão e clique em <b>Copiar o menu para o cartão</b>.
+Tick that you have already copied the card and click <b>Copy the menu to the card</b>.
+= Tela do passo 1, com o botão Copiar o menu para o cartão destacado
+Step 1 screen, with the Copy the menu to the card button highlighted
+= O botão está apagado
+The button is greyed out
+= Falta marcar que você já copiou o cartão para o computador.
+You still have to tick that you copied the card to your computer.
+= “Há uma versão nova do menu”
+“There is a new menu version”
+= O cartão já tem o PCE-PLUS. Clique em <b>Atualizar</b>: favoritos e save states continuam lá.
+The card already has PCE-PLUS. Click <b>Update</b>: favorites and save states stay there.
+= Não sei se o meu cartucho serve
+I don't know if my cartridge works
+= Veja a <1>lista dos já testados</1>. O PCE-PLUS não troca o menu do cartucho.
+See the <1>list of tested ones</1>. PCE-PLUS does not replace the cartridge's menu.
+= “Este cartão parece ser de um Turbo EverDrive V2”
+“This card seems to be from a Turbo EverDrive V2”
+= Pare e confira <1>se o seu cartucho serve</1>.
+Stop and check <1>if your cartridge works</1>.
+= “O cartão não aceita gravação agora”
+“The card can't be written to right now”
+= Veja a trava do adaptador e feche outros programas que usem o cartão.
+Check the lock on the adapter and close other programs that use the card.
+= Passo 5 de 7: Prepare os jogos
+Step 5 of 7: Prepare the games
+= Clique em <b>Preparar os jogos</b> e espere. Depois, clique em <b>Gravar no cartão</b>.
+Click <b>Prepare the games</b> and wait. Then click <b>Save to the card</b>.
+= Tela do passo 2, com o botão Gravar no cartão destacado
+Step 2 screen, with the Save to the card button highlighted
+= Está demorando
+It is taking long
+= É normal com muitos jogos. Deixe a página aberta. Se parar, o que já veio fica guardado.
+That is normal with many games. Keep the page open. If it stops, what has already arrived is kept.
+= “A internet falhou”
+“The internet connection failed”
+= Clique em <b>Continuar a busca</b> ou grave assim mesmo e volte outro dia.
+Click <b>Continue the search</b>, or save it as it is and come back another day.
+= “O cartão está cheio”
+“The card is full”
+= Libere uns 200 MB e tente de novo. O que já estava nele continua lá.
+Free up about 200 MB and try again. What was on it is still there.
+= “O cartão não respondeu”
+“The card did not respond”
+= Veja se ele continua encaixado e abra-o de novo no site.
+Check that it is still inserted and open it again on the site.
+= Passo 6 de 7: Escolha o tema
+Step 6 of 7: Choose the theme
+= Escolha as cores e os sons e clique em <b>Gravar tema e sons</b>.
+Choose colors, sounds and language, and click <b>Save these settings</b>.
+= Tela do passo 3, com os três temas e o botão Gravar tema e sons destacado
+Step 3 screen, with the three themes and the Save these settings button highlighted
+= Posso mudar depois?
+Can I change it later?
+= Sim, aqui ou no console: aperte <b>SELECT</b> na lista de jogos.
+Yes, here or on the console: press <b>SELECT</b> in the game list.
+= Passo 7 de 7: <1>Ejete e ligue o console</1><2>Copie o instalador e ejete</2>
+Step 7 of 7: <1>Eject and turn on the console</1><2>Copy the installer and eject</2>
+= <1>Ejete o cartão no computador antes de tirar. Depois, ponha no cartucho.</1><2>Na tela <b>Pronto</b>, marque a opção e clique em <b>Copiar o instalador</b>. Se não quiser instalar, pule. Depois, ejete o cartão e ponha no cartucho.</2>
+<1>Eject the card on the computer before removing it. Then put it in the cartridge.</1><2>On the <b>Done</b> screen, tick the box and click <b>Copy the installer</b>. If you don't want to install, skip it. Then eject the card and put it in the cartridge.</2>
+= Tela final, com o resumo e a caixa que copia o instalador
+Final screen, with the summary and the box that copies the installer
+= Para ele abrir sozinho ao ligar
+To have it open by itself at power-on
+= A caixa do instalador fica logo abaixo do resumo. Veja o risco e como funciona em <1>Abrir ao ligar</1>. Se preferir, use sem instalar.
+The installer box is right below the summary. See the risk and how it works in <1>Start at power-on</1>. If you prefer, use it without installing.
+= “Falta baixar e copiar”
+“Now download and copy”
+= Seu navegador não grava direto. Clique em <b>Baixar os arquivos</b> e siga a explicação da tela.
+Your browser can't write to the card. Click <b>Download the files</b> and follow the explanation on screen.
+= “Pronto, o cartão está atualizado”
+“Done, the card is up to date”
+= <1>Terminou. Veja abaixo <2>como abrir no console</2>.</1><3>O cartão está pronto. Se copiou o instalador, siga os <4>passos no console</4>. Se não, veja <5>como abrir pelo microSD</5>.</3>
+<1>All done. See below <2>how to open it on the console</2>.</1><3>The card is ready. If you copied the installer, follow the <4>steps on the console</4>. If not, see <5>how to open it from the microSD</5>.</3>
+= Tela preta no console
+Black screen on the console
+= Desligue e ligue. Se repetir, veja a <1>ajuda</1>.
+Turn it off and on. If it happens again, see the <1>help</1>.
+= Passo anterior
+Previous step
+= Próximo passo
+Next step
+= <1>Agora, no console</1><2>Se você não instalar no cartucho</2>
+<1>Now, on the console</1><2>If you don't install it in the cartridge</2>
+= <b>Ligue o console.</b> Aparece o menu original do cartucho.
+<b>Turn on the console.</b> The cartridge's original menu appears.
+= <b>Escolha !MENU PCEPLUS</b>, logo depois das pastas, e aperte <b>RUN</b>.
+<b>Choose !MENU PCEPLUS</b>, right after the folders, and press <b>RUN</b>.
+= <b>Pronto.</b> Escolha e abra os jogos pelo PCE-PLUS.
+<b>That's it.</b> Choose and open your games in PCE-PLUS.
+= <1>É assim toda vez que você liga</1><2>Sem instalar, é assim toda vez</2>
+<1>You do this every time you turn it on</1><2>Without installing, you do this every time</2>
+= O menu original aparece primeiro.<1> Para ele abrir sozinho, veja <2>Abrir ao ligar</2>.</1>
+The original menu appears first.<1> To have PCE-PLUS open by itself, see <2>Start at power-on</2>.</1>
+= Para trocar de jogo sem desligar, aperte <b>SELECT + lado</b> e escolha <b>Sair para o menu</b>, nos jogos com save state. Nos outros, reinicie o console.
+To change games without turning it off, press <b>SELECT + left/right</b> and choose <b>Exit to the menu</b>, in games with save states. In the others, restart the console.
+= Último passo: abrir ao ligar
+Last step: start at power-on
+= Instale o PCE-PLUS no cartucho, e ele abre assim que você liga o console. O site copia o instalador para o microSD, e você instala pelo console. <b>Esta parte é nova e só foi testada em dois cartuchos.</b>
+Install PCE-PLUS in the cartridge, and it opens as soon as you turn the console on. The site copies the installer to the microSD, and you install it on the console. The installer's screens are in Portuguese, but the words you need are translated below. <b>This part is new and was only tested on two cartridges.</b>
+= O risco
+The risk
+= Isto grava na memória interna do cartucho. Testamos em dois cartuchos, os dois com OS Version 4, Firm. Version 1 e 31.07.2012. O menu original não é apagado, mas não há garantia: você decide.
+This writes to the cartridge's internal memory. We tested it on two cartridges, both with OS Version 4, Firm. Version 1 and 31.07.2012. The original menu is not erased, but there is no guarantee: it is your decision.
+= Dá para desligar depois
+You can turn it off later
+= Para abrir o menu original uma vez, ligue o console segurando o botão <b>II</b>. Para ele deixar de abrir sozinho, abra o <b>!INSTALAR</b> e segure o botão <b>II</b> por 3 segundos: “Abrir ao ligar” muda para <b>NAO</b>.
+To open the original menu once, turn the console on while holding button <b>II</b>. To stop PCE-PLUS from opening by itself, open <b>!INSTALAR</b> and hold button <b>II</b> for 3 seconds: “Abrir ao ligar” (start at power-on) changes to <b>NAO</b> (no).
+= Favoritos e save states ficam no microSD e não mudam.
+Favorites and save states are on the microSD and don't change.
+= <b>Prefere não instalar?</b> Não precisa. O PCE-PLUS funciona só pelo microSD: ao ligar, aparece o menu original, e você abre o <b>!MENU PCEPLUS</b> por ele.
+<b>Rather not install?</b> You don't have to. PCE-PLUS works from the microSD alone: when you turn the console on, the original menu appears, and you open <b>!MENU PCEPLUS</b> from it.
+= <b>De onde vem o instalador?</b> Clique em <b>Abrir o microSD</b>, no alto da página, e siga os passos. Ele é copiado no fim, na tela <b>Pronto</b>, mesmo se você já usa o PCE-PLUS.
+<b>Where does the installer come from?</b> Click <b>Open the microSD</b>, at the top of the page, and follow the steps. It is copied at the end, on the <b>Done</b> screen, even if you already use PCE-PLUS.
+= <b>Já instalou no cartucho e saiu uma versão nova?</b> Veja <1>como atualizar</1>.
+<b>Already installed it and there is a new version?</b> See <1>how to update</1>.
+= Depois, no console
+Then, on the console
+= Voltar à tela Pronto
+Back to the Done screen
+= <b>Não desligue o console</b> enquanto aparecer “Gravando” ou “Conferindo”.
+<b>Don't turn the console off</b> while you see “Gravando” (writing) or “Conferindo” (checking).
+= <b>Teste a saída de segurança.</b> Com o console desligado, segure os botões <b>I</b> e <b>II</b> do controle ao mesmo tempo. Sem soltar, ligue o console. Tem de abrir um menu com faixas verdes: é por ele que você volta se algo der errado. <b>Não abriu? Pare aqui e não instale.</b> Continue usando pelo microSD: <1>veja como abrir sem instalar</1>.
+<b>Test the safety exit.</b> With the console off, hold buttons <b>I</b> and <b>II</b> on the controller together. Without letting go, turn the console on. A menu with green stripes must open: that is your way back if something goes wrong. <b>It didn't open? Stop here and don't install.</b> Keep using it from the microSD: <1>see how to open it without installing</1>.
+= Desligue o console e ligue de novo, sem apertar nada. No menu original, escolha <b>!INSTALAR</b> com o direcional e aperte o botão <b>RUN</b>. Espere o instalador conferir o cartucho. Só continue se aparecer <b>CERTO</b> nas três primeiras linhas.
+Turn the console off and on again without pressing anything. In the original menu, choose <b>!INSTALAR</b> with the d-pad and press <b>RUN</b>. Wait for the installer to check the cartridge. Only go on if the first three lines say <b>CERTO</b> (correct).
+= Tela do instalador com as três primeiras linhas em CERTO
+Installer screen with CERTO on the first three lines
+= Segure o botão <b>I</b> do controle por 3 segundos, até a gravação começar. Espere sem desligar o console. Quando aparecer <b>PRONTO</b>, o PCE-PLUS já está no cartucho, mas <b>ainda não acabou</b>: a linha “Abrir ao ligar” continua em <b>NAO</b>. Siga para o passo 4.
+Hold button <b>I</b> on the controller for 3 seconds, until it starts writing. Wait without turning the console off. When <b>PRONTO</b> (done) appears, PCE-PLUS is in the cartridge, but <b>you are not finished yet</b>: the “Abrir ao ligar” (start at power-on) line still says <b>NAO</b> (no). Go on to step 4.
+= Tela do instalador com PRONTO, mas Abrir ao ligar ainda em NAO
+Installer screen with PRONTO, but Abrir ao ligar still on NAO
+= Solte o botão <b>I</b>. Depois, segure o botão <b>I</b> de novo por 3 segundos e espere. A linha “Abrir ao ligar” muda para <b>SIM</b>. Agora, sim, está instalado.
+Let go of button <b>I</b>. Then hold button <b>I</b> for 3 seconds again and wait. The “Abrir ao ligar” line changes to <b>SIM</b> (yes). Now it is installed.
+= Tela do instalador com PRONTO e Abrir ao ligar em SIM
+Installer screen with PRONTO and Abrir ao ligar on SIM
+= Desligue o console e ligue de novo, sem apertar nenhum botão. O PCE-PLUS abre sozinho.
+Turn the console off and on again without pressing any button. PCE-PLUS opens by itself.
+= <b>Faltou luz ou desligou no meio?</b> Ligue segurando o botão <b>II</b>. No menu original, abra o <b>!INSTALAR</b> e comece de novo.
+<b>Power cut, or turned off halfway?</b> Turn it on while holding button <b>II</b>. In the original menu, open <b>!INSTALAR</b> and start again.
+= <b>Apareceu outra mensagem?</b> Tire uma foto da tela e veja: <1>Este cartucho e diferente</1>, <2>PAROU: erro</2>, <3>tela preta ao ligar</3> ou <4>tela toda vermelha</4>.
+<b>Got another message?</b> Take a photo of the screen and see: <1>Este cartucho e diferente</1> (this cartridge is different), <2>PAROU: erro</2> (stopped: error), <3>black screen at power-on</3> or <4>all-red screen</4>.
+= Já instalou? Como atualizar
+Already installed? How to update
+= O PCE-PLUS que abre ao ligar fica no cartucho, e não muda quando você atualiza o cartão. Quando sair uma versão nova, atualize os dois.
+The PCE-PLUS that opens at power-on is in the cartridge, and doesn't change when you update the card. When a new version comes out, update both.
+= <b>Só copiou o instalador e nunca instalou?</b> Siga os <1>passos da primeira vez</1>. Eles começam pelo teste de segurança.
+<b>Copied the installer but never installed?</b> Follow the <1>first-time steps</1>. They start with the safety test.
+= 1. No computador
+1. On the computer
+= Abra o microSD aqui no site e clique em <b>Atualizar o menu e o instalador</b>. Siga até a tela <b>Pronto</b> e ejete o cartão.
+Open the microSD here on the site and click <b>Update the menu and the installer</b>. Go on to the <b>Done</b> screen and eject the card.
+= 2. No console
+2. On the console
+= Ligue o console. O PCE-PLUS abre. Na lista, escolha <b>!INSTALAR</b> e aperte o botão <b>I</b> para abrir a ficha. Em <b>Jogar</b>, aperte o botão <b>I</b> de novo.
+Turn on the console. PCE-PLUS opens. In the list, choose <b>!INSTALAR</b> and press button <b>I</b> to open its details. On <b>Play</b>, press button <b>I</b> again.
+= Segure o botão <b>I</b> do controle por 3 segundos, até a gravação começar. Espere aparecer <b>PRONTO</b>, sem desligar o console. Confira se a linha “Abrir ao ligar” está em <b>SIM</b>.
+Hold button <b>I</b> on the controller for 3 seconds, until it starts writing. Wait for <b>PRONTO</b> (done), without turning the console off. Check that the “Abrir ao ligar” line says <b>SIM</b> (yes).
+= Desligue o console e ligue de novo. Na lista, aperte <b>SELECT</b> para abrir o Menu e escolha <b>Sobre</b>. Confira se a versão é a nova.
+Turn the console off and on again. In the list, press <b>SELECT</b> to open the Menu and choose <b>About</b>. Check that it shows the new version.
+= <b>O PCE-PLUS não abriu ao ligar?</b> Abra o <b>!INSTALAR</b> pelo menu original e siga do segundo passo no console. Se “Abrir ao ligar” estiver em <b>NAO</b> no fim, solte e segure o botão <b>I</b> por mais 3 segundos.
+<b>PCE-PLUS didn't open at power-on?</b> Open <b>!INSTALAR</b> from the original menu and continue from the second step on the console. If “Abrir ao ligar” says <b>NAO</b> (no) at the end, let go and hold button <b>I</b> for another 3 seconds.
+= Dúvidas?
+Questions?
+= Saiu uma versão nova. Como atualizo?
+There is a new version. How do I update?
+= Pode estragar o cartucho?
+Can it damage my cartridge?
+= Quais são os botões?
+What are the buttons?
+= Como volto ao menu original?
+How do I go back to the original menu?
+= Por que um jogo não tem save state?
+Why does a game have no save state?
+= Apareceu uma tela preta. E agora?
+I got a black screen. Now what?
+= Ver todas as perguntas
+See all questions
+= Versões do menu
+Menu versions
+= Save state e menu dentro do jogo em mais 46 jogos, como Raiden, Neutopia II e Salamander.
+Save states and in-game menu in 46 more games, such as Raiden, Neutopia II and Salamander.
+= A ficha avisa quando o jogo não tem save state nem menu dentro do jogo.
+The game details now say when a game has no save state or in-game menu.
+= Primeira versão pública, com tudo o que as anteriores trouxeram.
+First public version, with everything from the earlier ones.
+= Versões anteriores
+Earlier versions
+= Cor nova: um vermelho mais fiel nos temas PCE Plus e Noite.
+New color: a truer red in the PCE Plus and Night themes.
+= Tela “Como usar”, com seis páginas de ajuda.
+“How to use” screen, with six pages of help.
+= Sons no menu e correção do jogo Tower of Druaga.
+Menu sounds, and a fix for Tower of Druaga.
+= Escolha entre português e inglês.
+Choose between Portuguese and English.
+= Cartão aberto:
+Card open:
+= Abrir outro cartão
+Open another card
+= Passos
+Steps
+= 1. Menu
+1. Menu
+= 2. Capas
+2. Box art
+= 3. Tema e sons
+3. Theme and sounds
+= Pronto
+Done
+= <b>Este cartão tem o instalador.</b> O PCE-PLUS que abre ao ligar fica no cartucho e é atualizado à parte: o site copia o instalador novo, e no fim mostra o que fazer no console.
+<b>This card has the installer.</b> The PCE-PLUS that opens at power-on is in the cartridge and is updated separately: the site copies the new installer, and at the end shows what to do on the console.
+= Copiar o menu para o cartão
+Copy the menu to the card
+= O PCE-PLUS vai para o microSD como se fosse um jogo. Este passo não grava nada no cartucho.
+PCE-PLUS goes on the microSD as if it were a game. This step writes nothing to the cartridge.
+= Este cartão parece ser de um Turbo EverDrive <b>V2</b>. Por dentro é outro cartucho, e o PCE-PLUS não foi feito para ele.
+This card seems to be from a Turbo EverDrive <b>V2</b>. It is a different cartridge inside, and PCE-PLUS was not made for it.
+= Não sabe se o seu cartucho serve? <1>Veja os cartuchos já testados</1>
+Not sure your cartridge works? <1>See the tested cartridges</1>
+= <b>Já copiei o microSD inteiro para o computador.</b> É o que garante voltar atrás.
+<b>I have copied the whole microSD to my computer.</b> That is what lets you go back.
+= Continuar sem mudar
+Continue without changes
+= Só quero o Abrir ao ligar
+I only want Start at power-on
+= Marque que já copiou o cartão para continuar.
+Tick that you have copied the card to continue.
+= Outras versões do menu
+Other menu versions
+= Você pode voltar a uma versão anterior. Seus favoritos e save states continuam no cartão.<1> Isto troca só o menu do cartão, não o que está no cartucho.</1>
+You can go back to an earlier version. Your favorites and save states stay on the card.<1> This only changes the menu on the card, not the one in the cartridge.</1>
+= Tela Como usar, com os botões do menu
+How to use screen, with the menu buttons
+= Capas, fichas, trapaças e save state
+Box art, details, cheats and save states
+= Encontrei <1></1> no cartão. O site reconhece cada um, prepara as fichas, as trapaças e o save state, e busca as capas num acervo público. Nenhum jogo sai do seu computador.
+I found <1></1> on the card. The site recognizes each one, prepares the details, cheats and save states, and gets box art from a public collection. No game leaves your computer.
+= <b>Já usava o PCE-PLUS antes da v1.02?</b> Prepare os jogos de novo: mais 46 aceitam save state. As capas, os favoritos e os save states que já estão no cartão continuam.
+<b>Were you using PCE-PLUS before v1.02?</b> Prepare the games again: 46 more now support save states. The box art, favorites and save states already on the card stay.
+= Preparar os jogos
+Prepare the games
+= Continuar sem preparar
+Continue without preparing
+= Deixe esta página aberta. Se você parar, o que já veio fica guardado.
+Keep this page open. If you stop, what has already arrived is kept.
+= Jogos conferidos
+Games checked
+= Parar
+Stop
+= O menu do cartão é antigo e não entende o arquivo novo dos save states. Atualize o menu no passo 1 antes de gravar.
+The menu on the card is old and can't read the new save state file. Update the menu in step 1 before saving.
+= Gravar no cartão
+Save to the card
+= Continuar a busca
+Continue the search
+= Seus jogos
+Your games
+= Clique em um jogo para trocar a capa.
+Click a game to change its box art.
+= Procurar um jogo
+Find a game
+= Quais jogos mostrar
+Which games to show
+= Todos os jogos
+All games
+= Só os sem capa
+Only without box art
+= Só os com capa
+Only with box art
+= Nenhum jogo aqui. Mude a busca ou o filtro.
+No games here. Change the search or the filter.
+= Gravar as capas trocadas
+Save the changed box art
+= Tema e sons
+Theme, sounds and language
+= É assim que o menu vai aparecer. Também dá para trocar no console: aperte SELECT na lista.
+This is how the menu will look. You can also change it on the console: press SELECT in the list.
+= Tema
+Theme
+= Noite
+Night
+= Sons do menu ligados
+Menu sounds on
+= Gravar tema e sons
+Save these settings
+= Resumo
+Summary
+= Você trocou capas e ainda não gravou. <1>Voltar às capas</1>
+You changed box art and haven't saved it yet. <1>Back to box art</1>
+= <b>Ainda não instalou no cartucho?</b> Não siga estes passos: comece pelos <1>passos da primeira vez</1>.
+<b>Never installed it in the cartridge?</b> Don't follow these steps: start with the <1>first-time steps</1>.
+= Ejete o cartão no computador antes de tirar e ponha no cartucho.
+Eject the card on the computer before removing it, and put it in the cartridge.
+= Ligue o console e, na lista do PCE-PLUS, abra o <b>!INSTALAR</b>.
+Turn on the console and, in the PCE-PLUS list, open <b>!INSTALAR</b>.
+= Segure o botão <b>I</b> do controle por 3 segundos e espere <b>PRONTO</b>, sem desligar.
+Hold button <b>I</b> on the controller for 3 seconds and wait for <b>PRONTO</b> (done), without turning it off.
+= Confira se “Abrir ao ligar” está em <b>SIM</b>. Desligue e ligue o console.
+Check that “Abrir ao ligar” (start at power-on) says <b>SIM</b> (yes). Turn the console off and on.
+= Antes de gravar, o instalador confere o cartucho. Se for diferente, ele avisa e não grava nada.
+Before writing, the installer checks the cartridge. If it is different, it tells you and writes nothing.
+= <b>Entendi que isto grava na memória interna do cartucho</b> e que não há garantia.
+<b>I understand that this writes to the cartridge's internal memory</b> and that there is no guarantee.
+= Já instalei uma versão antiga: atualizar
+I installed an older version: update
+= <b>Prefere não instalar?</b> Não precisa. O PCE-PLUS já funciona pelo microSD: siga abaixo.
+<b>Rather not install?</b> You don't have to. PCE-PLUS already works from the microSD: carry on below.
+= Baixar os arquivos
+Download the files
+= Abra o arquivo baixado. Dentro há uma ou duas pastas numeradas.
+Open the downloaded file. Inside are one or two numbered folders.
+= Copie o que está <b>dentro</b> de cada pasta para o lugar que o nome dela diz. Se o computador perguntar, substitua os arquivos.
+Copy what is <b>inside</b> each folder to the place its name says. If the computer asks, replace the files.
+= <b>Não troque a pasta PCEPLUS inteira</b> por outra: é nela que ficam seus favoritos e save states.
+<b>Don't replace the whole PCEPLUS folder</b> with another one: it holds your favorites and save states.
+= Ejete o cartão antes de tirar.
+Eject the card before removing it.
+= Ponha o cartão no cartucho. Antes de ligar o console, abra as <1>instruções do instalador</1>.
+Put the card in the cartridge. Before turning on the console, open the <1>installer instructions</1>.
+= Agora
+Now
+= Ejete o cartão no computador antes de tirar.
+Eject the card on the computer before removing it.
+= Ponha o cartão no cartucho<1> e ligue o console</1>.
+Put the card in the cartridge<1> and turn on the console</1>.
+= No menu original, escolha <b>!MENU PCEPLUS</b>, logo depois das pastas, e aperte <b>RUN</b>.
+In the original menu, choose <b>!MENU PCEPLUS</b>, right after the folders, and press <b>RUN</b>.
+= Antes de ligar o console, abra as <1>instruções do instalador</1>.
+Before turning on the console, open the <1>installer instructions</1>.
+= <b>Ao ligar, aparece o menu original.</b> É normal. Abra o <b>!MENU PCEPLUS</b> por ele toda vez que ligar o console.
+<b>The original menu appears at power-on.</b> That is normal. Open <b>!MENU PCEPLUS</b> from it every time you turn the console on.
+= Concluir
+Finish
+= Primeira tela do PCE-PLUS
+First screen of PCE-PLUS
+= Outras capas do acervo
+Other box art in the collection
+= Usar uma imagem do computador
+Use an image from my computer
+= Usar esta capa
+Use this box art
+= Cancelar
+Cancel
+= Ajuda do PCE-PLUS
+PCE-PLUS help
+= Perguntas e respostas sobre o PCE-PLUS: como começar, botões, save state, trapaças, capas e problemas.
+Questions and answers about PCE-PLUS: getting started, buttons, save states, cheats, box art and problems.
+= <1>Início</1><2>Ajuda</2><3>GitHub</3>
+<1>Home</1><2>Help</2><3>GitHub</3>
+= Como podemos ajudar?
+How can we help?
+= Dúvidas sobre o menu, o save state, as capas e este site. Algo deu errado? <1>Reporte um problema</1>.
+Questions about the menu, save states, box art and this site. Did something go wrong? <1>Report a problem</1>.
+= Digite uma palavra, como capa ou favorito
+Type a word, such as cheat or favorite
+= Procurar nas perguntas
+Search the questions
+= Assunto
+Topic
+= Começar
+Getting started
+= Serve no meu cartucho?
+Does it work on my cartridge?
+= Ligue o console e, no menu original, aperte <b>I</b>. O PCE-PLUS foi testado num console com um cartucho que mostra <b>OS Version 4</b>, <b>Firm. Version 1</b> e <b>Assembly Date 31.07.2012</b>.
+Turn on the console and, in the original menu, press <b>I</b>. PCE-PLUS was tested on a console with a cartridge that shows <b>OS Version 4</b>, <b>Firm. Version 1</b> and <b>Assembly Date 31.07.2012</b>.
+= Se a sua tela mostra outra versão, ninguém testou ainda. Você pode <1>fazer o teste</1>. O “Turbo EverDrive V2”, o PRO e o CORE são cartuchos diferentes por dentro e não devem funcionar.
+If your screen shows another version, nobody has tested it yet. You can <1>run the test</1>. The “Turbo EverDrive V2”, the PRO and the CORE are different cartridges inside and should not work.
+= <b>Uma pista:</b> placa preta com “TURBO-ED” escrito é um bom sinal. O modelo com a etiqueta “Turbo 500 in 1” também funciona, segundo usuários. O de capa transparente, com “TURBO” em letras douradas, também: na placa dele está escrito “TURBO V1.8” ou “TURBO V1.9”. Já a placa verde com “TURBO-ED v2.5” é o outro cartucho.
+<b>A hint:</b> a black board with “TURBO-ED” printed on it is a good sign. The model with the “Turbo 500 in 1” label also works, according to users. So does the clear-shell one with “TURBO” in gold letters: its board says “TURBO V1.8” or “TURBO V1.9”. The green board with “TURBO-ED v2.5” is the other cartridge.
+= Como ponho o PCE-PLUS no cartão?
+How do I put PCE-PLUS on the card?
+= Abra <1>a página inicial</1> no Chrome ou no Edge, no computador, clique em <b>Abrir o microSD</b> e escolha o cartão inteiro.
+Open <1>the home page</1> in Chrome or Edge on a computer, click <b>Open the microSD</b> and choose the whole card.
+= Siga os passos: menu, capas, tema e sons.<1> No fim, se quiser que ele abra ao ligar, copie também o instalador.</1>
+Follow the steps: menu, box art, theme and sounds.<1> At the end, if you want it to open at power-on, copy the installer too.</1>
+= Ejete o cartão no computador, ponha no cartucho e ligue o console.
+Eject the card on the computer, put it in the cartridge and turn on the console.
+= Como abro o PCE-PLUS no console?
+How do I open PCE-PLUS on the console?
+= Ligue o console. No menu original, escolha <b>!MENU PCEPLUS</b>, que fica logo depois das pastas, e aperte <b>RUN</b>. É preciso fazer isso cada vez que você liga o console.
+Turn on the console. In the original menu, choose <b>!MENU PCEPLUS</b>, right after the folders, and press <b>RUN</b>. You have to do this every time you turn the console on.
+= Se você instalou no cartucho, ele abre sozinho.
+If you installed it in the cartridge, it opens by itself.
+= Minha versão é outra. Como faço o teste?
+My version is different. How do I run the test?
+= Ponha só o arquivo <code>!MENU PCEPLUS.PCE</code> no cartão, fora das pastas.
+Put only the file <code>!MENU PCEPLUS.PCE</code> on the card, outside any folder.
+= No menu original, escolha esse arquivo e aperte <b>RUN</b>.
+In the original menu, choose that file and press <b>RUN</b>.
+= Se a lista aparecer, abra um jogo.
+If the list appears, open a game.
+= A lista e o jogo abriram? Funciona no seu cartucho. <1>Conte para nós</1>. Apareceu tela preta ou um aviso? Desligue, apague o arquivo e siga usando o menu original.
+Did the list and the game open? It works on your cartridge. <1>Tell us</1>. Got a black screen or a warning? Turn it off, delete the file and keep using the original menu.
+= Nessas versões, o teste é por sua conta. O menu confere o cartucho antes de abrir o primeiro jogo, mas isso não garante que nada dê errado.
+On those versions, you test at your own risk. The menu checks the cartridge before opening the first game, but that doesn't guarantee nothing will go wrong.
+= O PCE-PLUS não troca o menu do cartucho. Ele fica no microSD e abre como um jogo. Antes de abrir o primeiro jogo, confere o cartucho; se não for o esperado, avisa e para sem gravar.
+PCE-PLUS does not replace the cartridge's menu. It lives on the microSD and opens like a game. Before opening the first game, it checks the cartridge; if it isn't the expected one, it warns you and stops without writing.
+= Mesmo assim, é um projeto de fã, sem garantia, e só foi testado na versão mostrada em <1>Serve no meu cartucho?</1>.
+Even so, this is a fan project with no guarantee, and it was only tested on the version shown in <1>Does it work on my cartridge?</1>
+= <b>Se você instalar para abrir ao ligar, é diferente:</b> isso grava na memória interna do cartucho. Veja <1>o risco</1>.
+<b>Installing it to start at power-on is different:</b> that writes to the cartridge's internal memory. See <1>the risk</1>.
+= Por que o console não liga direto no PCE-PLUS?
+Why doesn't the console start straight in PCE-PLUS?
+= O menu original fica na memória interna do cartucho e aparece primeiro. <1>No uso normal</1><2>Sem instalar no cartucho</2>, o PCE-PLUS fica só no microSD e não mexe nela. Toda vez que ligar o console, escolha <b>!MENU PCEPLUS</b> e aperte <b>RUN</b>.
+The original menu is in the cartridge's internal memory and appears first. <1>In normal use</1><2>If you don't install it in the cartridge</2>, PCE-PLUS stays on the microSD and doesn't touch that memory. Every time you turn the console on, choose <b>!MENU PCEPLUS</b> and press <b>RUN</b>.
+= Para mudar isso, veja <1>O que é “Abrir ao ligar”?</1>
+To change that, see <1>What is “Start at power-on”?</1>
+= Reinicie o console: o menu original aparece. Para deixar de usar o PCE-PLUS, apague do cartão o arquivo <code>!MENU PCEPLUS.PCE</code>. Se também apagar a pasta <code>PCEPLUS</code>, você perde os favoritos e os save states.
+Restart the console: the original menu appears. To stop using PCE-PLUS, delete the file <code>!MENU PCEPLUS.PCE</code> from the card. If you also delete the <code>PCEPLUS</code> folder, you lose your favorites and save states.
+= Se você usa o Abrir ao ligar, ligue o console segurando <b>II</b>.
+If you use Start at power-on, turn the console on while holding <b>II</b>.
+= Abra o microSD no site. Se houver versão nova, ela aparece no primeiro passo. O aviso só aparece no site, porque o console não tem internet. Seus favoritos e save states continuam como estão.
+Open the microSD on the site. If there is a new version, it shows up in the first step. Only the site can tell you, because the console has no internet. Your favorites and save states stay as they are.
+= Se você usa o Abrir ao ligar, <1>atualize também o do cartucho</1>.
+If you use Start at power-on, <1>update the cartridge too</1>.
+= É pago? Vem com jogos?
+Does it cost anything? Does it come with games?
+= É gratuito. Não vem com jogos, e este projeto não ajuda a encontrá-los.
+It is free. It doesn't come with games, and this project doesn't help you find them.
+= Serve para jogos de CD?
+Does it work with CD games?
+= Não. O PCE-PLUS abre só jogos de cartão, em arquivos <code>.pce</code>.
+No. PCE-PLUS only opens HuCard games, in <code>.pce</code> files.
+= Abrir ao ligar
+Start at power-on
+= O que é “Abrir ao ligar”?
+What is “Start at power-on”?
+= É opcional, e só foi testado em dois cartuchos. O programa <b>!INSTALAR</b> copia o PCE-PLUS para uma área livre da memória do cartucho. Depois disso, o console abre direto nele. Sem isso, o PCE-PLUS funciona do mesmo jeito, aberto pelo menu original.
+It is optional, and was only tested on two cartridges. The <b>!INSTALAR</b> program copies PCE-PLUS to a free area of the cartridge's memory. After that, the console starts straight in it. Without it, PCE-PLUS works just the same, opened from the original menu.
+= Em que cartuchos posso instalar?
+Which cartridges can I install it on?
+= Testamos em dois, com OS Version 4, Firm. Version 1 e 31.07.2012. O instalador confere a memória antes de gravar. Se ela for diferente, ele para sem gravar nada e avisa.
+We tested two, with OS Version 4, Firm. Version 1 and 31.07.2012. The installer checks the memory before writing. If it is different, it tells you and stops without writing anything.
+= Abrir ao ligar pode estragar o cartucho?
+Can Start at power-on damage the cartridge?
+= O risco é pequeno, mas existe, porque isto grava na memória interna. O menu original não é apagado: o instalador só acrescenta um desvio numa parte vazia dele e confere tudo no fim.
+The risk is small, but it exists, because this writes to the internal memory. The original menu is not erased: the installer only adds a detour in an empty part of it, and checks everything at the end.
+= Se a energia cair no meio, ligue segurando o botão <b>II</b>. No menu original, abra o <b>!INSTALAR</b> e comece de novo. No simulador, o console sempre abriu um menu que funciona depois de uma queda. Num console de verdade, isso não foi testado. Não há garantia.
+If the power goes out halfway, turn it on while holding button <b>II</b>. In the original menu, open <b>!INSTALAR</b> and start again. In the simulator, the console always opened a working menu after a power cut. On a real console, this was not tested. There is no guarantee.
+= O que devo fazer antes de instalar?
+What should I do before installing?
+= Copie o microSD para o computador.
+Copy the microSD to your computer.
+= Com o console desligado, segure <b>I + II</b> e ligue. Tem de abrir um menu com faixas verdes. É a saída de segurança.
+With the console off, hold <b>I + II</b> and turn it on. A menu with green stripes must open. That is the safety exit.
+= Não abriu? Não instale e <1>conte para nós</1>.
+It didn't open? Don't install, and <1>tell us</1>.
+= Como abro o menu original depois?
+How do I open the original menu afterwards?
+= Ligue o console segurando <b>II</b>. Funciona sempre que você precisar.
+Turn the console on while holding <b>II</b>. It works whenever you need it.
+= Como desfaço?
+How do I undo it?
+= Abra o <b>!INSTALAR</b> e segure <b>II</b> por 3 segundos. “Abrir ao ligar” muda para <b>NAO</b>, e o console volta a abrir no menu original. A cópia do PCE-PLUS fica guardada na área livre e não atrapalha. Dá para ligar e desligar umas 40 vezes.
+Open <b>!INSTALAR</b> and hold <b>II</b> for 3 seconds. “Abrir ao ligar” (start at power-on) changes to <b>NAO</b> (no), and the console starts in the original menu again. The copy of PCE-PLUS stays in the free area and does no harm. You can turn it on and off about 40 times.
+= Posso apagar o !INSTALAR do cartão?
+Can I delete !INSTALAR from the card?
+= Pode, depois que a linha “Abrir ao ligar” mostrar <b>SIM</b> e o PCE-PLUS abrir sozinho. Apague só o arquivo <code>!INSTALAR.PCE</code>, pelo computador. O PCE-PLUS continua no cartucho e abre ao ligar.
+Yes, once the “Abrir ao ligar” line says <b>SIM</b> (yes) and PCE-PLUS opens by itself. Delete only the file <code>!INSTALAR.PCE</code>, on your computer. PCE-PLUS stays in the cartridge and opens at power-on.
+= Não apague o <code>!MENU PCEPLUS.PCE</code> nem a pasta <code>PCEPLUS</code>.
+Don't delete <code>!MENU PCEPLUS.PCE</code> or the <code>PCEPLUS</code> folder.
+= Você vai precisar do instalador de novo para <1>desfazer</1> ou para <2>atualizar o cartucho</2>. É só copiar outra vez pelo site, na tela <b>Pronto</b>.
+You will need the installer again to <1>undo it</1> or to <2>update the cartridge</2>. Just copy it again from the site, on the <b>Done</b> screen.
+= Se preferir, deixe no cartão. Abrir o instalador por engano não grava nada: é preciso segurar o botão por 3 segundos.
+If you prefer, leave it on the card. Opening the installer by mistake writes nothing: you have to hold the button for 3 seconds.
+= Atualizei o cartão. O do cartucho também atualiza?
+I updated the card. Is the cartridge updated too?
+= Não. O site copia o instalador novo junto com o menu. Depois, no console, abra o <b>!INSTALAR</b> e segure o botão <b>I</b> por 3 segundos. Veja o <1>passo a passo para atualizar</1>. Até lá, o console continua abrindo a versão antiga. Para saber a versão que abriu, veja <b>SELECT &gt; Sobre</b>.
+No. The site copies the new installer along with the menu. Then, on the console, open <b>!INSTALAR</b> and hold button <b>I</b> for 3 seconds. See the <1>steps to update</1>. Until then, the console keeps opening the old version. To see which version opened, go to <b>SELECT &gt; About</b>.
+= Apareceu “Este cartucho e diferente”
+I got “Este cartucho e diferente” (this cartridge is different)
+= Nada foi gravado. Não dá para instalar nele, mas você pode tentar usar o PCE-PLUS pelo microSD, com o <b>!MENU PCEPLUS</b>. Se puder, <1>mande uma foto da tela</1>: o código ajuda a conhecer esse cartucho.
+Nothing was written. You can't install on it, but you can try using PCE-PLUS from the microSD, with <b>!MENU PCEPLUS</b>. If you can, <1>send us a photo of the screen</1>: the code helps us learn about that cartridge.
+= Apareceu “PAROU: erro”
+I got “PAROU: erro” (stopped: error)
+= <b>Erro P:</b> o menu original leu mal o arquivo, e nada foi gravado. Desligue e ligue. No menu original, abra o <b>!MENU PCEPLUS</b> e, na lista dele, abra o <b>!INSTALAR</b>.
+<b>Error P:</b> the original menu misread the file, and nothing was written. Turn it off and on. In the original menu, open <b>!MENU PCEPLUS</b> and, in its list, open <b>!INSTALAR</b>.
+= <b>Outra letra:</b> tire uma foto da tela inteira, com a linha “Dados”, e desligue. Não tente de novo antes de <1>falar com a gente</1>.
+<b>Any other letter:</b> take a photo of the whole screen, including the “Dados” (data) line, and turn it off. Don't try again before <1>talking to us</1>.
+= Instalei e o console liga com a tela preta
+I installed it and the console starts with a black screen
+= Desligue, segure <b>II</b> e ligue: abre o menu original.
+Turn it off, hold <b>II</b> and turn it on: the original menu opens.
+= Não abriu? Segure <b>I + II</b> e ligue: abre o menu verde.
+It didn't open? Hold <b>I + II</b> and turn it on: the green menu opens.
+= Num deles, abra o <b>!MENU PCEPLUS</b> e, nele, o <b>!INSTALAR</b>. Segure <b>II</b> por 3 segundos para voltar ao que era.
+In either one, open <b>!MENU PCEPLUS</b> and, in it, <b>!INSTALAR</b>. Hold <b>II</b> for 3 seconds to go back to how it was.
+= A tela do instalador ficou toda vermelha
+The installer screen turned all red
+= O arquivo do instalador veio com defeito, e nada foi gravado. Desligue e copie o instalador de novo pelo site.
+The installer file is damaged, and nothing was written. Turn it off and copy the installer again from the site.
+= Na lista de jogos:
+In the game list:
+= Botão
+Button
+= Toque
+Press
+= Segurando
+Hold
+= Cima e baixo
+Up and down
+= escolhe
+choose
+= rola rápido
+scroll fast
+= Lados
+Left and right
+= muda a página
+change page
+= abre a ficha
+open the details
+= marca favorito
+mark as favorite
+= volta
+back
+= mostra favoritos
+show favorites
+= abre o menu
+open the menu
+= busca
+search
+= abre o último jogo
+open the last game
+= mostra recentes
+show recent games
+= No console, essa lista está em <b>SELECT &gt; Como usar</b>.
+On the console, this list is in <b>SELECT &gt; How to use</b>.
+= Como abro um jogo?
+How do I open a game?
+= Escolha o jogo e aperte <b>I</b> para ver a ficha. Nela, aperte <b>I</b> em <b>Jogar</b>, ou <b>RUN</b>. <b>II</b> volta para a lista.
+Choose the game and press <b>I</b> to see its details. There, press <b>I</b> on <b>Play</b>, or <b>RUN</b>. <b>II</b> goes back to the list.
+= Não desligue o console enquanto aparecer “Preparando...”.
+Don't turn the console off while you see “Preparing...”.
+= O que tem na ficha do jogo?
+What is in the game details?
+= As opções Jogar, Trapaças e Favorito, o aviso de save state, uma foto, o ano, os jogadores, o gênero, a produtora e a editora. O que ninguém informou não aparece.
+The Play, Cheats and Favorite options, the save state notice, a screenshot, the year, players, genre, developer and publisher. Anything nobody has documented is left out.
+= Como busco um jogo?
+How do I search for a game?
+= Na lista, segure <b>SELECT</b>. Escolha as letras com o direcional: <b>I</b> escreve, <b>II</b> apaga e <b>RUN</b> mostra a lista. Com duas letras, o menu já procura em todo o cartão. Sem letras, <b>II</b> fecha a busca.
+In the list, hold <b>SELECT</b>. Choose letters with the d-pad: <b>I</b> types, <b>II</b> erases and <b>RUN</b> shows the list. With two letters, the menu already searches the whole card. With no letters, <b>II</b> closes the search.
+= Como uso os favoritos?
+How do I use favorites?
+= Segure <b>I</b> em um jogo para marcar ou desmarcar. Segure <b>II</b> para ver todos. Cabem 128, e eles continuam lá depois de desligar.
+Hold <b>I</b> on a game to add or remove it. Hold <b>II</b> to see them all. There is room for 128, and they are still there after you turn the console off.
+= Como vejo os últimos jogos que abri?
+How do I see the last games I opened?
+= Segure <b>RUN</b> na lista. Aparecem os 16 últimos. Um toque curto em <b>RUN</b> abre direto o último jogo.
+Hold <b>RUN</b> in the list. The last 16 appear. A short press on <b>RUN</b> opens the last game right away.
+= Mudei um jogo de pasta. Perco o favorito?
+I moved a game to another folder. Do I lose the favorite?
+= Não, se o nome do arquivo continuar o mesmo: o menu procura o jogo no cartão inteiro. Se o arquivo foi apagado, aparece “Este jogo saiu do cartão.”.
+No, as long as the file name stays the same: the menu looks for the game on the whole card. If the file was deleted, you see “This game left the card.”
+= Como troco o tema, o idioma ou os sons?
+How do I change the theme, language or sounds?
+= Na lista, aperte <b>SELECT</b>. Vá até <b>Tema</b>, <b>Idioma</b> ou <b>Sons</b> e aperte <b>I</b>. São três temas, português ou inglês, e sons ligados ou desligados. A escolha fica guardada.
+In the list, press <b>SELECT</b>. Go to <b>Theme</b>, <b>Language</b> or <b>Sounds</b> and press <b>I</b>. If the menu is in Portuguese, look for <b>Idioma</b>: it means Language. There are three themes, English or Portuguese, and sounds on or off. Your choice is saved.
+= Por que o nome do jogo aparece cortado?
+Why is the game name cut off?
+= A lista divide a tela com a capa. O nome mais completo do jogo escolhido aparece embaixo.
+The list shares the screen with the box art. The fuller name of the selected game appears at the bottom.
+= Save state e trapaças
+Save states and cheats
+= Como guardo o jogo e volto depois?
+How do I save a game and come back later?
+= Durante o jogo:
+During the game:
+= <b>SELECT + cima</b> guarda o ponto;
+<b>SELECT + up</b> saves;
+= <b>SELECT + baixo</b> volta ao ponto;
+<b>SELECT + down</b> loads;
+= <b>SELECT + lado</b> abre o menu do jogo.
+<b>SELECT + left/right</b> opens the in-game menu.
+= Tela verde: guardou. Tela vermelha: não deu. O ponto continua guardado depois de desligar.
+Green screen: it was saved. Red screen: it failed. The save stays there after you turn the console off.
+= Quantos pontos posso guardar?
+How many saves can I keep?
+= Um por jogo. Guardar de novo troca o ponto anterior.
+One per game. Saving again replaces the previous one.
+= Como sei se um jogo tem save state?
+How do I know if a game has save states?
+= A ficha do jogo diz “Sem save state e menu no jogo” quando não tem. Quando tem, diz “sim, vazio” ou “guardado”. São 637 jogos com save state.
+The game details say “No save state or in-game menu” when it doesn't. When it does, they say “yes, empty” or “saved”. There are 637 games with save states.
+= Cada jogo foi testado antes de entrar na lista. Alguns ficaram de fora porque não voltaram certo no teste. Os maiores, de 1 MB ou mais, ocupam no cartucho o lugar de que o recurso precisa.
+Each game was tested before going on the list. Some were left out because they didn't come back correctly in the test. The largest ones, 1 MB or more, take up the space in the cartridge that this feature needs.
+= <b>Atualizou para a v1.02?</b> Ela traz mais 46 jogos, mas só depois de preparar o cartão: abra o microSD no site e, em <b>Capas</b>, clique em <b>Preparar os jogos</b>. Se o PCE-PLUS abre ao ligar, <1>atualize também o cartucho</1>.
+<b>Updated to v1.02?</b> It adds 46 games, but only after you prepare the card: open the microSD on the site and, in <b>Box art</b>, click <b>Prepare the games</b>. If PCE-PLUS opens at power-on, <1>update the cartridge too</1>.
+= Traduções e versões modificadas também contam como jogos diferentes, e nem todas estão na lista. Por isso, vale procurar outra versão do mesmo jogo.
+Translations and modified versions also count as different games, and not all of them are on the list. So it is worth trying another version of the same game.
+= Nesses jogos, o menu dentro do jogo também não abre. A partir da v1.01, a ficha do jogo avisa: “Sem save state e menu no jogo”.
+In those games, the in-game menu doesn't open either. Since v1.01, the game details tell you: “No save state or in-game menu”.
+= O que faz o menu dentro do jogo?
+What does the in-game menu do?
+= <b>SELECT + lado</b> abre quatro opções: continuar, guardar o save state, voltar ao save state e sair para a lista. Ele só existe nos jogos com save state. Se não abrir numa tela de carregamento, tente de novo um pouco depois.
+<b>SELECT + left/right</b> opens four options: continue, save state, load state and exit to the list. It only exists in games with save states. If it doesn't open on a loading screen, try again a little later.
+= Como saio de um jogo sem save state?
+How do I leave a game that has no save state?
+= Desligue e ligue o console. Se aparecer o menu original, abra o PCE-PLUS de novo por ele.
+Turn the console off and on. If the original menu appears, open PCE-PLUS from it again.
+= Como uso as trapaças?
+How do I use cheats?
+= Na ficha do jogo, vá até <b>Trapaças</b> e aperte <b>I</b>. Na lista, <b>I</b> liga ou desliga e <b>RUN</b> joga. Elas valem só para aquele jogo e são esquecidas quando você abre outro.
+In the game details, go to <b>Cheats</b> and press <b>I</b>. In the list, <b>I</b> turns them on or off and <b>RUN</b> plays. They work for that game only and are forgotten when you open another one.
+= Por que um jogo não tem trapaças?
+Why does a game have no cheats?
+= Uma trapaça feita para outra versão pode travar o jogo. Por isso, só entram as da versão exata do arquivo que está no seu cartão.
+A cheat made for another version can freeze the game. So only the ones for the exact version of the file on your card are included.
+= Liguei trapaças e o save state sumiu
+I turned on cheats and the save state is gone
+= Em alguns jogos não há espaço para os dois. Nesses, aparece “Sem save state” ao abrir com trapaças. Abra o jogo sem elas para o save state voltar.
+In some games there is no room for both. Those show “No save state” when you open them with cheats. Open the game without cheats to get save states back.
+= Capas
+Box art
+= De onde vêm as capas e os dados?
+Where do the box art and data come from?
+= Do <1>libretro-thumbnails</1> e do <2>libretro-database</2> (<3>CC BY-SA 4.0</3>), dois acervos públicos. A arte das capas pertence aos seus donos.
+From <1>libretro-thumbnails</1> and <2>libretro-database</2> (<3>CC BY-SA 4.0</3>), two public collections. The artwork belongs to its owners.
+= Por que alguns jogos ficam sem capa?
+Why do some games have no box art?
+= Demonstrações, músicas e alguns jogos não têm capa no acervo. No passo <b>2. Capas</b>, use o filtro <b>Só os sem capa</b> para ver quais são e clique no jogo para escolher uma.
+Demos, music files and some games have no box art in the collection. In step <b>2. Box art</b>, use the <b>Only without box art</b> filter to see which ones, and click a game to choose an image.
+= Posso trocar uma capa?
+Can I change a game's box art?
+= Sim. No passo <b>2. Capas</b>, clique no jogo, escolha outra capa do acervo ou uma imagem do computador e clique em <b>Usar esta capa</b>. No fim, clique no botão vermelho para gravar.
+Yes. In step <b>2. Box art</b>, click the game, choose another image from the collection or one from your computer, and click <b>Use this box art</b>. At the end, click the red button to save.
+= Renomeei um jogo e a capa sumiu
+I renamed a game and its box art is gone
+= A capa é achada pelo nome do arquivo. Abra o cartão no site e busque as capas de novo.
+Box art is found by file name. Open the card on the site and prepare the games again.
+= O ano ou a editora está diferente. Por quê?
+The year or publisher is different. Why?
+= Quando não há dados da versão exata, a ficha usa os do jogo de mesmo nome, que podem ser do lançamento em outro país.
+When there is no data for the exact version, the details come from the game with the same name, which may be the release in another country.
+= Quais navegadores funcionam?
+Which browsers work?
+= O Chrome e o Edge, no computador, gravam direto no microSD. No Android, <1>um usuário conseguiu pelo Chrome</1>. Nos outros, o site prepara os arquivos para você baixar e copiar para o cartão.
+Chrome and Edge, on a computer, write straight to the microSD. On Android, <1>a user managed it with Chrome</1>. In the others, the site prepares the files for you to download and copy to the card.
+= Dá para instalar pelo celular?
+Can I install it from my phone?
+= No Android, sim. Um usuário instalou pelo Chrome, com o microSD num adaptador USB ligado ao celular. Nós ainda não testamos, então prefira o computador se puder.
+On Android, yes. A user installed it with Chrome and the microSD in a USB adapter plugged into the phone. We haven't tested it ourselves yet, so use a computer if you can.
+= Abra o site no Chrome atualizado, toque em <b>Abrir o microSD</b> e escolha o cartão. Se aparecer que o navegador não consegue gravar no microSD, use um computador. No iPhone, o site não grava no cartão.
+Open the site in an up-to-date Chrome, tap <b>Open the microSD</b> and choose the card. If it says the browser can't write to the microSD, use a computer. On iPhone, the site can't write to the card.
+= Antes, copie o microSD inteiro para o celular ou para o computador. No fim, ejete o cartão nas configurações do celular antes de tirar o adaptador.
+First, copy the whole microSD to your phone or computer. At the end, eject the card in the phone's settings before removing the adapter.
+= Meus jogos são enviados para algum lugar?
+Are my games sent anywhere?
+= Não. O site lê e grava o cartão no seu próprio navegador. Nenhum arquivo do cartão sai do computador.
+No. The site reads and writes the card in your own browser. No file on the card leaves your computer.
+= Cada vez que o menu é instalado ou atualizado, o site só soma 1 a um contador de instalações. Ele não manda nada sobre você, o cartão ou os jogos. O contador fica num serviço de fora, o Abacus, que vê o endereço de internet de quem abre a página, como qualquer site.
+Each time the menu is installed or updated, the site only adds 1 to an install counter. It sends nothing about you, the card or the games. The counter is kept by an outside service, Abacus, which sees the internet address of whoever opens the page, like any site does.
+= O que fica gravado no cartão?
+What is saved on the card?
+= O menu, <code>!MENU PCEPLUS.PCE</code>, fora das pastas. O resto fica na pasta <code>PCEPLUS</code>:
+The menu, <code>!MENU PCEPLUS.PCE</code>, outside any folder. The rest is in the <code>PCEPLUS</code> folder:
+= <code>CAPAS.DAT</code>, <code>FICHAS.DAT</code> e <code>FOTOS.DAT</code>: capas, dados e fotos;
+<code>CAPAS.DAT</code>, <code>FICHAS.DAT</code> and <code>FOTOS.DAT</code>: box art, details and screenshots;
+= <code>TRAPACAS.DAT</code>: trapaças;
+<code>TRAPACAS.DAT</code>: cheats;
+= <code>ESTADOS.DAT</code>: quais jogos têm save state;
+<code>ESTADOS.DAT</code>: which games have save states;
+= <code>SALVOS.DAT</code> e <code>SALVOS2.DAT</code>: seus save states;
+<code>SALVOS.DAT</code> and <code>SALVOS2.DAT</code>: your save states;
+= <code>DADOS.DAT</code>: favoritos, recentes, tema, idioma e sons.
+<code>DADOS.DAT</code>: favorites, recent games, theme, language and sounds.
+= Posso apagar a pasta PCEPLUS?
+Can I delete the PCEPLUS folder?
+= Não apague: ela guarda os seus favoritos e save states. Ela não aparece na lista do PCE-PLUS, mas continua no cartão.
+Don't delete it: it holds your favorites and save states. It doesn't appear in the PCE-PLUS list, but it is still on the card.
+= Problemas
+Problems
+= Desligue e ligue o console. O menu original deve aparecer.
+Turn the console off and on. The original menu should appear.
+= Se a tela preta foi ao abrir o PCE-PLUS, apague o arquivo <code>!MENU PCEPLUS.PCE</code> do cartão e copie de novo.
+If the black screen came when opening PCE-PLUS, delete the file <code>!MENU PCEPLUS.PCE</code> from the card and copy it again.
+= Se continuar, siga com o menu original e <1>conte para nós</1>.
+If it goes on, use the original menu and <1>tell us</1>.
+= Se você usa o Abrir ao ligar, veja <1>Instalei e o console liga com a tela preta</1>.
+If you use Start at power-on, see <1>I installed it and the console starts with a black screen</1>.
+= “Cartucho fora do esperado.”
+“Unexpected cartridge data.”
+= O seu cartucho não é igual ao que o PCE-PLUS conhece. Ele parou antes de abrir o jogo, e nada foi gravado. Desligue, apague o arquivo do menu e siga com o menu original. Se puder, <1>conte para nós</1> qual é a versão.
+Your cartridge isn't the same as the one PCE-PLUS knows. It stopped before opening the game, and nothing was written. Turn it off, delete the menu file and use the original menu. If you can, <1>tell us</1> which version you have.
+= “Arrumando o menu...”
+“Arrumando o menu...” (fixing the menu)
+= O menu original às vezes lê errado um arquivo que ficou em pedaços no cartão. O PCE-PLUS percebe e se conserta sozinho. Espere terminar, sem desligar. Se ele pedir, copie o arquivo do menu para o cartão de novo.
+The original menu sometimes misreads a file that is stored in pieces on the card. PCE-PLUS notices and repairs itself. Wait for it to finish, without turning the console off. If it asks, copy the menu file to the card again.
+= O jogo travou
+The game froze
+= Desligue e ligue o console. Se havia trapaças ligadas, abra o jogo sem elas.
+Turn the console off and on. If cheats were on, open the game without them.
+= A tela ficou vermelha ao guardar
+The screen turned red when saving
+= O save state não foi guardado. Tente de novo em outro momento do jogo.
+The save state was not saved. Try again at another point in the game.
+= “Falta o arquivo DADOS.DAT.”
+“The file DADOS.DAT is missing.”
+= Sem esse arquivo, o menu abre os jogos, mas não guarda favoritos, recentes nem ajustes. Abra o cartão no site para pôr o arquivo de volta.
+Without this file, the menu opens games but can't keep favorites, recent games or settings. Open the card on the site to put the file back.
+= O menu não consegue ler o cartão
+The menu can't read the card
+= O cartão precisa estar no formato FAT32. Se for preciso formatar, copie tudo para o computador antes, porque formatar apaga o cartão.
+The card must be in FAT32 format. If you need to format it, copy everything to your computer first, because formatting erases the card.
+= Meu problema não está aqui
+My problem isn't here
+= Use <1>Reportar um problema</1>. O site monta a mensagem para você.
+Use <1>Report a problem</1>. The site writes the message for you.
+= Reportar um problema
+Report a problem
+= Escolha o que aconteceu. Primeiro mostramos o que costuma resolver. Se não der certo, o site monta a mensagem para você mandar.
+Choose what happened. First we show what usually fixes it. If that doesn't work, the site writes the message for you to send.
+= Conte no <1>GitHub</1>.
+Tell us on <1>GitHub</1>.
+= O que aconteceu?
+What happened?
+= Tela preta, ou o PCE-PLUS não abre
+Black screen, or PCE-PLUS doesn't open
+= O instalador, ou o PCE-PLUS não abre ao ligar
+The installer, or PCE-PLUS doesn't open at power-on
+= Um jogo não abre ou trava
+A game doesn't open or freezes
+= Save state ou menu no jogo
+Save state or in-game menu
+= Capas, fichas ou trapaças
+Box art, details or cheats
+= O site não abriu ou não gravou o cartão
+The site didn't open or didn't write the card
+= Meu cartucho é diferente
+My cartridge is different
+= Uma ideia ou outra coisa
+An idea or something else
+= Tente isto primeiro
+Try this first
+= Apague o arquivo <code>!MENU PCEPLUS.PCE</code> do cartão e copie de novo pelo site.
+Delete the file <code>!MENU PCEPLUS.PCE</code> from the card and copy it again from the site.
+= Tente abrir outra vez.
+Try opening it again.
+= <b>Instalou para abrir ao ligar?</b> Ligue segurando o botão <b>II</b>, para abrir o menu original. Veja <1>o que fazer</1>.
+<b>Installed it to start at power-on?</b> Turn it on while holding button <b>II</b>, to open the original menu. See <1>what to do</1>.
+= <b>Apareceu “PAROU: erro” com outra letra que não seja P?</b> Não tente de novo. Tire uma foto da tela inteira e desligue.
+<b>Got “PAROU: erro” (stopped: error) with a letter other than P?</b> Don't try again. Take a photo of the whole screen and turn it off.
+= O console liga com a tela preta
+The console starts with a black screen
+= A tela ficou toda vermelha
+The screen turned all red
+= Se a linha “Abrir ao ligar” está em <b>NAO</b>, solte o botão <b>I</b> e segure por mais 3 segundos.
+If the “Abrir ao ligar” (start at power-on) line says <b>NAO</b> (no), let go of button <b>I</b> and hold it for another 3 seconds.
+= Desligue e ligue o console.
+Turn the console off and on.
+= Abra o jogo sem trapaças.
+Open the game without cheats.
+= Tente abrir o mesmo jogo pelo menu original. Se também não abrir, o problema pode ser o arquivo do jogo.
+Try opening the same game from the original menu. If it doesn't open there either, the problem may be the game file.
+= Jogos de CD não funcionam. Veja <1>por quê</1>.
+CD games don't work. See <1>why</1>.
+= <b>A ficha diz “Sem save state e menu no jogo”:</b> esse jogo não aceita. Veja <1>por quê</1>.
+<b>The details say “No save state or in-game menu”:</b> that game doesn't support it. See <1>why</1>.
+= <b>A tela ficou vermelha:</b> não guardou. Tente em outro momento do jogo.
+<b>The screen turned red:</b> it wasn't saved. Try at another point in the game.
+= <b>Sumiu com trapaças ligadas:</b> abra o jogo sem elas. Veja <1>a explicação</1>.
+<b>Gone with cheats on:</b> open the game without them. See <1>the explanation</1>.
+= <b>Pôs jogos novos no cartão?</b> Abra o cartão no site e clique em <b>Preparar os jogos</b> de novo.
+<b>Added new games to the card?</b> Open the card on the site and click <b>Prepare the games</b> again.
+= <b>Mudou o nome de um jogo?</b> Veja <1>a capa sumiu</1>.
+<b>Renamed a game?</b> See <1>the box art is gone</1>.
+= <b>Falta só em alguns jogos?</b> Veja <1>jogos sem capa</1> e <2>jogos sem trapaças</2>.
+<b>Only missing in some games?</b> See <1>games without box art</1> and <2>games without cheats</2>.
+= Use o Chrome ou o Edge. Veja <1>quais navegadores funcionam</1>.
+Use Chrome or Edge. See <1>which browsers work</1>.
+= Escolha o cartão inteiro, não uma pasta dentro dele.
+Choose the whole card, not a folder inside it.
+= Quando o navegador perguntar, deixe o site editar os arquivos.
+When the browser asks, let the site edit the files.
+= Feche outros programas que estejam usando o cartão e tente de novo.
+Close other programs that are using the card and try again.
+= Você pode testar pelo microSD: veja <1>como fazer o teste</1>. Se aparecer um aviso ou a tela preta, desligue e siga com o menu original.
+You can test it from the microSD: see <1>how to run the test</1>. If you get a warning or a black screen, turn it off and use the original menu.
+= Conte o resultado, mesmo se funcionar: ajuda outras pessoas com o mesmo cartucho.
+Tell us the result, even if it works: it helps other people with the same cartridge.
+= Não resolveu
+That didn't fix it
+= Conte para nós
+Tell us
+= Preencha o que souber. Pode deixar em branco o resto.
+Fill in what you know. You can leave the rest blank.
+= Quando aconteceu?
+When did it happen?
+= Quando
+When
+= Escolha
+Choose
+= Ao abrir o !MENU PCEPLUS
+When opening !MENU PCEPLUS
+= Ao ligar o console
+When turning on the console
+= Ao abrir um jogo
+When opening a game
+= Em outro momento
+At another moment
+= <b>O que apareceu na tela do instalador?</b><span>Copie a mensagem e o código, se houver.</span>
+<b>What did the installer screen show?</b><span>Copy the message and the code, if there is one.</span>
+= Tela do instalador
+Installer screen
+= Ex.: PAROU: erro G
+E.g. PAROU: erro G
+= Ligando com I + II, abre o menu verde?
+Does holding I + II at power-on open the green menu?
+= I + II abre o menu verde
+I + II opens the green menu
+= Sim
+Yes
+= Não
+No
+= Não testei
+Not tested
+= <b>Qual jogo?</b><span>O nome do arquivo, como está no cartão.</span>
+<b>Which game?</b><span>The file name, as it is on the card.</span>
+= Jogo
+Game
+= Ex.: R-Type (J).pce
+E.g. R-Type (J).pce
+= Ele abre pelo menu original?
+Does it open from the original menu?
+= Abre pelo menu original
+Opens from the original menu
+= Havia trapaças ligadas?
+Were any cheats on?
+= Trapaças ligadas
+Cheats on
+= O que a ficha do jogo mostra?
+What do the game details show?
+= Na ficha
+Game details
+= Save state: sim, vazio
+Save state: yes, empty
+= Save state: guardado
+Save state: saved
+= Sem save state e menu no jogo
+No save state or in-game menu
+= Não sei
+I don't know
+= <b>Navegador e sistema</b><span>Preenchido pelo site. Corrija se precisar.</span>
+<b>Browser and system</b><span>Filled in by the site. Correct it if needed.</span>
+= Navegador
+Browser
+= Qual mensagem o site mostrou?
+What message did the site show?
+= Mensagem do site
+Site message
+= O que está escrito na placa ou na etiqueta?
+What is printed on the board or the label?
+= Placa ou etiqueta
+Board or label
+= Ex.: TURBO-ED
+E.g. TURBO-ED
+= A lista do PCE-PLUS abriu?
+Did the PCE-PLUS list open?
+= A lista abriu
+The list opened
+= Um jogo abriu por ela?
+Did a game open from it?
+= Um jogo abriu
+A game opened
+= <b>Versão do PCE-PLUS</b><span>No console: SELECT, depois Sobre.</span>
+<b>PCE-PLUS version</b><span>On the console: SELECT, then About.</span>
+= Versão do PCE-PLUS
+PCE-PLUS version
+= Ex.: v1.01
+E.g. v1.01
+= <b>Versão do menu original</b><span>No menu original, aperte I para abrir as informações.</span>
+<b>Original menu version</b><span>In the original menu, press I to open the information.</span>
+= Menu original
+Original menu
+= Ex.: OS 4, Firm. 1, 31.07.2012
+E.g. OS 4, Firm. 1, 31.07.2012
+= Sua mensagem
+Your message
+= <b>Tire uma foto da tela</b> e mande junto com a mensagem. Não mande jogos.
+<b>Take a photo of the screen</b> and send it with the message. Don't send games.
+= Copiar a mensagem
+Copy the message
+= Abrir no GitHub
+Open on GitHub
+= Copie para colar no grupo. O GitHub já abre preenchido, mas pede uma conta, e lá a mensagem fica pública. Este site não envia nada sozinho.
+GitHub opens with everything filled in, but it needs an account, and the message is public there. If you prefer, copy it and send it wherever you talk about PCE-PLUS. This site sends nothing by itself.
+= Voltar para a página inicial
+Back to the home page
+= jogo
+game
+= jogos
+games
+= O navegador não deu permissão para gravar. Clique de novo e escolha “Editar arquivos” ou “Permitir”.
+The browser did not allow saving. Click again and choose “Edit files” or “Allow”.
+= O cartão está cheio. Libere uns 200 MB e tente de novo. O que já estava nele continua lá.
+The card is full. Free up about 200 MB and try again. What was on it is still there.
+= O cartão não respondeu. Veja se ele continua encaixado e abra-o de novo.
+The card did not respond. Check that it is still inserted and open it again.
+= O cartão não aceita gravação agora. Veja a trava do adaptador e se outro programa está usando o cartão.
+The card can't be written to right now. Check the lock on the adapter and whether another program is using the card.
+= Não consegui carregar uma parte do site. Confira a internet e tente de novo.
+I couldn't load part of the site. Check your internet connection and try again.
+= O arquivo
+The file
+= foi gravado, mas não voltou igual. O cartão pode estar com defeito. Tente de novo.
+was written, but didn't read back the same. The card may be faulty. Try again.
+= Algo deu errado (
+Something went wrong (
+= erro
+error
+= ). Nada mais foi mudado. Tente de novo.
+). Nothing else was changed. Try again.
+= Este navegador não consegue gravar no microSD. No Android, tente o Chrome atualizado. No iPhone, use um computador.
+This browser can't write to the microSD. On Android, try an up-to-date Chrome. On iPhone, use a computer.
+= Abrindo o cartão:
+Opening the card:
+= Abrindo o cartão...
+Opening the card...
+= Não achei nenhum jogo em “
+I found no games in “
+= ”. Escolha o microSD inteiro, e não uma pasta dentro dele.
+”. Choose the whole microSD, not a folder inside it.
+= Abra o microSD para continuar.
+Open the microSD to continue.
+= Instalador
+Installer
+= atualizado para a v
+updated to v
+= copiado para o cartão
+copied to the card
+= preparado
+prepared
+= ainda sem o PCE-PLUS
+no PCE-PLUS yet
+= com o PCE-PLUS v
+with PCE-PLUS v
+= com um PCE-PLUS que não reconheci
+with a PCE-PLUS I don't recognize
+= Falta atualizar o instalador
+The installer needs an update
+= O menu está em dia
+The menu is up to date
+= Há uma versão nova do menu
+There is a new menu version
+= Não reconheci este menu
+I don't recognize this menu
+= O menu do cartão já é a v
+The menu on the card is already v
+= , a mais nova. O instalador do cartão é antigo.
+, the newest. The installer on the card is old.
+= O cartão já tem a v
+The card already has v
+= , a mais nova. Você pode continuar para as capas.
+, the newest. You can go on to the box art.
+= Você tem a v
+You have v
+= . A mais nova é a v
+. The newest is v
+= . Novidade:
+. What's new:
+= é diferente dos que este site conhece. Pode ser uma cópia incompleta. Dá para trocar pela v
+is different from the ones this site knows. It may be an incomplete copy. You can replace it with v
+= Seus favoritos e save states continuam como estão.
+Your favorites and save states stay as they are.
+= Atualizar o instalador
+Update the installer
+= Atualizar o menu e o instalador
+Update the menu and the installer
+= Atualizar para a v
+Update to v
+= Continuar
+Continue
+= Trocar para a v
+Change to v
+= o arquivo DADOS.DAT do cartão não é o que o menu usa
+the DADOS.DAT file on the card is not the one the menu uses
+= Copiando...
+Copying...
+= Menu:
+Menu:
+= da v
+from v
+= do anterior
+from the previous one
+= para a v
+to v
+= Menu: PCE-PLUS v
+Menu: PCE-PLUS v
+= Menu e instalador copiados e conferidos.
+Menu and installer copied and checked.
+= Menu copiado e conferido.
+Menu copied and checked.
+= Agora, prepare os jogos.
+Now, prepare the games.
+= Agora, as capas.
+Now, the box art.
+= Menu preparado. Você baixa tudo no fim. Agora, as capas.
+Menu prepared. You download everything at the end. Now, the box art.
+= de
+of
+= Falta menos de 1 minuto
+Less than 1 minute left
+= Faltam cerca de
+About
+= Lendo os jogos
+Reading the games
+= Você parou durante a leitura dos jogos. Nada foi mudado no cartão. Quando voltar, ela continua de onde parou.
+You stopped while the games were being read. Nothing was changed on the card. When you come back, it picks up where it stopped.
+= Buscando as imagens
+Getting the images
+= A internet falhou. O que já veio está guardado: tente continuar daqui a pouco ou grave assim mesmo.
+The internet connection failed. What has already arrived is kept: try again in a while, or save it as it is.
+= Você parou. O que já veio está guardado e pode ser gravado.
+You stopped. What has already arrived is kept and can be saved.
+= Tudo pronto para gravar. Confira as capas abaixo e troque a que quiser.
+Everything is ready to save. Check the box art below and change any you like.
+= imagens não vieram; dá para tentar de novo.
+images didn't arrive; you can try again.
+= com capa
+with box art
+= com ficha
+with details
+= com trapaças
+with cheats
+= aceitam save state
+support save states
+= Parando...
+Stopping...
+= Gravando...
+Saving...
+= Gravando
+Saving
+= Reservando lugar para os save states:
+Making room for the save states:
+= Capas em
+Box art in
+= , fichas em
+, details in
+= , trapaças em
+, cheats in
+= . O save state ficou como estava, porque o menu é antigo
+. Save states were left as they were, because the menu is old
+= Tudo gravado e conferido. Agora, o tema.
+Everything saved and checked. Now, the theme.
+= Tudo preparado. Você baixa no fim. Agora, o tema.
+Everything prepared. You download it at the end. Now, the theme.
+= Capas: trocadas as que você escolheu
+Box art: changed the ones you chose
+= Capas gravadas e conferidas.
+Box art saved and checked.
+= Capas preparadas. Você baixa no fim.
+Box art prepared. You download it at the end.
+= sem capa
+no box art
+= , sem capa
+, no box art
+= : trocar a capa
+: change the box art
+= Mostrar mais (
+Show more (
+= É assim que ela aparece no console.
+This is how it looks on the console.
+= Save state:
+Save state:
+= não,
+no,
+= este jogo não está na nossa tabela.
+this game isn't in our table.
+= Procurando...
+Searching...
+= Nada com esse nome. Tente outra palavra ou use uma imagem do computador.
+Nothing with that name. Try another word or use an image from your computer.
+= As capas não vieram. Confira a internet.
+The box art didn't arrive. Check your internet connection.
+= Convertendo a imagem...
+Converting the image...
+= Não consegui abrir esta imagem. Use JPG, PNG ou WEBP.
+I couldn't open this image. Use JPG, PNG or WEBP.
+= Capa trocada. Falta gravar no cartão.
+Box art changed. It still has to be saved to the card.
+= Tema:
+Theme:
+= , com os sons
+, sounds
+= ligados
+on
+= desligados
+off
+= Depois de copiar, atualize o cartucho
+After copying, update the cartridge
+= Falta atualizar o cartucho
+Now update the cartridge
+= O instalador do cartão está em dia
+The installer on the card is up to date
+= O instalador está
+The installer is
+= nos arquivos
+in the files
+= no cartão
+on the card
+= Atualizar o instalador do cartão?
+Update the installer on the card?
+= O instalador novo vai junto nos arquivos. Primeiro, baixe e copie tudo para o cartão, como explicado abaixo. Depois, siga as instruções no console.
+The new installer is included in the files. First, download and copy everything to the card, as explained below. Then follow the instructions on the console.
+= O PCE-PLUS que abre ao ligar fica no cartucho, e não muda sozinho. Atualize pelo console:
+The PCE-PLUS that opens at power-on is in the cartridge, and doesn't change by itself. Update it on the console:
+= Se você já instalou esta versão no cartucho, não falta nada.
+If you have already installed this version in the cartridge, there is nothing left to do.
+= Primeiro, baixe os arquivos e copie para o cartão, como explicado abaixo. Depois, siga as instruções no console.
+First, download the files and copy them to the card, as explained below. Then follow the instructions on the console.
+= Falta instalar pelo console. Abra as instruções e deixe à vista, ou tire uma foto delas.
+You still have to install it on the console. Open the instructions and keep them in view, or take a photo of them.
+= Ele é antigo. O PCE-PLUS do cartucho é atualizado à parte, com o instalador novo.
+It is old. The PCE-PLUS in the cartridge is updated separately, with the new installer.
+= Instale o PCE-PLUS no cartucho, e ele abre assim que você liga o console.
+Install PCE-PLUS in the cartridge, and it opens as soon as you turn the console on.
+= O instalador vai junto nos arquivos que você baixa
+The installer is included in the files you download
+= O site copia o instalador agora
+The site copies the installer now
+= , e você instala pelo console. Esta parte é nova e só foi testada em dois cartuchos.
+, and you install it on the console. This part is new and was only tested on two cartridges.
+= Ainda não instalei: ver os passos
+I haven't installed it yet: see the steps
+= Veja as instruções de atualização
+See the update instructions
+= Veja as instruções de instalação
+See the installation instructions
+= Incluir o instalador
+Include the installer
+= Copiar o instalador
+Copy the installer
+= Marque a opção acima para
+Tick the box above to
+= incluir.
+include it.
+= copiar.
+copy it.
+= Para usar sem instalar
+To use it without installing
+= O menu do cartão não é o mais novo, e o do cartucho não muda sozinho. Para atualizar, volte ao
+The menu on the card isn't the newest, and the one in the cartridge doesn't change by itself. To update, go back to
+= Para ele abrir ao ligar, atualize antes o menu. Volte ao
+To have it open at power-on, update the menu first. Go back to
+= passo 1
+step 1
+= Concluir sem atualizar
+Finish without updating
+= Concluir sem instalar
+Finish without installing
+= Baixar sem o instalador novo
+Download without the new installer
+= Baixar sem o instalador
+Download without the installer
+= Nada foi mudado no cartão
+Nothing was changed on the card
+= Falta baixar e copiar
+Now download and copy
+= Pronto, o cartão está atualizado
+Done, the card is up to date
+= Você passou pelos passos sem gravar. Volte a um deles quando quiser.
+You went through the steps without saving. Go back to any of them whenever you like.
+= Preparando...
+Preparing...
+= 2 - copie para dentro da pasta PCEPLUS/
+2 - copy into the PCEPLUS folder/
+= 1 - copie para o cartao, fora das pastas/
+1 - copy to the card, outside any folder/
+= PCE-PLUS para o cartao.zip
+PCE-PLUS for the card.zip
+= iPhone ou iPad
+iPhone or iPad
+= Ideia ou assunto
+Idea or subject
+= O que aconteceu
+What happened
+= Conte a sua ideia ou o assunto
+Tell us your idea or subject
+= O que aconteceu? O que você fez antes?
+What happened? What did you do before that?
+= Antes, escreva o que aconteceu.
+First, write what happened.
+= Não deu para copiar sozinho. Selecione a mensagem acima e copie.
+It couldn't be copied automatically. Select the message above and copy it.
+= Mensagem copiada. Agora, cole no grupo.
+Message copied. Now paste it where you want to send it.
+= Mensagem copiada. Agora, cole no grupo e ponha a foto junto.
+Message copied. Now paste it where you want to send it, and add the photo.
+= Todas
+All
+= pergunta encontrada
+question found
+= perguntas encontradas
+questions found
+= Nenhuma pergunta com essas palavras. Tente uma palavra só ou outro assunto.
+No questions with those words. Try a single word or another topic.
+= Fechar o menu
+Close the menu
+= Abrir o menu
+Open the menu
+= Pausar
+Pause
+= Tocar
+Play
+= a animação
+the animation
+= <1>Ajuda</1><2>Reportar um problema</2><3>GitHub</3><4>Todos os meus projetos</4>
+<1>Help</1><2>Report a problem</2><3>GitHub</3><4>All my projects</4>
+= <1>Início</1><2>Reportar um problema</2><3>GitHub</3><4>Todos os meus projetos</4>
+<1>Home</1><2>Report a problem</2><3>GitHub</3><4>All my projects</4>
+= PCE-PLUS é um projeto de fã, gratuito, criado por ftbraian, sem garantia e sem ligação com os fabricantes do console ou dos cartuchos. Este site não distribui jogos. Jogos, capas e fotos pertencem aos seus donos. Capas e dados: libretro. Dados das fichas e trapaças: <1>libretro-database</1>, <2>CC BY-SA 4.0</2>.
+PCE-PLUS is a free fan project created by ftbraian, with no guarantee and no connection to the makers of the console or the cartridges. This site does not distribute games. Games, box art and screenshots belong to their owners. Box art and data: libretro. Game details and cheats data: <1>libretro-database</1>, <2>CC BY-SA 4.0</2>.
+= PCE-PLUS é um projeto de fã, gratuito, criado por ftbraian, sem garantia e sem ligação com os fabricantes do console ou dos cartuchos. Este site não distribui jogos.
+PCE-PLUS is a free fan project created by ftbraian, with no guarantee and no connection to the makers of the console or the cartridges. This site does not distribute games.
+= jogo com mais de 768 KB (ainda não tem jeito)
+the game is larger than 768 KB (no way to do it yet)
+= não abre no simulador, então não dá para provar
+it doesn't open in the simulator, so it can't be tested
+= o jogo não avisa a cada quadro como os outros
+the game doesn't signal every frame like the others
+= desliga os controles do console em parte do tempo
+it turns off the console's controls part of the time
+= usa memória própria no mesmo lugar da nossa rotina
+it uses the same memory as our routine
+= não volta certo
+it doesn't come back correctly
+= use o controle no modo comum, de 2 botões: o próprio jogo não aceita o modo de 6
+use the controller in the normal 2-button mode: the game itself doesn't accept 6-button mode
+= em algumas telas não guarda
+it can't save on some screens
+= pode travar
+it may freeze
+= em muitas telas não guarda
+it can't save on many screens
+= e
+and
+= sim.
+yes.

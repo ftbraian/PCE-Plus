@@ -187,11 +187,11 @@ var Nucleo = (function () {
     return [0, 1].map(function (c) { var s = b.subarray(512 * (73 + c), 512 * (74 + c)), ok = String.fromCharCode(s[0], s[1], s[2], s[3]) === 'PCED' && s[4] === 36 && s[5] === c && soma2(s) === (s[8] | s[9] << 8); return ok ? { c: c, vez: s[6] | s[7] << 8, s: s } : null; });
   }
   function nova(b) { var c = copias(b), x = c[0], y = c[1]; return !x ? y : !y ? x : (y.vez - x.vez & 65535) < 32768 ? y : x; }
-  function ajustes(b) { var n = nova(b); return n ? { tema: Math.min(2, n.s[16]), sons: n.s[30] !== 1 } : { tema: 0, sons: true }; }
-  /* muda tema e sons na copia mais velha, como o menu faz: a outra fica como estava */
-  function mudaAjustes(b, tema, sons) {
+  function ajustes(b) { var n = nova(b); return n ? { tema: Math.min(2, n.s[16]), sons: n.s[30] !== 1, idioma: n.s[29] } : { tema: 0, sons: true, idioma: 0 }; }
+  /* muda tema, sons e, se vier, o idioma (1 portugues, 2 ingles) na copia mais velha, como o menu faz: a outra fica como estava */
+  function mudaAjustes(b, tema, sons, idioma) {
     var r = b.slice(), n = nova(r), c = n ? 1 - n.c : 0, s = parte(36, c); if (n) s.set(n.s.subarray(16), 16);
-    s[16] = tema; s[30] = sons ? 0 : 1; var v = (n ? n.vez : 0) + 1 & 65535; s[6] = v & 255; s[7] = v >> 8; fecha(s); r.set(s, 512 * (73 + c)); return r;
+    s[16] = tema; s[30] = sons ? 0 : 1; if (idioma) s[29] = idioma; var v = (n ? n.vez : 0) + 1 & 65535; s[6] = v & 255; s[7] = v >> 8; fecha(s); r.set(s, 512 * (73 + c)); return r;
   }
   return { crc: crc, hex8: hex8, mede: mede, codigo: codigo, estados: estados, trapacas: trapacas, fichas: fichas, Acervo: Acervo, leCapas: leCapas, juntaCapas: juntaCapas, larga: larga, limpo: limpo, dadosVazio: dadosVazio, dadosBom: dadosBom, ajustes: ajustes, mudaAjustes: mudaAjustes };
 })();
