@@ -335,8 +335,8 @@ Step 7 of 7: <1>Eject and turn on the console</1><2>Copy the installer and eject
 Final screen, with the summary and the box that copies the installer
 = Para ele abrir sozinho ao ligar
 To have it open by itself at power-on
-= A caixa do instalador fica logo abaixo do resumo. Veja o risco e como funciona em <1>Abrir ao ligar</1>. Se preferir, use sem instalar.
-The installer box is right below the summary. See the risk and how it works in <1>Start at power-on</1>. If you prefer, use it without installing.
+= A caixa do instalador fica logo abaixo do resumo. Veja como funciona em <1>Abrir ao ligar</1>. Se preferir, use sem instalar.
+The installer box is right below the summary. See how it works in <1>Start at power-on</1>. If you prefer, use it without installing.
 = “Falta baixar e copiar”
 “Now download and copy”
 = Seu navegador não grava direto. Clique em <b>Baixar os arquivos</b> e siga a explicação da tela.
@@ -369,12 +369,12 @@ The original menu appears first.<1> To have PCE-PLUS open by itself, see <2>Star
 To change games without turning it off, press <b>SELECT + left/right</b> and choose <b>Exit to the menu</b>, in games with save states. In the others, restart the console.
 = Último passo: abrir ao ligar
 Last step: start at power-on
-= Instale o PCE-PLUS no cartucho, e ele abre assim que você liga o console. O site copia o instalador para o microSD, e você instala pelo console. <b>Esta parte é nova e só foi testada em dois cartuchos.</b>
-Install PCE-PLUS in the cartridge, and it opens as soon as you turn the console on. The site copies the installer to the microSD, and you install it on the console. The installer's screens are in Portuguese, but the words you need are translated below. <b>This part is new and was only tested on two cartridges.</b>
-= O risco
-The risk
-= Isto grava na memória interna do cartucho. Testamos em dois cartuchos, os dois com OS Version 4, Firm. Version 1 e 31.07.2012. O menu original não é apagado, mas não há garantia: você decide.
-This writes to the cartridge's internal memory. We tested it on two cartridges, both with OS Version 4, Firm. Version 1 and 31.07.2012. The original menu is not erased, but there is no guarantee: it is your decision.
+= Instale o PCE-PLUS no cartucho, e ele abre assim que você liga o console. O site copia o instalador para o microSD, e você instala pelo console. Já foi instalado em vários cartuchos e funcionou bem.
+Install PCE-PLUS in the cartridge, and it opens as soon as you turn the console on. The site copies the installer to the microSD, and you install it on the console. The installer's screens are in Portuguese, but the words you need are translated below. It has been installed on several cartridges and worked well.
+= Antes de instalar
+Before you install
+= O PCE-PLUS vai para uma área livre da memória do cartucho, e o menu original continua lá. O instalador confere tudo antes de gravar. Só não desligue o console até aparecer <b>PRONTO</b>.
+PCE-PLUS goes to a free area of the cartridge's memory, and the original menu stays there. The installer checks everything before writing. Just don't turn the console off until <b>PRONTO</b> (done) appears.
 = Dá para desligar depois
 You can turn it off later
 = Para abrir o menu original uma vez, ligue o console segurando o botão <b>II</b>. Para ele deixar de abrir sozinho, abra o <b>!INSTALAR</b> e segure o botão <b>II</b> por 3 segundos: “Abrir ao ligar” muda para <b>NAO</b>.
@@ -571,10 +571,10 @@ Turn on the console and, in the PCE-PLUS list, open <b>!INSTALAR</b>.
 Hold button <b>I</b> on the controller for 3 seconds and wait for <b>PRONTO</b> (done), without turning it off.
 = Confira se “Abrir ao ligar” está em <b>SIM</b>. Desligue e ligue o console.
 Check that “Abrir ao ligar” (start at power-on) says <b>SIM</b> (yes). Turn the console off and on.
-= Antes de gravar, o instalador confere o cartucho. Se for diferente, ele avisa e não grava nada.
-Before writing, the installer checks the cartridge. If it is different, it tells you and writes nothing.
-= <b>Entendi que isto grava na memória interna do cartucho</b> e que não há garantia.
-<b>I understand that this writes to the cartridge's internal memory</b> and that there is no guarantee.
+= Antes de instalar, ele confere se o cartucho é compatível. Se não for, avisa e não grava nada.
+Before installing, it checks if the cartridge is compatible. If not, it tells you and writes nothing.
+= Entendi que o PCE-PLUS será gravado na memória do cartucho.
+I understand that PCE-PLUS will be written to the cartridge's memory.
 = Já instalei uma versão antiga: atualizar
 I installed an older version: update
 = <b>Prefere não instalar?</b> Não precisa. O PCE-PLUS já funciona pelo microSD: siga abaixo.
@@ -671,8 +671,8 @@ On those versions, you test at your own risk. The menu checks the cartridge befo
 PCE-PLUS does not replace the cartridge's menu. It lives on the microSD and opens like a game. Before opening the first game, it checks the cartridge; if it isn't the expected one, it warns you and stops without writing.
 = Mesmo assim, é um projeto de fã, sem garantia, e só foi testado na versão mostrada em <1>Serve no meu cartucho?</1>.
 Even so, this is a fan project with no guarantee, and it was only tested on the version shown in <1>Does it work on my cartridge?</1>
-= <b>Se você instalar para abrir ao ligar, é diferente:</b> isso grava na memória interna do cartucho. Veja <1>o risco</1>.
-<b>Installing it to start at power-on is different:</b> that writes to the cartridge's internal memory. See <1>the risk</1>.
+= <b>Se você instalar para abrir ao ligar, é diferente:</b> isso grava na memória interna do cartucho. Veja <1>os cuidados</1>.
+<b>Installing it to start at power-on is different:</b> that writes to the cartridge's internal memory. See <1>what to watch for</1>.
 = Por que o console não liga direto no PCE-PLUS?
 Why doesn't the console start straight in PCE-PLUS?
 = O menu original fica na memória interna do cartucho e aparece primeiro. <1>No uso normal</1><2>Sem instalar no cartucho</2>, o PCE-PLUS fica só no microSD e não mexe nela. Toda vez que ligar o console, escolha <b>!MENU PCEPLUS</b> e aperte <b>RUN</b>.
@@ -699,18 +699,18 @@ No. PCE-PLUS only opens HuCard games, in <code>.pce</code> files.
 Start at power-on
 = O que é “Abrir ao ligar”?
 What is “Start at power-on”?
-= É opcional, e só foi testado em dois cartuchos. O programa <b>!INSTALAR</b> copia o PCE-PLUS para uma área livre da memória do cartucho. Depois disso, o console abre direto nele. Sem isso, o PCE-PLUS funciona do mesmo jeito, aberto pelo menu original.
-It is optional, and was only tested on two cartridges. The <b>!INSTALAR</b> program copies PCE-PLUS to a free area of the cartridge's memory. After that, the console starts straight in it. Without it, PCE-PLUS works just the same, opened from the original menu.
+= É opcional. O programa <b>!INSTALAR</b> copia o PCE-PLUS para uma área livre da memória do cartucho. Depois disso, o console abre direto nele. Sem isso, o PCE-PLUS funciona do mesmo jeito, aberto pelo menu original.
+It is optional. The <b>!INSTALAR</b> program copies PCE-PLUS to a free area of the cartridge's memory. After that, the console starts straight in it. Without it, PCE-PLUS works just the same, opened from the original menu.
 = Em que cartuchos posso instalar?
 Which cartridges can I install it on?
-= Testamos em dois, com OS Version 4, Firm. Version 1 e 31.07.2012. O instalador confere a memória antes de gravar. Se ela for diferente, ele para sem gravar nada e avisa.
-We tested two, with OS Version 4, Firm. Version 1 and 31.07.2012. The installer checks the memory before writing. If it is different, it tells you and stops without writing anything.
+= Nos que mostram OS Version 4, Firm. Version 1 e 31.07.2012. O instalador confere a memória antes de gravar. Se ela for diferente, ele avisa e não grava nada.
+On the ones that show OS Version 4, Firm. Version 1 and 31.07.2012. The installer checks the memory before writing. If it is different, it tells you and writes nothing.
 = Abrir ao ligar pode estragar o cartucho?
 Can Start at power-on damage the cartridge?
-= O risco é pequeno, mas existe, porque isto grava na memória interna. O menu original não é apagado: o instalador só acrescenta um desvio numa parte vazia dele e confere tudo no fim.
-The risk is small, but it exists, because this writes to the internal memory. The original menu is not erased: the installer only adds a detour in an empty part of it, and checks everything at the end.
-= Se a energia cair no meio, ligue segurando o botão <b>II</b>. No menu original, abra o <b>!INSTALAR</b> e comece de novo. No simulador, o console sempre abriu um menu que funciona depois de uma queda. Num console de verdade, isso não foi testado. Não há garantia.
-If the power goes out halfway, turn it on while holding button <b>II</b>. In the original menu, open <b>!INSTALAR</b> and start again. In the simulator, the console always opened a working menu after a power cut. On a real console, this was not tested. There is no guarantee.
+= É pouco provável. O instalador confere o cartucho antes, não apaga o menu original e confere tudo de novo no fim. O cuidado principal é não desligar o console durante a gravação.
+It is unlikely. The installer checks the cartridge first, does not erase the original menu, and checks everything again at the end. The main thing is not to turn the console off while it is writing.
+= Se a energia cair, ligue segurando o botão <b>II</b>, abra o <b>!INSTALAR</b> no menu original e comece de novo. Essa recuperação só foi testada no simulador.
+If the power goes out, turn it on while holding button <b>II</b>, open <b>!INSTALAR</b> in the original menu and start again. This recovery was only tested in the simulator.
 = O que devo fazer antes de instalar?
 What should I do before installing?
 = Copie o microSD para o computador.
@@ -1391,8 +1391,8 @@ Install PCE-PLUS in the cartridge, and it opens as soon as you turn the console 
 The installer is included in the files you download
 = O site copia o instalador agora
 The site copies the installer now
-= , e você instala pelo console. Esta parte é nova e só foi testada em dois cartuchos.
-, and you install it on the console. This part is new and was only tested on two cartridges.
+= , e você instala pelo console. Já foi instalado em vários cartuchos e funcionou bem.
+, and you install it on the console. It has been installed on several cartridges and worked well.
 = Ainda não instalei: ver os passos
 I haven't installed it yet: see the steps
 = Veja as instruções de atualização

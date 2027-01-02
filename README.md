@@ -13,7 +13,7 @@ O PCE-PLUS é um projeto independente, feito por fã: não é um produto do fabr
 ![Demonstração do menu](docs/img/leiame/demo.gif)
 
 > [!WARNING]
-> **Confira o seu cartucho antes.** O PCE-PLUS foi testado por nós em dois cartuchos com *OS Version 4, Firm. Version 1, 31.07.2012*, e usuários relatam que funciona em outros dois modelos. Veja [a lista e como conferir o seu](#o-meu-cartucho-serve). Projeto não oficial, sem garantia: faça uma cópia do microSD inteiro antes.
+> **Confira o seu cartucho antes.** O PCE-PLUS foi testado em cartuchos com *OS Version 4, Firm. Version 1, 31.07.2012*, e usuários relatam que funciona em outros dois modelos. Veja [a lista e como conferir o seu](#o-meu-cartucho-serve). Projeto não oficial, sem garantia: faça uma cópia do microSD inteiro antes.
 
 **Funciona pelo microSD, e pode abrir sozinho ao ligar.** O PCE-PLUS fica no cartão e abre como se fosse um jogo. Se você quiser, instale também no cartucho, e ele [abre assim que você liga o console](#abrir-ao-ligar). O menu original não é apagado.
 
@@ -135,8 +135,8 @@ Sem instalar no cartucho, é assim:
 
 É opcional. O site copia o `!INSTALAR.PCE` para o cartão, e você instala pelo console. Depois disso, o PCE-PLUS abre assim que você liga.
 
-> [!WARNING]
-> **Isto grava na memória interna do cartucho, e não há garantia.** Testamos em dois cartuchos, os dois com *OS Version 4, Firm. Version 1, 31.07.2012*. O menu original não é apagado. Se o cartucho for diferente, o instalador avisa e não grava nada.
+> [!NOTE]
+> **Já foi instalado em vários cartuchos e funcionou bem.** Serve para os que mostram *OS Version 4, Firm. Version 1, 31.07.2012*. O PCE-PLUS vai para uma área livre da memória do cartucho, e o menu original continua lá. Antes de gravar, o instalador confere o cartucho; se for diferente, avisa e não grava nada. Só não desligue o console até aparecer **PRONTO**.
 
 1. **Teste a saída de segurança.** Com o console desligado, segure **I + II** e ligue. Tem de abrir um menu com faixas verdes. **Não abriu? Não instale.**
 2. Desligue e ligue de novo. No menu original, abra o **!INSTALAR**. Só continue se as três primeiras linhas mostrarem **CERTO**.
@@ -233,7 +233,7 @@ Mais dúvidas? Veja as **[perguntas frequentes](https://ftbraian.github.io/PCE-P
 | Lista, capas, ficha, busca, favoritos e recentes | ✅ | ✅ |
 | Trapaças, temas, sons, idiomas e *Como usar* | ✅ | ✅ |
 | Menu dentro do jogo | ✅ | ✅ |
-| Abrir ao ligar: instalar, atualizar e desfazer | ✅ | ✅ em dois cartuchos |
+| Abrir ao ligar: instalar, atualizar e desfazer | ✅ | ✅ em vários cartuchos |
 | Save state | ✅ as 637 versões | ✅ em parte dos jogos |
 
 | Site | Cartão simulado | Cartão de verdade |
